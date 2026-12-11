@@ -116,11 +116,36 @@
     "verification_at": "2026-12-11T13:15:11-08:00"
   },
   "ulog_bytes": 66458418,
-  "ulog_readability": "pending",
+  "ulog_readability": "passed",
   "sha256": {
     "simulation_log": "7a2bfcca444e4252597770578487e1128e937b0a69fb086d47906811f715d786",
     "simulation_metrics": "1ba40ec25d4e8a3d6b3d3db20e64ab51e911a4dfceece0721dc2f3a07227e580",
     "ulog": "e89dacc94b48162991b4a4b2ccf0ab45cf1dfde7a27546c16ef2e4d1c22c8c1a"
   },
-  "source": "user-provided terminal transcripts; raw files local"
+  "source": "user-provided terminal transcripts; raw files local",
+  "ulog_verification": {
+    "parser": "pyulog.ULog",
+    "start_timestamp_us": 8008000,
+    "last_timestamp_us": 307660000,
+    "logged_duration_seconds": 299.652,
+    "logged_datasets": 86,
+    "recorded_dropout_events": 0,
+    "parser_detected_corruption": false,
+    "topic_samples": {
+      "sensor_combined": {
+        "instance": 0,
+        "samples": 74913
+      },
+      "vehicle_local_position": {
+        "instance": 0,
+        "samples": 37457
+      }
+    },
+    "checksum_revalidation": {
+      "simulation_log": "OK",
+      "simulation_metrics": "OK",
+      "ulog": "OK"
+    },
+    "scope": "user-reported local parsing and rehash; not proof of complete shutdown or independent reproduction"
+  }
 }

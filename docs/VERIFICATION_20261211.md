@@ -13,4 +13,4 @@ Test run #1: 155 passed and 24 failed out of 179; 27.44 seconds reported CTest r
 
 Complete serial regression: 179/179 passed, CTest 88.64 s, exit 0. See [recovery report](TEST_RECOVERY_20261211.md). Initial failure remains part of the experimental record.
 
-SITL runtime subsequently validated; see [SITL verification](SITL_VERIFICATION_20261211.md). Shutdown interrupted; ULog parsing pending.
+SITL runtime subsequently validated; see [SITL verification](SITL_VERIFICATION_20261211.md). Shutdown interrupted; ULog parsing succeeded with no detected corruption and all three simulation artifact checksums matched locally.

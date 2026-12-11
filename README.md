@@ -48,9 +48,11 @@ All 179 tests passed in 88.64 seconds with serial CTest execution and the origin
 
 ![Runtime logging](assets/sitl-logging.svg)
 
+![Full log verification](assets/ulog-verification.svg)
+
 PX4 and Gazebo 8.16.0 initialized the virtual X500. Three consecutive samples each of IMU and local position data showed live topic publication, valid position and velocity estimates, and an observed sample spacing of 4 ms and 8 ms respectively. The vehicle remained disarmed in Hold. No flight or arming was attempted.
 
-The logger reported 201 subscriptions and 57.64 MiB written at the status check; the final ULog file was 66,458,418 bytes. Shutdown was accepted, followed by Ctrl+C (exit 130); no matching PX4 or Gazebo processes remained at inspection. ULog parsing is pending. GCS disconnected and heading and ground-distance validity limitations remain. See [SITL verification](docs/SITL_VERIFICATION_20261211.md) and [structured evidence](evidence/sitl.json).
+The logger reported 201 subscriptions and 57.64 MiB written at the status check; the final ULog file was 66,458,418 bytes. Shutdown was accepted, followed by Ctrl+C (exit 130); no matching PX4 or Gazebo processes remained at inspection. ULog parsed successfully: 299.652 seconds of logged simulation time, 86 datasets, 74,913 combined sensor samples, 37,457 local position samples, zero recorded dropout events and no parser-detected corruption. All three recorded simulation artifact checksums matched. GCS disconnected and heading and ground-distance validity limitations remain. See [SITL verification](docs/SITL_VERIFICATION_20261211.md) and [structured evidence](evidence/sitl.json).
 
 ## 🏗️ Architecture
 
@@ -69,9 +71,13 @@ Upstream PX4 provides its build system, simulation and SBOM generation. Our prop
 | Environment and source integration | ✅ Verified |
 | Compilation and artifact hash capture | ✅ Verified |
 | Upstream tests | ✅ 179/179 passed in serial regression; initial failure preserved |
-| Simulation | ✅ Runtime validated; ⚠ interrupted shutdown, ULog parsing pending |
+| Simulation | ✅ Runtime validated; ULog readable, 3/3 checksums matched; ⚠ interrupted shutdown |
 | GitHub CI | ⬜ Planned |
 | Agent overlay and policy evaluation | ⬜ Planned |
+
+## ❄️ December 11 baseline checkpoint
+
+The local baseline is frozen for the Fall 2026 capstone report. See [checkpoint and next steps](docs/BASELINE_CHECKPOINT_20261211.md). CI/CD and comparative GenAI experiments remain planned.
 
 ## 📚 Documentation
 

@@ -6,6 +6,20 @@ Commander: disarmed, Hold, no failsafe. Three samples each of sensor_combined an
 
 Logger status: 201 subscriptions, 57.64 MiB written, average 216.62 KiB/s, zero reported dropouts since previous status, maximum buffer usage 39894 / 1024000 bytes.
 
-Shutdown command returned Exiting NOW, followed by Ctrl+C. Exit 130, no matching PX4 or Gazebo processes found at verification, clean source tree. Graceful shutdown not established. Final ULog 66458418 bytes. Its structural readability remains unverified. Checksums and samples in [sitl.json](../evidence/sitl.json) are transcribed from supplied terminal output; raw files remain local. Completion timestamp records post-run inspection rather than runtime duration.
+Shutdown command returned Exiting NOW, followed by Ctrl+C. Exit 130, no matching PX4 or Gazebo processes found at verification, clean source tree. Graceful shutdown not established. Final ULog 66458418 bytes. Subsequent local pyulog parsing succeeded with no detected corruption. Checksums and samples in [sitl.json](../evidence/sitl.json) are transcribed from supplied terminal output; raw files remain local. Completion timestamp records post-run inspection rather than runtime duration.
 
 This is a runtime integration smoke test, not flight readiness, release authorization or formal GenAI evaluation.
+
+## ✅ Final ULog verification
+
+| Metric | Observed value |
+|---|---:|
+| Logged simulation duration | 299.652 s |
+| Logged datasets | 86 |
+| Recorded dropout events | 0 |
+| Parser-detected corruption | False |
+| sensor_combined samples (instance 0) | 74,913 |
+| vehicle_local_position samples (instance 0) | 37,457 |
+| Simulation artifact SHA-256 rechecks | 3/3 OK |
+
+Counts divided by the full logged duration approximate 250 Hz and 125 Hz, consistent with short-window observations; exact topic-specific rates and continuity were not independently analyzed. The parser result does not prove all intended final records were written. Graceful shutdown remains unverified. Raw artifacts remain local.
