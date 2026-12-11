@@ -40,6 +40,18 @@ See [test verification](docs/TEST_BASELINE_20261211.md).
 
 All 179 tests passed in 88.64 seconds with serial CTest execution and the original exclusion filter. All 24 original failed test names recovered. No upstream source changes were made. The immediate startup conflict is identified; concurrency as the underlying cause remains a hypothesis. See [diagnosis and recovery](docs/TEST_RECOVERY_20261211.md).
 
+## 🚁 Headless Gazebo SITL
+
+![Simulation architecture](assets/sitl-architecture.svg)
+
+![Sensor observations](assets/sitl-sensors.svg)
+
+![Runtime logging](assets/sitl-logging.svg)
+
+PX4 and Gazebo 8.16.0 initialized the virtual X500. Three consecutive samples each of IMU and local position data showed live topic publication, valid position and velocity estimates, and an observed sample spacing of 4 ms and 8 ms respectively. The vehicle remained disarmed in Hold. No flight or arming was attempted.
+
+The logger reported 201 subscriptions and 57.64 MiB written at the status check; the final ULog file was 66,458,418 bytes. Shutdown was accepted, followed by Ctrl+C (exit 130); no matching PX4 or Gazebo processes remained at inspection. ULog parsing is pending. GCS disconnected and heading and ground-distance validity limitations remain. See [SITL verification](docs/SITL_VERIFICATION_20261211.md) and [structured evidence](evidence/sitl.json).
+
 ## 🏗️ Architecture
 
 ![Architecture](assets/architecture.svg)
@@ -57,7 +69,7 @@ Upstream PX4 provides its build system, simulation and SBOM generation. Our prop
 | Environment and source integration | ✅ Verified |
 | Compilation and artifact hash capture | ✅ Verified |
 | Upstream tests | ✅ 179/179 passed in serial regression; initial failure preserved |
-| Simulation | 🟡 Pending evidence |
+| Simulation | ✅ Runtime validated; ⚠ interrupted shutdown, ULog parsing pending |
 | GitHub CI | ⬜ Planned |
 | Agent overlay and policy evaluation | ⬜ Planned |
 

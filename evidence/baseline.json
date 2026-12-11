@@ -14,7 +14,7 @@
   "executable_sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
   "sbom_sha256": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b",
   "test_status": "serial_regression_passed",
-  "simulation_status": "pending",
+  "simulation_status": "runtime_validated_interrupted_shutdown",
   "genai_status": "planned",
   "test_run": {
     "total": 179,
@@ -62,5 +62,6 @@
       "requested_ctest_parallelism": 1,
       "source_status": "clean"
     }
-  ]
+  ],
+  "simulation_evidence": "sitl.json"
 }
