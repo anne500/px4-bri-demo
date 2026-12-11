@@ -79,6 +79,12 @@ Upstream PX4 provides its build system, simulation and SBOM generation. Our prop
 
 The local baseline is frozen for the Fall 2026 capstone report. See [checkpoint and next steps](docs/BASELINE_CHECKPOINT_20261211.md). CI/CD and comparative GenAI experiments remain planned.
 
+## 📦 Published research evidence
+
+[Download baseline evidence v0.1.0-baseline](https://github.com/anne500/px4-bri-demo/releases/tag/v0.1.0-baseline) (3.70 MiB). Includes 24 selected evidence files, two telemetry CSV exports totaling 112,370 records, provenance manifests, reviewer guide and checksums. All 32 original files and 29 publication payload files passed local checks. Both uploaded assets were downloaded and matched their local SHA-256 hashes before publication; published digests were subsequently confirmed via GitHub metadata.
+
+See [publication verification](docs/EVIDENCE_PUBLICATION_20261211.md).
+
 ## 📚 Documentation
 
 - [Reproduction protocol](docs/BASELINE.md)
@@ -90,4 +96,4 @@ The local baseline is frozen for the Fall 2026 capstone report. See [checkpoint 
 
 PX4 and Gazebo are upstream projects. Their respective licenses apply. This is independent research, not an official PX4 release or flight safety certification. Related research: [ReleaseTruth](https://github.com/anne500/release-truth).
 
-Raw logs and original SBOM remain local pending review and publication. No production deployment or physical flight is authorized by this demonstration.
+Original raw archive and binary ULog remain local; selected anonymized evidence, SBOM and derived telemetry are published. No production deployment or physical flight is authorized by this demonstration.

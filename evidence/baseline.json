@@ -64,5 +64,15 @@
     }
   ],
   "simulation_evidence": "sitl.json",
-  "baseline_checkpoint": "2026-12-11 local baseline frozen for final capstone report; future extensions pending"
+  "baseline_checkpoint": "2026-12-11 local baseline frozen for final capstone report; future extensions pending",
+  "evidence_publication": {
+    "tag": "v0.1.0-baseline",
+    "url": "https://github.com/anne500/px4-bri-demo/releases/tag/v0.1.0-baseline",
+    "original_files_verified": 32,
+    "publication_payload_files_verified": 29,
+    "telemetry_records": 112370,
+    "remote_assets_verified": 2,
+    "original_archive_independent_backup": "pending",
+    "release_immutable": false
+  }
 }

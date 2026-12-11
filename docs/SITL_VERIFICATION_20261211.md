@@ -23,3 +23,5 @@ This is a runtime integration smoke test, not flight readiness, release authoriz
 | Simulation artifact SHA-256 rechecks | 3/3 OK |
 
 Counts divided by the full logged duration approximate 250 Hz and 125 Hz, consistent with short-window observations; exact topic-specific rates and continuity were not independently analyzed. The parser result does not prove all intended final records were written. Graceful shutdown remains unverified. Raw artifacts remain local.
+
+Selected telemetry exports are available in [v0.1.0-baseline](https://github.com/anne500/px4-bri-demo/releases/tag/v0.1.0-baseline). Original binary remains private.
