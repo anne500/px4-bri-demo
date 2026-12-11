@@ -10,3 +10,5 @@ Artifact hashes recorded locally:
 The SBOM was parsed as SPDX-2.3 with 249 packages. Git status was empty after moving the setup log. Java was not detected; pybind11 metadata warning did not block compilation. Copied SBOM checksum verification and raw artifact publication remain pending. These are reported hashes, not independently rehashed by this repository.
 
 Test run #1: 155 passed and 24 failed out of 179; 27.44 seconds reported CTest runtime. See [test baseline](TEST_BASELINE_20261211.md). No runtime simulation success, CI results, vulnerability assessment, repeat-build reproducibility or GenAI results are claimed at this checkpoint.
+
+Complete serial regression: 179/179 passed, CTest 88.64 s, exit 0. See [recovery report](TEST_RECOVERY_20261211.md). Initial failure remains part of the experimental record.

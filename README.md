@@ -30,9 +30,15 @@ Single local execution, not a comparative benchmark. See [baseline protocol](doc
 
 ![Test outcomes](assets/test-results.svg)
 
-155 of 179 tests passed (86.59%); 24 failed (13.41%). CTest reported 27.44 seconds of test execution time. The overall test gate is **FAIL**. Root cause and exact failure names are pending log review. A successful compilation does not override failed tests.
+155 of 179 tests passed (86.59%); 24 failed (13.41%). CTest reported 27.44 seconds of test execution time. The initial test gate was **FAIL**. All 24 failures reported the same instance-0 startup conflict. A successful compilation does not override failed tests.
 
 See [test verification](docs/TEST_BASELINE_20261211.md).
+
+## ✅ Serial regression recovery
+
+![Recovery comparison](assets/test-recovery.svg)
+
+All 179 tests passed in 88.64 seconds with serial CTest execution and the original exclusion filter. All 24 original failed test names recovered. No upstream source changes were made. The immediate startup conflict is identified; concurrency as the underlying cause remains a hypothesis. See [diagnosis and recovery](docs/TEST_RECOVERY_20261211.md).
 
 ## 🏗️ Architecture
 
@@ -50,7 +56,7 @@ Upstream PX4 provides its build system, simulation and SBOM generation. Our prop
 |---|---|
 | Environment and source integration | ✅ Verified |
 | Compilation and artifact hash capture | ✅ Verified |
-| Upstream tests | 🔴 155 passed / 24 failed; diagnosis pending |
+| Upstream tests | ✅ 179/179 passed in serial regression; initial failure preserved |
 | Simulation | 🟡 Pending evidence |
 | GitHub CI | ⬜ Planned |
 | Agent overlay and policy evaluation | ⬜ Planned |

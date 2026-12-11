@@ -11,4 +11,4 @@ Source: user-provided terminal summary. Run identifier: `20261211_121953`.
 | CTest runtime | 27.44 s |
 | Overall gate | FAIL |
 
-CTest runtime excludes test compilation and other setup overhead. Exact process exit code and failing test names were not included in the supplied summary. Root cause is unknown. Preserve original logs and hashes before retrying. No failed test is waived; a diagnostic simulation run would not establish release readiness. No GenAI intervention has been evaluated.
+CTest runtime excludes test compilation and other setup overhead. Subsequent evidence confirms make exit code 2, full workflow duration 361 s, and all 24 failed processes reporting exit value 255 and the same instance-0 startup conflict. Underlying cause is unverified. See [recovery report](TEST_RECOVERY_20261211.md). Preserve original logs and hashes before retrying. No failed test is waived; a diagnostic simulation run would not establish release readiness. No GenAI intervention has been evaluated.
