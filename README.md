@@ -26,6 +26,14 @@ Doctoral capstone research in Generative AI-assisted Build, Release and Integrat
 
 Single local execution, not a comparative benchmark. See [baseline protocol](docs/BASELINE.md), [verification report](docs/VERIFICATION_20261211.md) and [machine-readable metrics](evidence/baseline.json).
 
+## 🧪 Baseline test execution #1
+
+![Test outcomes](assets/test-results.svg)
+
+155 of 179 tests passed (86.59%); 24 failed (13.41%). CTest reported 27.44 seconds of test execution time. The overall test gate is **FAIL**. Root cause and exact failure names are pending log review. A successful compilation does not override failed tests.
+
+See [test verification](docs/TEST_BASELINE_20261211.md).
+
 ## 🏗️ Architecture
 
 ![Architecture](assets/architecture.svg)
@@ -42,7 +50,8 @@ Upstream PX4 provides its build system, simulation and SBOM generation. Our prop
 |---|---|
 | Environment and source integration | ✅ Verified |
 | Compilation and artifact hash capture | ✅ Verified |
-| Upstream tests and simulation | 🟡 Pending evidence |
+| Upstream tests | 🔴 155 passed / 24 failed; diagnosis pending |
+| Simulation | 🟡 Pending evidence |
 | GitHub CI | ⬜ Planned |
 | Agent overlay and policy evaluation | ⬜ Planned |
 

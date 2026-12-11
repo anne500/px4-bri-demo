@@ -13,7 +13,17 @@
   "sbom_packages": 249,
   "executable_sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
   "sbom_sha256": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b",
-  "test_status": "pending",
+  "test_status": "failed",
   "simulation_status": "pending",
-  "genai_status": "planned"
+  "genai_status": "planned",
+  "test_run": {
+    "total": 179,
+    "passed": 155,
+    "failed": 24,
+    "ctest_seconds": 27.44,
+    "pass_rate": 0.8659217877094972,
+    "root_cause": "unverified",
+    "source": "user-provided CTest summary",
+    "run_id": "20261211_121953"
+  }
 }
