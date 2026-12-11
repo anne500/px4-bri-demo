@@ -2,7 +2,7 @@
 
 ![PX4 research overview](assets/overview.svg)
 
-![PX4](https://img.shields.io/badge/PX4-v1.18.0-38bdf8) ![Build](https://img.shields.io/badge/Local_build-PASS-22c55e) ![Research](https://img.shields.io/badge/Research-in_progress-fbbf24)
+![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Build](https://img.shields.io/badge/Local_build-PASS-427d65) ![Research](https://img.shields.io/badge/Research-in_progress-9a7844)
 
 Doctoral capstone research in Generative AI-assisted Build, Release and Integration (BRI) engineering. This independent research repository uses [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) as an embedded software case study, with no physical flight controller required.
 
