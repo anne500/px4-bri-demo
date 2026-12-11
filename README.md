@@ -62,18 +62,35 @@ The logger reported 201 subscriptions and 57.64 MiB written at the status check;
 
 Upstream PX4 provides its build system, simulation and SBOM generation. Our proposed contribution is evidence collection, grounded GenAI analysis, evaluation and deterministic release governance. No GenAI performance improvements have yet been measured on PX4.
 
-## 🗺️ Roadmap
+## 🗺️ Roadmap and completion tracker
 
 ![Roadmap](assets/roadmap.svg)
+
+**Fall 2026 baseline scope complete | December 11, 2026.** Ongoing dissertation research is not complete.
 
 | Milestone | Status |
 |---|---|
 | Environment and source integration | ✅ Verified |
-| Compilation and artifact hash capture | ✅ Verified |
-| Upstream tests | ✅ 179/179 passed in serial regression; initial failure preserved |
-| Simulation | ✅ Runtime validated; ULog readable, 3/3 checksums matched; ⚠ interrupted shutdown |
-| GitHub CI | ⬜ Planned |
+| Compilation and artifact hash capture | ✅ Verified: 139 s, 1,196 steps |
+| Software Bill of Materials (SBOM) | ✅ 249 packages; copied artifact hash verified |
+| Upstream tests | ✅ 179/179 passed in serial regression; all 24 initial failures recovered and preserved |
+| Simulation runtime | ✅ Validated; ULog readable; 3/3 checksums matched |
+| Graceful simulation shutdown | ⚠️ Not verified; shutdown acknowledged, then Ctrl+C (exit 130); controlled follow-up planned |
+| Original evidence archive | ✅ 32/32 checks passed locally |
+| Publication screening and anonymization | ✅ Targeted screening completed; comprehensive manual review not independently confirmed |
+| Telemetry exports | ✅ 112,370 records |
+| Publication evidence integrity | ✅ 29/29 payload checks passed |
+| GitHub documentation and visualizations | ✅ Baseline documentation published |
+| GitHub evidence release | ✅ [v0.1.0-baseline](https://github.com/anne500/px4-bri-demo/releases/tag/v0.1.0-baseline) published |
+| Remote evidence verification | ✅ 2/2 downloaded asset hashes matched; published digests confirmed |
+| Local and remote synchronization | ✅ Verified at documentation checkpoint `ee11a46` |
+| Independent private backup | 🟡 Pending |
+| Controlled shutdown and concurrency investigation | ⬜ Planned |
+| Automated reproduction scripts and GitHub CI | ⬜ Planned |
 | Agent overlay and policy evaluation | ⬜ Planned |
+| Comparative GenAI evaluation | ⬜ Planned |
+
+The shutdown interruption did not produce observed ULog corruption, but complete flushing of final buffered records and graceful termination were not verified. The original result is preserved. See [full completion tracker](docs/COMPLETION_TRACKER_20261211.md).
 
 ## ❄️ December 11 baseline checkpoint
 
