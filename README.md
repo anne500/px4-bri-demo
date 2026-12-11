@@ -1,2 +1,60 @@
-# px4-bri-demo
-Doctoral research on GenAI-assisted Build, Release and Integration (BRI) engineering using PX4-Autopilot, Gazebo SITL, CI/CD, multi-agent workflows, SBOM provenance, reproducible experiments, automated testing and evidence-based release governance. Hardware-independent embedded systems case study.
+# 🚁 PX4 BRI Demo
+
+![PX4 research overview](assets/overview.svg)
+
+![PX4](https://img.shields.io/badge/PX4-v1.18.0-38bdf8) ![Build](https://img.shields.io/badge/Local_build-PASS-22c55e) ![Research](https://img.shields.io/badge/Research-in_progress-fbbf24)
+
+Doctoral capstone research in Generative AI-assisted Build, Release and Integration (BRI) engineering. This independent research repository uses [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) as an embedded software case study, with no physical flight controller required.
+
+## 📊 Verified local baseline
+
+![Baseline metrics](assets/metrics.svg)
+
+| Metric | Observed value |
+|---|---|
+| Date | 2026-12-11 |
+| Build target | `px4_sitl_default` |
+| Upstream commit | `935addf1d6bec6e955b155494a52e7eb4b750eb3` |
+| Duration | 139 seconds |
+| Build steps | 1,196 / 1,196 |
+| Exit code | 0 |
+| Requested jobs | 4 |
+| Compiler cache | Disabled |
+| SBOM | SPDX 2.3, 249 packages |
+| Executable size | 56 MiB (rounded) |
+| SBOM size | 157 KiB (rounded) |
+
+Single local execution, not a comparative benchmark. See [baseline protocol](docs/BASELINE.md), [verification report](docs/VERIFICATION_20261211.md) and [machine-readable metrics](evidence/baseline.json).
+
+## 🏗️ Architecture
+
+![Architecture](assets/architecture.svg)
+
+## 🛡️ Research contribution
+
+Upstream PX4 provides its build system, simulation and SBOM generation. Our proposed contribution is evidence collection, grounded GenAI analysis, evaluation and deterministic release governance. No GenAI performance improvements have yet been measured on PX4.
+
+## 🗺️ Roadmap
+
+![Roadmap](assets/roadmap.svg)
+
+| Milestone | Status |
+|---|---|
+| Environment and source integration | ✅ Verified |
+| Compilation and artifact hash capture | ✅ Verified |
+| Upstream tests and simulation | 🟡 Pending evidence |
+| GitHub CI | ⬜ Planned |
+| Agent overlay and policy evaluation | ⬜ Planned |
+
+## 📚 Documentation
+
+- [Reproduction protocol](docs/BASELINE.md)
+- [Verification and limitations](docs/VERIFICATION_20261211.md)
+- [Experimental design](docs/EXPERIMENTAL_DESIGN.md)
+- [Visual style](docs/VISUAL_STYLE.md)
+
+## 🙏 Acknowledgment
+
+PX4 and Gazebo are upstream projects. Their respective licenses apply. This is independent research, not an official PX4 release or flight safety certification. Related research: [ReleaseTruth](https://github.com/anne500/release-truth).
+
+Raw logs and original SBOM remain local pending review and publication. No production deployment or physical flight is authorized by this demonstration.

@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "source": "user-provided local terminal output",
+  "upstream_version": "v1.18.0",
+  "upstream_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "target": "px4_sitl_default",
+  "build_seconds": 139,
+  "build_exit_code": 0,
+  "reported_build_steps": 1196,
+  "requested_jobs": 4,
+  "ccache_disabled": true,
+  "sbom_format": "SPDX-2.3",
+  "sbom_packages": 249,
+  "executable_sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
+  "sbom_sha256": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b",
+  "test_status": "pending",
+  "simulation_status": "pending",
+  "genai_status": "planned"
+}

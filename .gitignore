@@ -1,0 +1,9 @@
+PX4-Autopilot/
+build/
+.venv/
+__pycache__/
+.env
+*.ulg
+*.zip
+*.pem
+*.key
