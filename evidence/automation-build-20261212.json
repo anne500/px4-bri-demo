@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-12",
+  "run_id": "build-20261212T234310Z-Tv2b55",
+  "implementation_commit": "e70e7e4922f994f8e4758cf5bf4e4bebc3359b97",
+  "upstream_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "source_verification": "passed",
+  "exit_code": 0,
+  "wall_seconds": 1,
+  "build_log": "ninja: no work to do.",
+  "build_type": "incremental_no_op",
+  "sbom_packages": 249,
+  "artifacts": [
+    {
+      "path": "build/px4_sitl_default/bin/px4",
+      "sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
+      "matches_original": true
+    },
+    {
+      "path": "build/px4_sitl_default/px4_sitl_default.sbom.spdx.json",
+      "sha256": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b",
+      "matches_original": true
+    }
+  ],
+  "evidence_source": "Researcher-supplied terminal transcript; raw run directory retained locally",
+  "limitations": [
+    "No fresh compilation",
+    "Dependency installation not exercised",
+    "Automated regression pending",
+    "No independent reproducibility claim"
+  ]
+}

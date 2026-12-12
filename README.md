@@ -12,7 +12,7 @@ Doctoral research began in Fall 2024 and continued through Fall 2026. Earlier Ub
 
 [![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml)
 
-Initial repository structural CI passed ([run](https://github.com/anne500/px4-bri-demo/actions/runs/48999789051)). New pinned-source, environment, build and regression scripts are available in [automation instructions](docs/AUTOMATION.md); PX4 execution verification is pending. Full PX4 hosted CI, simulation and agent evaluation remain planned.
+Initial repository structural CI passed ([run](https://github.com/anne500/px4-bri-demo/actions/runs/48999789051)). New pinned-source, environment, build and regression scripts are available in [automation instructions](docs/AUTOMATION.md); Source verification and incremental build passed; both artifact hashes matched the frozen baseline. See [automation verification](docs/AUTOMATION_VERIFICATION_20261212.md). Automated regression remains pending. Full PX4 hosted CI, simulation and agent evaluation remain planned.
 
 ## 📊 Verified local baseline
 
