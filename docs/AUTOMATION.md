@@ -1,6 +1,6 @@
 # Conventional BRI automation | December 12, 2026
 
-The scripts reconstruct the observed December 11 commands. They are new implementation, not historical artifacts. Hosted structural CI passed on commit 5addbf1 ([run](https://github.com/anne500/px4-bri-demo/actions/runs/48999789051)); source verification and incremental no-op build passed on December 12; automated regression and dependency installation remain unverified. See [verification](AUTOMATION_VERIFICATION_20261212.md).
+The scripts reconstruct the observed December 11 commands. They are new implementation, not historical artifacts. Hosted structural CI passed on commit 5addbf1 ([run](https://github.com/anne500/px4-bri-demo/actions/runs/48999789051)); source verification and incremental no-op build passed on December 12; both automated test stages subsequently passed 179/179; dependency installation remains unverified. See [regression verification](AUTOMATION_TEST_VERIFICATION_20261212.md). See [verification](AUTOMATION_VERIFICATION_20261212.md).
 
 Use the existing clean pinned checkout to avoid another multi-gigabyte clone. Set PX4_DIR to its absolute path, then run:
 

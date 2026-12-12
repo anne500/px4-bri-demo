@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-12",
+  "run_id": "tests-20261212T234551Z-k8aW3h",
+  "repository_commit": "99d1a36d803854785707247690d4155ffeea42ca",
+  "upstream_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "requested_initial_ctest_parallel_level": 1,
+  "initial": {
+    "passed": 179,
+    "total": 179,
+    "failed": 0,
+    "exit_code": 0,
+    "ctest_seconds": 94.09,
+    "shell_wall_seconds": 88
+  },
+  "regression": {
+    "passed": 179,
+    "total": 179,
+    "failed": 0,
+    "exit_code": 0,
+    "ctest_seconds": 90.68,
+    "shell_wall_seconds": 84,
+    "junit_validation": "179/179 regression cases passed"
+  },
+  "evidence_source": "Researcher-supplied full terminal transcript and directory listing",
+  "raw_evidence": "Retained locally; not independently retrieved",
+  "limitations": [
+    "Existing build tree reused",
+    "Timing discrepancy unresolved",
+    "No controlled concurrency comparison",
+    "No independent reproduction"
+  ]
+}

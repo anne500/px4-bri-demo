@@ -4,7 +4,7 @@
 |---|---|---|
 | A | Retrospective research history and recovery inventory | Published; original historical artifacts pending |
 | B1 | Repository structural validation script and GitHub Actions | Implemented; hosted structural CI passed |
-| B2 | Pinned upstream source reference and reusable build/test scripts | Source pin and incremental build verified; automated regression pending |
+| B2 | Pinned upstream source reference and reusable build/test scripts | Source pin and incremental build verified; both automated test stages verified 179/179 |
 | B3 | Full PX4 CI, evidence collection, controlled simulation shutdown | Planned |
 | C | GenAI agent overlay and deterministic policy gates | Planned |
 | D | Comparative evaluation and independent reproduction | Planned |
