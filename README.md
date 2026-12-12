@@ -6,6 +6,14 @@
 
 Doctoral capstone research in Generative AI-assisted Build, Release and Integration (BRI) engineering. This independent research repository uses [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot) as an embedded software case study, with no physical flight controller required.
 
+## 📚 Research history and implementation
+
+Doctoral research began in Fall 2024 and continued through Fall 2026. Earlier Ubuntu PX4 work in Fall 2025 and Spring 2026 is researcher-reported; original build records remain to be recovered. See [cumulative research history](docs/RESEARCH_HISTORY.md) and [implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md).
+
+[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml)
+
+Initial repository structural CI is implemented; hosted execution must be verified separately. Full PX4 build, test, simulation and agent CI remain planned.
+
 ## 📊 Verified local baseline
 
 ![Baseline metrics](assets/metrics.svg)

@@ -1,0 +1,12 @@
+# 🏗️ Implementation roadmap
+
+| Stage | Deliverable | Status |
+|---|---|---|
+| A | Retrospective research history and recovery inventory | Published; original historical artifacts pending |
+| B1 | Repository structural validation script and GitHub Actions | Implemented; hosted execution not yet verified |
+| B2 | Pinned upstream source reference and reusable build/test scripts | Planned |
+| B3 | Full PX4 CI, evidence collection, controlled simulation shutdown | Planned |
+| C | GenAI agent overlay and deterministic policy gates | Planned |
+| D | Comparative evaluation and independent reproduction | Planned |
+
+Upstream baseline reference: [PX4 commit](https://github.com/PX4/PX4-Autopilot/tree/935addf1d6bec6e955b155494a52e7eb4b750eb3). No source modifications were made in the December 2026 experiments. Repository structural checks are not PX4 build verification. Do not interpret a green workflow as flight readiness or evidence of GenAI effectiveness.
