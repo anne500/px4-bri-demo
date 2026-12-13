@@ -247,3 +247,5 @@ Integration diagnosis evaluator V1 implemented: frozen ten-case synthetic pilot,
 ✅ First comparative GenAI integration pilot: deterministic 10/10, LLM 9/10, hybrid 10/10 correct decisions; 3 fallbacks. [Results](evidence/genai-integration-diagnosis-live-20261213.json). Synthetic rule-aligned benchmark, no superiority over deterministic rules established; raw evidence readback pending.
 
 ✅ Integration diagnosis V1 closed: 31/31 evidence checksums, three distinct governance interventions (schema, policy, citation), timing recorded. Rules remain equally accurate and substantially faster on this synthetic task. [Results](evidence/genai-integration-diagnosis-live-20261213.json).
+
+Integration V2 [draft protocol](docs/INTEGRATION_V2_PROTOCOL.md): observed-record summaries and synthetic log-like diagnosis cases; reference review pending.

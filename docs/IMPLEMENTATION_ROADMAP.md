@@ -114,3 +114,5 @@ Integration diagnosis offline verification PASS (7/7 methods; 10/10 deterministi
 First live synthetic integration comparison executed successfully: 10/10 deterministic, 9/10 raw LLM, 10/10 hybrid decisions; 3 fallbacks. Next readback and analyze case-level defects and timings; no inference repeat needed.
 
 Integration diagnosis V1 closed: 31/31 checksum readback, three distinct governance interventions, timing and metric interpretation recorded. Next realistic log-based diagnosis and remediation benchmark; preserve V1 unchanged.
+
+Integration V2 draft: eight log-like development cases and separate provisional reference answers, pending review before freezing. No model calls yet.
