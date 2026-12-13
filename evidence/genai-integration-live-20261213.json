@@ -1,0 +1,37 @@
+{
+  "implementation_commit": "38bd2c4b881929618e20ae20d2a305fd5dc9f3c4",
+  "run": "agent-integration-t8q544b7",
+  "status": "PASS",
+  "exit_code": 0,
+  "release_authorized": false,
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "runtime": "Windows Python 3.12.10 accessing WSL repository",
+  "wall_seconds": 42.344,
+  "metrics": {
+    "total_duration": 40360081800,
+    "load_duration": 16422936800,
+    "prompt_eval_count": 822,
+    "prompt_eval_duration": 18804317000,
+    "eval_count": 39,
+    "eval_duration": 5093313000
+  },
+  "duration_unit": "nanoseconds for Ollama duration fields",
+  "selected_ids": [
+    "local.source_commit",
+    "local.integration_status",
+    "local.submodules",
+    "hosted.source_commit",
+    "hosted.integration_status",
+    "hosted.submodules"
+  ],
+  "required_ids": 6,
+  "source": "Researcher PowerShell transcript",
+  "limitations": [
+    "Single successful all-ID selection task; not semantic reasoning evaluation",
+    "Raw request/response and manifest not yet inspected",
+    "No independent reproduction or model advantage established",
+    "Historical evidence only"
+  ]
+}

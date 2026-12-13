@@ -235,3 +235,5 @@ GenAI foundation V1: read-only historical evidence context and strict evidence-I
 ✅ GenAI evidence interface offline verification: 7/7 tests, six historical integration facts, release authorization false. [Evidence](evidence/genai-evidence-offline-20261213.json). Live model inference pending.
 
 Windows Ollama inventory verified; bounded Qwen integration-agent adapter implemented, live execution pending. No automatic release authority.
+
+✅ First live GenAI Integration Agent contract pilot PASS: six required evidence IDs, 42.344 s, no release authorization. [Research result](evidence/genai-integration-live-20261213.json). Raw evidence readback pending; no reasoning superiority claim.

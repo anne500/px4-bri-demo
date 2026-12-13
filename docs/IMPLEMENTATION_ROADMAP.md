@@ -102,3 +102,5 @@ GenAI evidence interface V1 implemented, pending offline verification and live m
 GenAI evidence interface offline verification PASS (7/7). Next verify existing Windows Ollama availability and implement bounded model adapter; no additional PX4 engineering run required.
 
 Existing Windows Ollama verified; first bounded integration model adapter implemented. Next verify loopback access and run one live evidence selection.
+
+First live Qwen integration evidence selection PASS (6/6 IDs, 42.344 s); raw evidence readback pending. Next nontrivial integration diagnosis scenarios and deterministic comparator.
