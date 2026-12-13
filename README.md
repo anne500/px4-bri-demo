@@ -201,3 +201,5 @@ Private reproducibility evidence packager implemented for eight runs (87 records
 ✅ Private reproducibility archive created: 87 payload files, eight manifests, 96 regular members; internal validation passed. External readback and privacy review pending. [Packaging evidence](evidence/reproducibility-packaging-20261212.json).
 
 Private reproducibility archive readback verified: 95/95 internal hashes, 96 regular members, mode 0600. Preliminary privacy screening complete; public candidate pending.
+
+Public reproducibility candidate generator implemented; reads frozen private archive directly. Local execution and manual privacy review pending.

@@ -51,3 +51,6 @@ jobs:
 
       - name: Check reproducibility archive packager syntax
         run: python3 -m py_compile scripts/package_reproducibility_evidence.py
+
+      - name: Check reproducibility public candidate syntax
+        run: python3 -m py_compile scripts/prepare_public_reproducibility.py
