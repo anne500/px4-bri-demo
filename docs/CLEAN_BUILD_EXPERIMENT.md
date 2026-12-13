@@ -1,0 +1,7 @@
+# Clean-build feasibility pilot
+
+Preserve the existing PX4 checkout and its two artifact hashes. Create a separate checkout from the local Git object database using --no-local, detach at the pinned source and initialize all submodules from upstream. Require a missing build directory, disable ccache, record environment and timing, build at four jobs, compare executable and SBOM hashes and counts, recheck original artifact hashes, and checksum the experiment evidence even on failure. This is a same-machine fresh compilation, not independent or bit-for-bit reproducibility. Different paths, timestamps and toolchain inputs may change hashes. Regression validation follows separately only after a successful compile. No deletion or overwrite of existing checkout. Minimum Windows free space 20 GiB is a conservative guard, not a guarantee. Network access to upstream submodules is required. Run while other PX4 jobs are idle.
+
+`PX4_DIR=$HOME/doctoral-research/px4/PX4-Autopilot bash scripts/run_clean_build.sh $HOME/doctoral-research/px4/PX4-Autopilot-clean-20261212`
+
+Implementation pending execution.

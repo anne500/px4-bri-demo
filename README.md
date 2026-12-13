@@ -153,3 +153,7 @@ V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup 
 [Selection protocol and generator](docs/PUBLIC_EVIDENCE_PROTOCOL_20261212.md). Allowlisted telemetry and structured metrics only; local execution passed, 39/39 candidate checksums and 23,209 telemetry rows verified. Manual publication review pending.
 
 📦 December 12 public evidence archive verified locally: 40 regular files, 39 checksums, 23,209 telemetry rows. [Archive verification](evidence/public-archive-20261212.json). Published as [v0.2.0-automation](https://github.com/anne500/px4-bri-demo/releases/tag/v0.2.0-automation). Both draft asset downloads matched local hashes; published tag and asset metadata verified.
+
+### 🧪 Clean-build experiment
+
+[Separate-checkout protocol](docs/CLEAN_BUILD_EXPERIMENT.md): preserve baseline artifacts, compile fresh with cache disabled, compare hashes and SBOM. Execution pending.

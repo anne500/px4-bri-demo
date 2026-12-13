@@ -30,3 +30,5 @@ December 12: public evidence candidate generation and separate checksum verifica
 December 12: public archive created and verified locally (40 files, 39 checksums). Owner approval and remote release verification pending.
 
 December 12: v0.2.0-automation published; both draft asset downloads hash-verified, published release and tag independently verified through GitHub metadata. Public evidence milestone closed. Next clean-build reproducibility; independent backup and GenAI evaluation remain pending.
+
+Clean-build pilot implementation added; fresh compilation and subsequent regression verification pending.

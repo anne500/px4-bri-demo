@@ -33,3 +33,6 @@ jobs:
 
       - name: Check public evidence preparation syntax
         run: python3 -m py_compile scripts/prepare_public_evidence.py
+
+      - name: Check clean-build pilot syntax
+        run: bash -n scripts/run_clean_build.sh
