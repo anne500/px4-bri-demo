@@ -43,12 +43,67 @@
   },
   "stage_checksum_records": 32,
   "source": "Researcher terminal transcript; successful pipeline checks, not direct inspection of local files",
-  "readback": "pending",
+  "readback": {
+    "status": "PASS",
+    "exit_code": 0,
+    "python_and_gnu_sha256": true,
+    "pipeline_records": 5,
+    "stage_records": 32,
+    "total_records": 37,
+    "pipeline_manifest_sha256": "e5ee0832bff70d0c31d0ab3b61ba43c561477f4ecfda0cb777d1033779ae2ccc",
+    "build": {
+      "exit_code": 0,
+      "wall_seconds": 0,
+      "sbom_packages": 249
+    },
+    "initial_tests": {
+      "exit_code": 0,
+      "wall_seconds": 87
+    },
+    "regression": {
+      "exit_code": 0,
+      "wall_seconds": 86,
+      "total": 179,
+      "passed": 179,
+      "failed": 0,
+      "errors": 0,
+      "skipped": 0
+    },
+    "sitl": {
+      "controller_version": 2,
+      "status": "PASS",
+      "wall_seconds": 31.638,
+      "commands_verified": 4,
+      "cleanup": [
+        "SIGTERM"
+      ],
+      "natural_px4_exit_code": 0,
+      "final_px4_exit_code": 0,
+      "shutdown_acknowledged": true,
+      "old_logs_unchanged": true,
+      "residual_after_cleanup": [],
+      "remaining_simulation_processes": [],
+      "ulog": {
+        "sha256": "0d6901df6f8a80f91d209b55130f7e0de5acf606e633e98f5a1a11e382120c75",
+        "bytes": 3806030,
+        "source_checksum_match": true,
+        "file_corruption": false,
+        "dropouts": 0,
+        "datasets": 86,
+        "duration_seconds": 16.704,
+        "samples": {
+          "sensor_combined": 4176,
+          "vehicle_local_position": 2089
+        }
+      }
+    }
+  },
   "limitations": [
     "Existing local checkout and build cache",
     "No hosted full pipeline execution",
     "No GenAI execution",
     "No release authorization",
     "Stage checksum counts include copied historical CTest records"
-  ]
+  ],
+  "local_pilot_status": "complete"
 }

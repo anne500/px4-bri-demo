@@ -223,3 +223,5 @@ Local pipeline preflight passed; nine synthetic orchestration tests implemented,
 ✅ Local pipeline offline verification: 9/9 scenarios, all eight injected failures blocked, no release authorization. [Evidence](evidence/pipeline-offline-20261213.json). Live local pilot pending.
 
 ✅ First live local end-to-end pipeline passed in 236.998 s: four engineering stages, 32 stage checksums, eligible for review without release authorization. [Live evidence](evidence/pipeline-live-20261213.json). Local readback and hosted full pipeline pending.
+
+✅ Local end-to-end pipeline milestone closed: 37/37 pipeline and stage checksums verified, 179/179 regression, 6265 SITL observations, 236.998 s total, release authorization false. Hosted full execution remains pending.
