@@ -207,3 +207,5 @@ Public reproducibility candidate generator implemented; reads frozen private arc
 Public export V2 preserves signed telemetry offsets (one observed -4000 us sample); strict order validation retained. Offline and export verification pending.
 
 Public reproducibility candidate V2 generated successfully: 52 outputs, 12516 telemetry rows and 54 checksummed files. Manual privacy review and readback pending.
+
+Public reproducibility candidate integrity verified: 54/54 checksums, 55 files, 12516 telemetry rows. Manual publication review pending; private archive unchanged.

@@ -78,3 +78,5 @@ Private reproducibility packaging PASS. Next: independent local archive readback
 Private reproducibility archive readback and preliminary privacy inventory complete. Next: allowlisted public candidate derived from verified private archive, followed by manual review.
 
 Public reproducibility candidate V2 generation PASS; four timestamp regression tests passed. Next: candidate exact membership, provenance and CSV readback, manual review, then public archive packaging.
+
+Public reproducibility candidate readback PASS; next owner privacy review, public archive packaging and draft release verification before publication.

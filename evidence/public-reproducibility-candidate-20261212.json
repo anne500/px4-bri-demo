@@ -8,6 +8,35 @@
   "checksummed_files": 54,
   "expected_regular_files": 55,
   "publication_approved": false,
-  "readback": "pending",
-  "source": "Researcher terminal transcript; candidate files not directly inspected"
+  "readback": "PASS",
+  "source": "Researcher terminal transcript; candidate files not directly inspected",
+  "checksums_readback": 54,
+  "exact_regular_files": 55,
+  "output_fingerprints_verified": 52,
+  "withheld_source_fingerprints_verified": 47,
+  "negative_relative_timestamps": 1,
+  "duplicate_or_decreasing_timestamps": 0,
+  "selected_privacy_pattern_matches": 0,
+  "candidate_disk_usage_reported": "2.0M",
+  "review_scope": "Researcher supplied verification transcript, CSV schemas and endpoint rows; no direct full candidate byte inspection",
+  "position_endpoint_flags": {
+    "both_runs": {
+      "initial_xy_z_vxy_vz": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "final_xy_z_vxy_vz": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "heading_and_bottom_valid_at_endpoints": [
+        0,
+        0
+      ]
+    }
+  }
 }
