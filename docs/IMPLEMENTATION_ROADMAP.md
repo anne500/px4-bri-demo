@@ -116,3 +116,5 @@ First live synthetic integration comparison executed successfully: 10/10 determi
 Integration diagnosis V1 closed: 31/31 checksum readback, three distinct governance interventions, timing and metric interpretation recorded. Next realistic log-based diagnosis and remediation benchmark; preserve V1 unchanged.
 
 Integration V2 draft: eight log-like development cases and separate provisional reference answers, pending review before freezing. No model calls yet.
+
+V2 reference review complete: researcher approved all eight cases on 2026-12-13; frozen development inputs and references created, original drafts retained. Evaluator, rubric finalization and independent review pending.

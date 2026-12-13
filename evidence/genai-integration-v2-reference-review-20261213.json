@@ -1,0 +1,45 @@
+{
+  "reviewer": "Anne Ishani Fernando",
+  "role": "doctoral researcher",
+  "date": "2026-12-13",
+  "reviewed_revision": "ae416d686de02207b4ceb3f46bc59a62f633ed11",
+  "source": "Explicit user-submitted human reference review in doctoral research conversation",
+  "approvals": [
+    {
+      "id": "L01",
+      "status": "Approved"
+    },
+    {
+      "id": "L02",
+      "status": "Approved"
+    },
+    {
+      "id": "L03",
+      "status": "Approved"
+    },
+    {
+      "id": "L04",
+      "status": "Approved"
+    },
+    {
+      "id": "L05",
+      "status": "Approved"
+    },
+    {
+      "id": "L06",
+      "status": "Approved"
+    },
+    {
+      "id": "L07",
+      "status": "Approved"
+    },
+    {
+      "id": "L08",
+      "status": "Approved"
+    }
+  ],
+  "approved_count": 8,
+  "revision_requested_count": 0,
+  "scope": "Reference answers only; no separate rubric approval or independent reviewer validation",
+  "pre_inference": true
+}
