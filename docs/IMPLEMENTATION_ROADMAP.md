@@ -26,3 +26,5 @@ All six run manifests revalidated: 89/89. Private evidence packaging implementat
 December 12: private evidence packaging executed successfully, 89 payloads and 96 archive members, external checksum and gzip checks passed. Public derivative and independent backup pending.
 
 December 12: public evidence candidate generation and separate checksum verification passed (39/39, 23,209 telemetry rows). Manual review and public release pending.
+
+December 12: public archive created and verified locally (40 files, 39 checksums). Owner approval and remote release verification pending.

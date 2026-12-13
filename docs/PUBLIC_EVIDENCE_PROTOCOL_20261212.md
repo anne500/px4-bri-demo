@@ -27,3 +27,7 @@ December 12 local: generator exit 0, 37 selected outputs (33 unchanged and four 
 ## Candidate review output
 
 Researcher supplied all 19 metrics files, two trial CSV schemas and sample rows, four telemetry schemas and sample rows, manifest summary and negative selected-pattern screening. No raw ULog, log or XML files listed. Results agree with prior recorded evidence. Archive preparation may proceed; owner approval and final local review of the actual candidate are required before upload. No comprehensive privacy audit or independent byte inspection is claimed. Preserve the original candidate manifest as historical preparation evidence; document any release approval separately.
+
+## Public archive verification
+
+December 12 local: public archive creation exit 0, 40 regular files, 39 candidate checksums verified before packaging and after extraction, external SHA-256 and gzip integrity passed. Reported compressed size 1.4M. SHA-256 `0e593c15612c7b771d0c8af5fd10d40ec4d332389b45c39c50f1af5dc6cc2827`. See [archive verification record](../evidence/public-archive-20261212.json). Owner approval, release publication and remote download verification pending. Original candidate and private evidence remain separate.

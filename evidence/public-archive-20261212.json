@@ -1,0 +1,18 @@
+{
+  "date_local": "2026-12-12",
+  "filename": "px4-automation-evidence-20261212-public.tar.gz",
+  "sha256": "0e593c15612c7b771d0c8af5fd10d40ec4d332389b45c39c50f1af5dc6cc2827",
+  "reported_size": "1.4M",
+  "checksum_file_bytes": 113,
+  "regular_files": 40,
+  "checksummed_files": 39,
+  "telemetry_rows": 23209,
+  "experiments": 6,
+  "exit_code": 0,
+  "archive_checksum": "PASS",
+  "gzip_integrity": "PASS",
+  "extracted_checksums": "PASS",
+  "publication_approved": false,
+  "release_published": false,
+  "provenance": "Researcher supplied local terminal output. Exact archive byte count and remote verification pending."
+}
