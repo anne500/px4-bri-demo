@@ -1,0 +1,56 @@
+{
+  "v1_commit": "d3e3390ebb980721b83c2b170a102ebeab1ec0b4",
+  "v1_export_exit_code": 1,
+  "v1_error": "Invalid telemetry timestamp order",
+  "original_ulog_fingerprints": "PASS per researcher readback",
+  "diagnostics": [
+    {
+      "run": "sitl-20261213T065355Z-NYDtAn",
+      "topic": "sensor_combined",
+      "samples": 4181,
+      "negative": 0,
+      "duplicates": 0,
+      "decreasing": 0,
+      "first_us": 4000,
+      "last_us": 16724000,
+      "interval_us": 4000
+    },
+    {
+      "run": "sitl-20261213T065355Z-NYDtAn",
+      "topic": "vehicle_local_position",
+      "samples": 2091,
+      "negative": 0,
+      "duplicates": 0,
+      "decreasing": 0,
+      "first_us": 4000,
+      "last_us": 16724000,
+      "interval_us": 8000
+    },
+    {
+      "run": "sitl-20261213T072304Z-6WBt0l",
+      "topic": "sensor_combined",
+      "samples": 4162,
+      "negative": 0,
+      "duplicates": 0,
+      "decreasing": 0,
+      "first_us": 0,
+      "last_us": 16644000,
+      "interval_us": 4000
+    },
+    {
+      "run": "sitl-20261213T072304Z-6WBt0l",
+      "topic": "vehicle_local_position",
+      "samples": 2082,
+      "negative": 1,
+      "duplicates": 0,
+      "decreasing": 0,
+      "first_us": -4000,
+      "last_us": 16644000,
+      "interval_us": 8000
+    }
+  ],
+  "cause": "V1 rejected negative offset relative to ULog reference; underlying cause of earlier sample not established",
+  "v2_policy": "Preserve signed relative offsets, reject duplicate/decreasing timestamps, retain all rows",
+  "v2_execution": "pending",
+  "source": "Researcher terminal transcript"
+}

@@ -54,3 +54,6 @@ jobs:
 
       - name: Check reproducibility public candidate syntax
         run: python3 -m py_compile scripts/prepare_public_reproducibility.py
+
+      - name: Test signed telemetry timestamps
+        run: python3 scripts/test_public_timestamps.py -v

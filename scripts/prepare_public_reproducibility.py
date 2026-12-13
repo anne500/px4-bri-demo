@@ -21,11 +21,18 @@ POSITION = ["x", "y", "z", "vx", "vy", "vz", "xy_valid", "z_valid",
 EXPECTED = {"sitl-20261213T065355Z-NYDtAn": (4181, 2091),
             "sitl-20261213T072304Z-6WBt0l": (4162, 2082)}
 PRIVATE_HASH = "8fab66beff57f7549273437d9082d8f6480bdd35cbba76181bc875060361dc78"
-SUSPECT = re.compile(r"/home/|/mnt/c/|DESKTOP-|[A-Z]:\\\\Users\\\\|api[_-]?key|access[_-]?token|authorization:|password\s*[:=]|BEGIN.*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16}|sk-[A-Za-z0-9_-]{20,}", re.I)
+SUSPECT = re.compile(r"/home/|/mnt/c/|DESKTOP-|[A-Z]:\\Users\\|api[_-]?key|access[_-]?token|authorization:|password\s*[:=]|BEGIN.*PRIVATE KEY|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|AKIA[A-Z0-9]{16}|sk-[A-Za-z0-9_-]{20,}", re.I)
 METRICS = {"checkout-pin.metrics", "checkout.metrics", "submodules.metrics",
            "clean-build.metrics", "prior-integrity.metrics", "prior-source-identity.metrics",
            "source-identity.metrics", "initial.metrics", "regression.metrics", "build.metrics"}
 ARTIFACTS = {"baseline-artifacts.sha256", "clean-artifacts.sha256", "build-artifacts.sha256"}
+
+def relative_times(timestamps, origin):
+    """Preserve signed offsets and reject non-increasing sample order."""
+    values = [int(t) - int(origin) for t in timestamps]
+    if any(b <= a for a, b in zip(values, values[1:])):
+        raise ValueError("Invalid telemetry timestamp order")
+    return values
 
 def main():
     from pyulog import ULog
@@ -130,16 +137,12 @@ def main():
                         n = len(ts)
                         if n != EXPECTED[run][idx] or any(len(data[f]) != n for f in fields):
                             raise ValueError("Unexpected telemetry shape")
+                        offsets = relative_times(ts, origin)
                         target = dest / (topic + ".csv")
                         with target.open("w", newline="", encoding="utf-8") as f:
                             writer = csv.writer(f)
                             writer.writerow(["elapsed_sim_us"] + fields)
-                            previous = None
-                            for i, timestamp in enumerate(ts):
-                                elapsed = int(timestamp) - origin
-                                if elapsed < 0 or (previous is not None and elapsed <= previous):
-                                    raise ValueError("Invalid telemetry timestamp order")
-                                previous = elapsed
+                            for i, elapsed in enumerate(offsets):
                                 vals = [data[field][i].item() for field in fields]
                                 if not all(math.isfinite(v) for v in vals):
                                     raise ValueError("Non-finite selected telemetry")
@@ -149,7 +152,10 @@ def main():
                                         "output": target.relative_to(stage).as_posix(),
                                         "output_sha256": digest(target),
                                         "transform": "allowlisted instance-0 CSV; relative to ULog start",
-                                        "fields": ["elapsed_sim_us"] + fields, "rows": n})
+                                        "fields": ["elapsed_sim_us"] + fields, "rows": n,
+                                        "negative_relative_timestamps": sum(t < 0 for t in offsets),
+                                        "minimum_relative_us": min(offsets),
+                                        "maximum_relative_us": max(offsets)})
                         total_rows += n
 
                     withheld.append({"source":run+"/telemetry.ulg","source_sha256":index[prefix+"telemetry.ulg"],"reason":"raw binary withheld; selected CSV derived"})
@@ -161,7 +167,7 @@ def main():
         (stage/"PUBLIC_MANIFEST.json").write_text(json.dumps(manifest,indent=2)+"\n")
         (stage/"EVIDENCE_GUIDE.md").write_text(
             "# PX4 reproducibility evidence candidate\n\nEight experiments. Original hashes and transformations in PUBLIC_MANIFEST.json. "
-            "CSV time is elapsed simulated microseconds from each ULog start. Gyro rad/s, acceleration m/s^2, local position m, velocity m/s. "
+            "CSV elapsed_sim_us is a signed offset in microseconds from each ULog start; negative values are retained. The finalizer position dataset has one sample at -4000 us. No rows are dropped or reordered. Gyro rad/s, acceleration m/s^2, local position m, velocity m/s. "
             "Validity flags are observations, not flight readiness. Raw logs, XML and binary ULogs remain private. "
             "Regression counts describe repeated executions, not unique tests. Manual review required.\n")
         files=sorted(p for p in stage.rglob("*") if p.is_file())
