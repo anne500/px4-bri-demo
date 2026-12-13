@@ -76,3 +76,5 @@ New private reproducibility evidence packager implemented; local execution and p
 Private reproducibility packaging PASS. Next: independent local archive readback and privacy screening, then separately generated public candidate. No raw private archive publication.
 
 Private reproducibility archive readback and preliminary privacy inventory complete. Next: allowlisted public candidate derived from verified private archive, followed by manual review.
+
+Public reproducibility candidate V2 generation PASS; four timestamp regression tests passed. Next: candidate exact membership, provenance and CSV readback, manual review, then public archive packaging.

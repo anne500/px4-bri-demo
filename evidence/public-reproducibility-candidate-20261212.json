@@ -1,0 +1,13 @@
+{
+  "generator_commit": "fff9f5e1fc769e31183f76e001af838ed5d81a85",
+  "private_archive_sha256": "8fab66beff57f7549273437d9082d8f6480bdd35cbba76181bc875060361dc78",
+  "status": "PASS",
+  "selected_outputs": 52,
+  "withheld_records": 47,
+  "telemetry_rows": 12516,
+  "checksummed_files": 54,
+  "expected_regular_files": 55,
+  "publication_approved": false,
+  "readback": "pending",
+  "source": "Researcher terminal transcript; candidate files not directly inspected"
+}

@@ -205,3 +205,5 @@ Private reproducibility archive readback verified: 95/95 internal hashes, 96 reg
 Public reproducibility candidate generator implemented; reads frozen private archive directly. Local execution and manual privacy review pending.
 
 Public export V2 preserves signed telemetry offsets (one observed -4000 us sample); strict order validation retained. Offline and export verification pending.
+
+Public reproducibility candidate V2 generated successfully: 52 outputs, 12516 telemetry rows and 54 checksummed files. Manual privacy review and readback pending.

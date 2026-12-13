@@ -51,6 +51,17 @@
   ],
   "cause": "V1 rejected negative offset relative to ULog reference; underlying cause of earlier sample not established",
   "v2_policy": "Preserve signed relative offsets, reject duplicate/decreasing timestamps, retain all rows",
-  "v2_execution": "pending",
+  "v2_execution": {
+    "commit": "fff9f5e1fc769e31183f76e001af838ed5d81a85",
+    "status": "PASS",
+    "offline_tests_passed": 4,
+    "offline_tests_failed": 0,
+    "exit_code": 0,
+    "selected_outputs": 52,
+    "withheld_records": 47,
+    "telemetry_rows": 12516,
+    "checksummed_files": 54,
+    "publication_approved": false
+  },
   "source": "Researcher terminal transcript"
 }
