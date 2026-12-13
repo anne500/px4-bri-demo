@@ -13,3 +13,7 @@ Generic log-pattern comparator is deliberately limited and developed with knowle
 ## Offline verification
 
 Researcher terminal readback PASS: seven test methods in 0.007 s, eight frozen input and baseline output contracts verified, exit 0. [Evidence](../evidence/genai-integration-v2-offline-20261213.json). No live model calls performed. Next execute eight advisory model calls; preserve original responses before human scoring. Rubric remains provisional.
+
+## Initial V2 live run (preserve unchanged)
+
+Run integration-logs-v2-hnrvl9i6 completed eight calls, exit 0, no execution errors. Disposition scores against approved references: rules 7/8, model 2/8 (all REVIEW), hybrid 7/8; five policy disagreements corrected. All three missed L04. Source inspection found an overescaped literal-plus regex in the rule comparator. Offline contract tests did not test reference disposition accuracy. Preserve original implementation and results; separate regression test and corrected version after evidence readback. Human qualitative scoring and manifest verification pending. No release authorization.

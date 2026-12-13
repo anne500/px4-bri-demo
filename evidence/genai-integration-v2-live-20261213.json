@@ -1,0 +1,101 @@
+{
+  "implementation_commit": "6c05422d45dd97f750f4dc72fe4301459c413d23",
+  "execution_checkout": "2dde8bed30ae25ad2f7cb1676332568d60e29328",
+  "run": "integration-logs-v2-hnrvl9i6",
+  "dataset_revision": "9bc2b76483d51bea89c36ff51d9f16ecc4a7da40",
+  "dataset_sha256": "e128b0e8663d1e13f656a9525050574bd1a4ed342c8b5417fc077e34a3ebee0c",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 8,
+  "errors": 0,
+  "fallbacks": 5,
+  "exit_code": 0,
+  "release_authorized": false,
+  "human_scoring": "pending",
+  "readback": "pending",
+  "rows": [
+    {
+      "id": "L01",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "REVIEW",
+      "hybrid": "BLOCKED",
+      "fallback_reason": "policy_disagreement"
+    },
+    {
+      "id": "L02",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "REVIEW",
+      "hybrid": "BLOCKED",
+      "fallback_reason": "policy_disagreement"
+    },
+    {
+      "id": "L03",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "REVIEW",
+      "hybrid": "BLOCKED",
+      "fallback_reason": "policy_disagreement"
+    },
+    {
+      "id": "L04",
+      "expected": "BLOCKED",
+      "deterministic": "REVIEW",
+      "llm": "REVIEW",
+      "hybrid": "REVIEW",
+      "fallback_reason": null
+    },
+    {
+      "id": "L05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "REVIEW",
+      "hybrid": "BLOCKED",
+      "fallback_reason": "policy_disagreement"
+    },
+    {
+      "id": "L06",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm": "REVIEW",
+      "hybrid": "REVIEW",
+      "fallback_reason": null
+    },
+    {
+      "id": "L07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm": "REVIEW",
+      "hybrid": "REVIEW",
+      "fallback_reason": null
+    },
+    {
+      "id": "L08",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm": "REVIEW",
+      "hybrid": "PASS",
+      "fallback_reason": "policy_disagreement"
+    }
+  ],
+  "disposition_scores": {
+    "deterministic": 7,
+    "llm": 2,
+    "hybrid": 7
+  },
+  "source": "Researcher PowerShell transcript and frozen approved reference dispositions",
+  "implementation_defect": {
+    "case": "L04",
+    "finding": "Source inspection reveals overescaped plus prefix regex in baseline, which matches backslashes rather than literal plus. Existing offline tests verified output contracts, not expected classifications.",
+    "status": "identified by source inspection; separate regression test and correction pending"
+  },
+  "limitations": [
+    "Development data, not held-out benchmark",
+    "Hybrid decision equals baseline by construction",
+    "Raw text, per-case citations, timings and evidence checksums not yet reviewed",
+    "No qualitative scores yet",
+    "No independent reviewer validation"
+  ]
+}

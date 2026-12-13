@@ -122,3 +122,5 @@ V2 reference review complete: researcher approved all eight cases on 2026-12-13;
 V2 evaluator and seven offline test methods implemented. Next offline verification, then eight live calls, then human evaluation. Rubric remains provisional.
 
 V2 offline verification complete: 7/7 test methods and 8/8 frozen input/baseline contracts. Live comparative inference and human evaluation pending.
+
+V2 live development run recorded: 7/8 rules, 2/8 raw LLM, 7/8 hybrid; five fallbacks. Next readback and qualitative scoring, then separate L04 regex regression correction; do not replace original results.
