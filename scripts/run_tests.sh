@@ -2,6 +2,7 @@
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 require_source
 new_run tests
+enable_evidence_finalization tests
 cd "$PX4_DIR"
 # Preserve initial test invocation even if it fails; never overwrite failure evidence.
 initial=0

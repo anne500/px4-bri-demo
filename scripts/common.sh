@@ -33,3 +33,9 @@ record() {
   printf 'exit_code=%s\nwall_seconds=%s\n' "$rc" "$((end-start))" > "$RUN/$label.metrics"
   return "$rc"
 }
+
+# Install only for new runs migrated to the shared finalizer.
+enable_evidence_finalization() {
+  EVIDENCE_KIND="$1"
+  trap 'rc=$?; trap - EXIT; set +e; python3 "$ROOT/scripts/finalize_evidence.py" "$RUN" "$EVIDENCE_KIND" "$rc"; final_rc=$?; if (( rc != 0 )); then exit "$rc"; fi; exit "$final_rc"' EXIT
+}

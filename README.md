@@ -171,3 +171,5 @@ Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checks
 ✅ Fresh-build SITL V2: 4/4 observation commands, natural PX4 exit 0, targeted Gazebo cleanup, zero residual processes and telemetry dropouts. [Runtime results](evidence/clean-build-sitl-20261212.json). Local evidence readback pending.
 
 ✅ Local functional reproducibility milestone: 47/47 clean-build phase evidence checksums, 358/358 repeated test executions and 4/4 SITL observations. [Assessment and limitations](docs/LOCAL_REPRODUCIBILITY_ASSESSMENT_20261212.md).
+
+Shared evidence finalization V1 implemented for new build, test and SITL runs; offline verification pending. [Protocol](docs/EVIDENCE_FINALIZATION.md).

@@ -39,3 +39,6 @@ jobs:
 
       - name: Test canonical submodule identity
         run: python3 scripts/test_compare_submodules.py
+
+      - name: Test shared evidence finalizer
+        run: python3 scripts/test_finalize_evidence.py

@@ -2,6 +2,7 @@
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 require_source
 new_run build
+enable_evidence_finalization build
 cd "$PX4_DIR"
 record build make -j"${JOBS:-4}" px4_sitl_default
 exe=build/px4_sitl_default/bin/px4

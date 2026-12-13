@@ -46,3 +46,5 @@ Fresh regression evidence readback PASS: 12/12 checksums, 4/4 post-test artifact
 Fresh default SITL V2 runtime PASS: fresh binary fingerprint, 4/4 observation commands, natural PX4 exit 0, targeted Gazebo cleanup, zero dropouts and residual processes. Evidence readback and consolidated assessment next.
 
 Local functional reproducibility milestone complete (47/47 evidence records). Next: shared evidence finalization and offline verification, then CI/CD. New raw evidence packaging and independent reproduction remain open.
+
+Shared evidence finalizer V1 implemented for build, tests and SITL; offline and runtime verification pending. Existing experimental runs preserved.
