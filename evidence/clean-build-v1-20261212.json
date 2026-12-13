@@ -1,0 +1,17 @@
+{
+  "run": "clean-build-20261213T060837Z-HJAhFL",
+  "implementation_commit": "a781b3792eae727b851ebc0fe5bd669a66416fdc",
+  "exit_code": 1,
+  "compilation_started": false,
+  "baseline_submodules": 46,
+  "fresh_submodules": 46,
+  "revision_path_differences": 0,
+  "description_differences": 11,
+  "original_evidence_checksums_passed": 11,
+  "baseline_artifact_checksums_passed": 2,
+  "build_directory_absent": true,
+  "fresh_checkout_gib_reported": 2.8,
+  "windows_free_gib_reported": 42,
+  "root_cause": "Raw submodule status comparison included descriptive references; canonical paths and commit IDs match.",
+  "source": "Researcher terminal output, December 12 PST; local evidence not independently accessed."
+}

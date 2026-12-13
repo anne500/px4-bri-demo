@@ -4,4 +4,6 @@ Preserve the existing PX4 checkout and its two artifact hashes. Create a separat
 
 `PX4_DIR=$HOME/doctoral-research/px4/PX4-Autopilot bash scripts/run_clean_build.sh $HOME/doctoral-research/px4/PX4-Autopilot-clean-20261212`
 
-Implementation pending execution.
+V1 stopped before compilation: 46/46 source identities matched after normalization; 11 descriptive labels differed, 11/11 evidence checksums and both baseline hashes passed. V2 canonical comparison rejects invalid states, duplicate paths, missing records and changed hashes. Explicit resume-prebuild mode creates a new evidence run, verifies prior checksums, compares prior source and baseline artifact hashes, verifies current clean source and absent build directory. No clone or submodule update in resume mode. V2 execution and regression testing pending.
+
+Resume: `bash scripts/run_clean_build.sh "$HOME/doctoral-research/px4/PX4-Autopilot-clean-20261212" --resume-prebuild runs/clean-build-20261213T060837Z-HJAhFL`

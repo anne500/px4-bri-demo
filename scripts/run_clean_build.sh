@@ -3,9 +3,16 @@
 source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 BASELINE="$PX4_DIR"
 require_source
-[[ $# == 1 ]] || { echo "Usage: $0 NEW_CHECKOUT_PATH" >&2; exit 2; }
+[[ $# == 1 || ( $# == 3 && "$2" == "--resume-prebuild" ) ]] || { echo "Usage: $0 CHECKOUT_PATH [--resume-prebuild V1_RUN_PATH]" >&2; exit 2; }
+PRIOR=""
+if [[ $# == 3 ]]; then PRIOR="$(realpath "$3")"; fi
 CLEAN="$(realpath -m "$1")"
-[[ ! -e "$CLEAN" && ! -L "$CLEAN" ]] || { echo "Checkout already exists" >&2; exit 1; }
+if [[ -z "$PRIOR" ]]; then
+  [[ ! -e "$CLEAN" && ! -L "$CLEAN" ]] || { echo "Checkout already exists" >&2; exit 1; }
+else
+  [[ -d "$CLEAN/.git" && ! -e "$CLEAN/build" && ! -L "$CLEAN/build" ]] || { echo "Resume requires a separate checkout without build artifacts" >&2; exit 1; }
+  case "$PRIOR/" in "$ROOT/runs/clean-build-"*/) ;; *) echo "Invalid prior run" >&2; exit 1;; esac
+fi
 case "$CLEAN/" in "$BASELINE/"*|"$ROOT/"*) echo "Use a separate sibling checkout" >&2; exit 1;; esac
 [[ -d "$(dirname "$CLEAN")" ]] || exit 1
 exec 9>"$ROOT/runs-concurrency.lock"
@@ -23,15 +30,28 @@ trap 'rc=$?; printf "exit_code=%s\n" "$rc" > "$RUN/outcome.txt"; (cd "$RUN" && f
 exe=build/px4_sitl_default/bin/px4
 sbom=build/px4_sitl_default/px4_sitl_default.sbom.spdx.json
 (cd "$BASELINE" && sha256sum "$exe" "$sbom") > "$RUN/baseline-artifacts.sha256"
-record checkout git clone --no-local --no-checkout "$BASELINE" "$CLEAN"
-record checkout-pin git -C "$CLEAN" checkout --detach "$PIN"
-git -C "$CLEAN" remote set-url origin https://github.com/PX4/PX4-Autopilot.git
-record submodules git -C "$CLEAN" submodule update --init --recursive --jobs 4
+if [[ -z "$PRIOR" ]]; then
+  record checkout git clone --no-local --no-checkout "$BASELINE" "$CLEAN"
+  record checkout-pin git -C "$CLEAN" checkout --detach "$PIN"
+  git -C "$CLEAN" remote set-url origin https://github.com/PX4/PX4-Autopilot.git
+  record submodules git -C "$CLEAN" submodule update --init --recursive --jobs 4
+else
+  record prior-integrity bash -c 'cd "$1" && sha256sum -c SHA256SUMS.txt' _ "$PRIOR"
+  grep -qx 'exit_code=1' "$PRIOR/outcome.txt"
+  [[ ! -e "$PRIOR/clean-build.log" && ! -e "$PRIOR/build-preconditions.txt" ]]
+  [[ "$(cat "$PRIOR/source-commit.txt")" == "$PIN" ]]
+  cmp "$PRIOR/baseline-artifacts.sha256" "$RUN/baseline-artifacts.sha256"
+  printf 'prior_run=%s\nmode=resume-prebuild\n' "$(basename "$PRIOR")" > "$RUN/resume.txt"
+fi
 PX4_DIR="$CLEAN"
 require_source
 git -C "$CLEAN" submodule status --recursive > "$RUN/clean-submodules.txt"
-cmp "$RUN/submodules.txt" "$RUN/clean-submodules.txt"
-[[ ! -e "$CLEAN/build" ]] || { echo "Unexpected existing build directory" >&2; exit 1; }
+record source-identity python3 "$ROOT/scripts/compare_submodules.py" "$RUN/submodules.txt" "$RUN/clean-submodules.txt"
+if [[ -n "$PRIOR" ]]; then
+  record prior-source-identity python3 "$ROOT/scripts/compare_submodules.py" "$PRIOR/clean-submodules.txt" "$RUN/clean-submodules.txt"
+fi
+git -C "$CLEAN" submodule foreach --recursive 'test -z "$(git status --porcelain --untracked-files=normal)"' > "$RUN/submodule-cleanliness.txt"
+[[ ! -e "$CLEAN/build" && ! -L "$CLEAN/build" ]] || { echo "Unexpected existing build directory" >&2; exit 1; }
 printf 'fresh_build_directory_absent=true\nccache_disable=%s\njobs=%s\n' "$CCACHE_DISABLE" "${JOBS:-4}" > "$RUN/build-preconditions.txt"
 { uname -a; gcc --version; cmake --version; ninja --version; python3 --version; free -h; df -h "$CLEAN"; } > "$RUN/environment.txt"
 cd "$CLEAN"

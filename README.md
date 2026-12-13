@@ -157,3 +157,5 @@ V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup 
 ### 🧪 Clean-build experiment
 
 [Separate-checkout protocol](docs/CLEAN_BUILD_EXPERIMENT.md): preserve baseline artifacts, compile fresh with cache disabled, compare hashes and SBOM. Execution pending.
+
+Clean-build V1 exposed a false rejection from Git descriptive labels; all 46 commit/path identities matched. V2 adds canonical comparison and guarded prebuild resume. [V1 evidence](evidence/clean-build-v1-20261212.json).
