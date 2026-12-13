@@ -60,3 +60,6 @@ jobs:
 
       - name: Check deterministic pipeline syntax
         run: python3 -m py_compile scripts/run_pipeline.py
+
+      - name: Test local pipeline orchestration with synthetic evidence
+        run: python3 scripts/test_pipeline.py -v
