@@ -169,3 +169,5 @@ Clean-build evidence readback: 134 seconds, 19/19 checksums and 249/249 SBOM nam
 Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checksums after testing, both invocations exit 0. Fresh default SITL runtime validation pending.
 
 ✅ Fresh-build SITL V2: 4/4 observation commands, natural PX4 exit 0, targeted Gazebo cleanup, zero residual processes and telemetry dropouts. [Runtime results](evidence/clean-build-sitl-20261212.json). Local evidence readback pending.
+
+✅ Local functional reproducibility milestone: 47/47 clean-build phase evidence checksums, 358/358 repeated test executions and 4/4 SITL observations. [Assessment and limitations](docs/LOCAL_REPRODUCIBILITY_ASSESSMENT_20261212.md).

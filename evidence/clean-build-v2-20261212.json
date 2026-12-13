@@ -50,5 +50,5 @@
   "windows_free_gib_reported": 41,
   "clean_checkout_gib_reported": 3.4,
   "clean_build_mib_reported": 559,
-  "fresh_sitl_validation": "PASS: fresh binary fingerprint matched; see clean-build-sitl-20261212.json"
+  "fresh_sitl_validation": "PASS: 4/4 observations and 5/5 evidence checksums; original telemetry fingerprint and both sets of default artifacts reverified"
 }

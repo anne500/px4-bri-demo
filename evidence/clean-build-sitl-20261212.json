@@ -38,6 +38,11 @@
   },
   "wall_seconds": 31.348,
   "experiment_exit_code": 0,
-  "local_evidence_readback": "pending",
-  "source": "Researcher supplied terminal output, December 12 PST; local files not directly inspected. Process identifiers and absolute paths omitted."
+  "local_evidence_readback": "PASS",
+  "source": "Researcher supplied terminal output, December 12 PST; local files not directly inspected. Process identifiers and absolute paths omitted.",
+  "checksums_passed": 5,
+  "manifest_generated_retrospectively": true,
+  "original_telemetry_hash_readback": "PASS",
+  "baseline_artifact_readback_passed": 2,
+  "clean_artifact_readback_passed": 2
 }

@@ -21,3 +21,5 @@ Regression evidence readback: initial build-and-test invocation 430 s, regressio
 ## Fresh default executable SITL
 
 Run sitl-20261213T065355Z-NYDtAn passed controller V2, all four observation commands, natural PX4 exit 0 and acknowledged shutdown. One residual Gazebo process required targeted SIGTERM; none remained. The fresh executable SHA-256 matched the clean-build record. ULog: 3809145 bytes, 86 datasets, 0 dropouts, no corruption, 4181 sensor and 2091 position samples, 16.724 simulated seconds, 31.348 wall seconds. Local evidence readback and post-SITL artifact verification pending. See [runtime evidence](../evidence/clean-build-sitl-20261212.json). This is same-machine functional repeatability for selected observations, not flight readiness, binary reproducibility, or independent replication.
+
+Final readback PASS: 47/47 clean-build phase evidence checksums, 4/4 original/fresh artifact hashes, original telemetry fingerprint matched. SITL manifest generated retrospectively. See [local assessment](LOCAL_REPRODUCIBILITY_ASSESSMENT_20261212.md).
