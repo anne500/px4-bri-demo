@@ -17,3 +17,5 @@ Compared with the original three serial controls (98, 106, 101 shell seconds; me
 [Structured evidence](../evidence/partitioned-20261212.json) derives from supplied transcript and JUnit-derived summary. The directory listing contains 23 raw files; checksums and public privacy review pending. December 11 release unchanged.
 
 Next: preserve raw evidence, simulation lifecycle automation, hosted PX4 CI and agent evaluation. Use this deterministic intervention as an additional conventional comparison baseline.
+
+Subsequent local SHA-256 verification passed 23/23 files. Cumulative December 12 evidence verification: 79/79. Original files remain local; public review pending.
