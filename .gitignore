@@ -11,3 +11,5 @@ __pycache__/
 /runs/
 
 /runs-concurrency.lock
+
+/pipeline.lock
