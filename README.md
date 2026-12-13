@@ -251,3 +251,5 @@ Integration diagnosis evaluator V1 implemented: frozen ten-case synthetic pilot,
 Integration V2 [draft protocol](docs/INTEGRATION_V2_PROTOCOL.md): observed-record summaries and synthetic log-like diagnosis cases; reference review pending.
 
 ✅ Integration V2 researcher reference review: 8/8 approved before inference. [Frozen development inputs](evaluation/integration-logs-v2.json) · [Review record](evidence/genai-integration-v2-reference-review-20261213.json). Independent validation and live evaluation pending.
+
+V2 development evaluator implemented: log-pattern baseline, raw model and advisory hybrid. Offline verification and human scoring pending.

@@ -75,3 +75,6 @@ jobs:
 
       - name: Test synthetic integration diagnosis evaluator
         run: python3 scripts/test_evaluate_integration.py -v
+
+      - name: Test V2 log diagnosis evaluator
+        run: python3 scripts/test_evaluate_integration_v2.py -v

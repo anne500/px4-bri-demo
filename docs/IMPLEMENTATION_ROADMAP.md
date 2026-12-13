@@ -118,3 +118,5 @@ Integration diagnosis V1 closed: 31/31 checksum readback, three distinct governa
 Integration V2 draft: eight log-like development cases and separate provisional reference answers, pending review before freezing. No model calls yet.
 
 V2 reference review complete: researcher approved all eight cases on 2026-12-13; frozen development inputs and references created, original drafts retained. Evaluator, rubric finalization and independent review pending.
+
+V2 evaluator and seven offline test methods implemented. Next offline verification, then eight live calls, then human evaluation. Rubric remains provisional.
