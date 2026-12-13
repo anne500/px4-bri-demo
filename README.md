@@ -175,3 +175,5 @@ Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checks
 Shared evidence finalization V1 implemented for new build, test and SITL runs; offline verification pending. [Protocol](docs/EVIDENCE_FINALIZATION.md).
 
 Evidence finalization offline verification: 20/20 local tests and hosted CI passed. EXIT handler fixture tests added; live integration pending.
+
+Evidence EXIT handler: 5/5 subprocess fixture tests passed locally, hosted CI passed. Live wrapper integration remains pending.

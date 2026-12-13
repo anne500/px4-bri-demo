@@ -5,3 +5,5 @@ New build, tests and SITL runs install an EXIT trap after run creation. The fina
 Run `python3 scripts/test_finalize_evidence.py`. Runtime integration remains unverified until a new experiment is executed.
 
 Offline V1 verification: 20/20 tests passed locally and GitHub Actions run 49079788469 succeeded for 034f39c. Added five subprocess tests of the production Bash EXIT trap. Corrected run_tests.sh to return a nonzero initial invocation status even after successful diagnostic regression. New behavioral tests and live integration pending. No previous run modified.
+
+EXIT handler verification: all five subprocess fixture tests passed (0.250 s), all eight finalizer tests passed again (0.028 s), and hosted CI run 49079938526 succeeded at 63706fd. Live build/test/SITL wrapper integration remains pending. The fixture tests exercise the EXIT handler directly, not the initial-make-failure branch of run_tests.sh.

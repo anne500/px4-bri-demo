@@ -14,7 +14,20 @@
     "run_id": 49079788469,
     "conclusion": "success"
   },
-  "exit_handler_tests": "pending",
+  "exit_handler_tests": {
+    "commit": "63706fd31569a249a570e9ce2a57ee10b5397ea6",
+    "passed": 5,
+    "failed": 0,
+    "seconds": 0.25,
+    "finalizer_rerun_passed": 8,
+    "finalizer_rerun_seconds": 0.028,
+    "json_checks": 17,
+    "svg_checks": 12,
+    "github_actions": {
+      "run_id": 49079938526,
+      "conclusion": "success"
+    }
+  },
   "live_integration": "pending",
   "source": "Researcher terminal transcript and GitHub Actions API"
 }
