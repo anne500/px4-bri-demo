@@ -69,3 +69,6 @@ jobs:
 
       - name: Check integration model adapter syntax
         run: python3 -m py_compile scripts/run_integration_agent.py
+
+      - name: Test synthetic integration diagnosis evaluator
+        run: python3 scripts/test_evaluate_integration.py -v
