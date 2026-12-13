@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "packaging_repository_commit": "c9f30081d176d6f2b5eac6b255001380600d3ad5",
+  "proposed_tag": "v0.3.0-reproducibility",
+  "archive": "px4-reproducibility-evidence-20261212-public.tar.gz",
+  "bytes": 760396,
+  "sha256": "67b541afa6ee3717dcd149a5a6b6e3cbab26003bbf25f3b7f3eee3989a4cc4b8",
+  "checksum_bytes": 118,
+  "archive_mode": "0600",
+  "checksum_mode": "0600",
+  "candidate_checksums": 54,
+  "regular_files_verified": 55,
+  "selected_outputs": 52,
+  "telemetry_rows": 12516,
+  "exit_code": 0,
+  "gzip_integrity": "PASS",
+  "publication_approved": false,
+  "remote_verification": "pending",
+  "source": "Researcher terminal transcript; local bytes not directly inspected"
+}
