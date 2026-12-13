@@ -30,8 +30,31 @@
   "source": "Researcher PowerShell transcript",
   "limitations": [
     "Single successful all-ID selection task; not semantic reasoning evaluation",
-    "Raw request/response and manifest not yet inspected",
     "No independent reproduction or model advantage established",
-    "Historical evidence only"
-  ]
+    "Historical evidence only",
+    "Request bytes not displayed; manifest and payload hashes verified by researcher, not independently authenticated",
+    "Windows-created evidence files have mode 0644 in WSL; do not assume private permissions"
+  ],
+  "readback": {
+    "status": "PASS",
+    "exit_code": 0,
+    "checksums": 3,
+    "manifest_sha256": "d3d5a9d0d05e305b3ae3d2f1268fd0f846e1fbffc789891c0e018a88994fc2b6",
+    "response": {
+      "model": "qwen3.5:4b",
+      "created_at": "2026-12-13T09:16:28.5152828Z",
+      "done": true,
+      "done_reason": "stop",
+      "prompt_eval_cached_count": 0,
+      "evidence_ids": [
+        "local.source_commit",
+        "local.integration_status",
+        "local.submodules",
+        "hosted.source_commit",
+        "hosted.integration_status",
+        "hosted.submodules"
+      ]
+    },
+    "source": "Researcher Ubuntu terminal transcript; GNU sha256sum verification and raw response readback"
+  }
 }

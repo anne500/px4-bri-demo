@@ -104,3 +104,5 @@ GenAI evidence interface offline verification PASS (7/7). Next verify existing W
 Existing Windows Ollama verified; first bounded integration model adapter implemented. Next verify loopback access and run one live evidence selection.
 
 First live Qwen integration evidence selection PASS (6/6 IDs, 42.344 s); raw evidence readback pending. Next nontrivial integration diagnosis scenarios and deterministic comparator.
+
+First live integration contract pilot closed with 3/3 checksum readback. Ten synthetic diagnosis cases defined in evaluation/integration-scenarios-v1.json; evaluator and inference pending.

@@ -9,3 +9,5 @@ Windows Ollama 0.40.21 API verified by researcher; existing qwen3.5:4b digest d8
 ## First live integration inference
 
 Run agent-integration-t8q544b7 PASS, exit 0, six required IDs selected, release_authorized false, 42.344 s wall time. Windows Python and loopback Ollama used via WSL filesystem with repository-specific Git ownership exception. [Research result](../evidence/genai-integration-live-20261213.json). Raw response and checksum readback pending. This is a connectivity and contract pilot only; next evaluate nontrivial diagnosis and evidence selection against deterministic baseline.
+
+First live inference readback completed: 3/3 checksum records, raw response contains six required IDs, stop completion, zero cached prompt tokens. Windows-created files show 0644 permissions in WSL; do not assume confidentiality. Next experiment: frozen synthetic integration scenarios V1, not live engineering failures. Compare raw model diagnosis, deterministic rules, and hybrid output validation separately. No release authority.
