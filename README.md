@@ -197,3 +197,5 @@ Controlled test-wrapper failure fixtures implemented (four synthetic scenarios);
 ✅ Controlled wrapper verification: 4/4 scenarios, 36/36 synthetic checksums; initial failure preserved despite passing diagnostic regression. [Finalization assessment](docs/EVIDENCE_FINALIZATION_ASSESSMENT_20261212.md). New evidence packaging next.
 
 Private reproducibility evidence packager implemented for eight runs (87 records). [Archive protocol](docs/REPRODUCIBILITY_ARCHIVE_PROTOCOL.md). Local packaging and public privacy review pending.
+
+✅ Private reproducibility archive created: 87 payload files, eight manifests, 96 regular members; internal validation passed. External readback and privacy review pending. [Packaging evidence](evidence/reproducibility-packaging-20261212.json).

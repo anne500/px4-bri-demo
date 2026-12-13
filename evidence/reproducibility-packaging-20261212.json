@@ -1,0 +1,26 @@
+{
+  "packaging_commit": "c812bf81245e18acf6c0c5f30a92e58aefc29512",
+  "status": "PASS",
+  "classification": "PRIVATE; publication review required",
+  "archive": "px4-reproducibility-evidence-20261212-private.tar.gz",
+  "bytes": 3147974,
+  "sha256": "8fab66beff57f7549273437d9082d8f6480bdd35cbba76181bc875060361dc78",
+  "payload_files": 87,
+  "run_manifests": 8,
+  "archive_members": 96,
+  "exit_code": 0,
+  "run_counts": {
+    "clean-build-20261213T060837Z-HJAhFL": 11,
+    "clean-build-20261213T062645Z-7V62ns": 19,
+    "tests-20261213T063442Z-11gmfr": 12,
+    "sitl-20261213T065355Z-NYDtAn": 5,
+    "build-20261213T070716Z-Qw5cjg": 6,
+    "tests-20261213T070947Z-XNzYjM": 14,
+    "tests-20261213T071542Z-x6a5rh": 14,
+    "sitl-20261213T072304Z-6WBt0l": 6
+  },
+  "internal_archive_verification": "PASS per packager output",
+  "external_readback": "pending",
+  "public_privacy_review": "pending",
+  "source": "Researcher supplied terminal transcript; local archive bytes not directly inspected; personal path omitted"
+}
