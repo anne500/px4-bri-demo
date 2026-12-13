@@ -173,3 +173,5 @@ Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checks
 ✅ Local functional reproducibility milestone: 47/47 clean-build phase evidence checksums, 358/358 repeated test executions and 4/4 SITL observations. [Assessment and limitations](docs/LOCAL_REPRODUCIBILITY_ASSESSMENT_20261212.md).
 
 Shared evidence finalization V1 implemented for new build, test and SITL runs; offline verification pending. [Protocol](docs/EVIDENCE_FINALIZATION.md).
+
+Evidence finalization offline verification: 20/20 local tests and hosted CI passed. EXIT handler fixture tests added; live integration pending.

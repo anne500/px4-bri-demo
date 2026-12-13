@@ -48,3 +48,5 @@ Fresh default SITL V2 runtime PASS: fresh binary fingerprint, 4/4 observation co
 Local functional reproducibility milestone complete (47/47 evidence records). Next: shared evidence finalization and offline verification, then CI/CD. New raw evidence packaging and independent reproduction remain open.
 
 Shared evidence finalizer V1 implemented for build, tests and SITL; offline and runtime verification pending. Existing experimental runs preserved.
+
+Finalizer offline V1 verified locally and in hosted CI. Added EXIT handler subprocess fixtures and fail-closed initial test status propagation; verification pending.

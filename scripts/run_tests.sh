@@ -20,3 +20,6 @@ if len(cases) != 179 or bad:
     raise SystemExit(f"Expected 179 passing tests, found {len(cases)} cases, {len(bad)} unsuccessful")
 print("179/179 regression cases passed")
 PY
+
+# A passing diagnostic regression must not erase an initial invocation failure.
+exit "$initial"

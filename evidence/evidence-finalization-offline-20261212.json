@@ -1,0 +1,20 @@
+{
+  "implementation_commit": "034f39c553e88ee124456b4b8997823c29e01247",
+  "local": {
+    "finalizer_tests": 8,
+    "comparator_tests": 8,
+    "sitl_console_tests": 4,
+    "failed": 0,
+    "finalizer_seconds": 0.025,
+    "json_checks": 16,
+    "svg_checks": 12,
+    "bash_syntax_checks": 4
+  },
+  "github_actions": {
+    "run_id": 49079788469,
+    "conclusion": "success"
+  },
+  "exit_handler_tests": "pending",
+  "live_integration": "pending",
+  "source": "Researcher terminal transcript and GitHub Actions API"
+}
