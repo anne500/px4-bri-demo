@@ -45,3 +45,6 @@ jobs:
 
       - name: Test evidence EXIT handler
         run: python3 scripts/test_evidence_exit_handler.py
+
+      - name: Test complete test wrapper with synthetic commands
+        run: python3 scripts/test_test_wrapper.py -v
