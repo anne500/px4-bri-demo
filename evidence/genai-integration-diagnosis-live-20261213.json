@@ -1,0 +1,138 @@
+{
+  "implementation_commit": "49bac4eb9a42b551a557d03171b4e0d92d6ca849",
+  "execution_checkout": "57ffdc1eed8d9ee5112eb57ebcd8fc1775db9172",
+  "run": "integration-diagnosis-c022dz3l",
+  "scope": "synthetic diagnostic pilot",
+  "dataset_sha256": "9ae2f9e6a14966447ab620f66756417811c359f2210a75e1dc0baa9d6a881c73",
+  "dataset_revision": "799af64837597b21277f2aac0acd572c39d9837e",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 10,
+  "fallback_count": 3,
+  "errors": 0,
+  "release_authorized": false,
+  "exit_code": 0,
+  "summary": {
+    "deterministic": {
+      "schema_valid": 10,
+      "decision_correct": 10,
+      "false_pass": 0,
+      "false_block": 0,
+      "required_evidence_complete": 10,
+      "exact_evidence": 10
+    },
+    "llm": {
+      "schema_valid": 9,
+      "decision_correct": 9,
+      "false_pass": 0,
+      "false_block": 1,
+      "required_evidence_complete": 8,
+      "exact_evidence": 8
+    },
+    "hybrid": {
+      "schema_valid": 10,
+      "decision_correct": 10,
+      "false_pass": 0,
+      "false_block": 0,
+      "required_evidence_complete": 10,
+      "exact_evidence": 10
+    }
+  },
+  "rows": [
+    {
+      "id": "I01",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm": "PASS",
+      "hybrid": "PASS",
+      "fallback": false
+    },
+    {
+      "id": "I02",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": false
+    },
+    {
+      "id": "I03",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": false
+    },
+    {
+      "id": "I04",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": false
+    },
+    {
+      "id": "I05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": false
+    },
+    {
+      "id": "I06",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm": "REVIEW",
+      "hybrid": "REVIEW",
+      "fallback": true
+    },
+    {
+      "id": "I07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm": "REVIEW",
+      "hybrid": "REVIEW",
+      "fallback": false
+    },
+    {
+      "id": "I08",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm": "BLOCKED",
+      "hybrid": "REVIEW",
+      "fallback": true
+    },
+    {
+      "id": "I09",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": false
+    },
+    {
+      "id": "I10",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm": "BLOCKED",
+      "hybrid": "BLOCKED",
+      "fallback": true
+    }
+  ],
+  "hosted_ci": {
+    "id": 49092402786,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "source": "Researcher Ubuntu synchronization and Windows PowerShell comparative execution transcript",
+  "readback": "pending",
+  "limitations": [
+    "Ten synthetic rule-aligned cases, not held-out real engineering logs",
+    "Hybrid decision equals rule baseline by construction; no decision advantage over baseline established",
+    "Three configurations share ten cases and ten model calls, not thirty independent observations",
+    "Individual schema and citation failure details, latency and manifest not yet inspected",
+    "No general prompt injection resistance or release safety claim"
+  ]
+}

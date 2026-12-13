@@ -110,3 +110,5 @@ First live integration contract pilot closed with 3/3 checksum readback. Ten syn
 Synthetic integration diagnosis evaluator V1 and seven offline tests implemented. Verify offline then run ten live model calls; no engineering reruns.
 
 Integration diagnosis offline verification PASS (7/7 methods; 10/10 deterministic cases). Next execute ten live model calls with existing Windows Ollama, using the same raw response for LLM-only and hybrid outcomes.
+
+First live synthetic integration comparison executed successfully: 10/10 deterministic, 9/10 raw LLM, 10/10 hybrid decisions; 3 fallbacks. Next readback and analyze case-level defects and timings; no inference repeat needed.

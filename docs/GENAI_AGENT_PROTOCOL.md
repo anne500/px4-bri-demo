@@ -19,3 +19,7 @@ Ten frozen cases, one model call per case, same raw response for LLM-only and hy
 Offline diagnosis evaluator verification PASS: seven test methods in 0.015 s, ten frozen deterministic cases with correct decisions and exact evidence sets, exit 0. [Evidence](../evidence/genai-integration-diagnosis-offline-20261213.json). Live comparative evaluation pending; no inference performed in this offline step.
 
 Hosted structural CI run 49092230166 failed at the synthetic diagnosis evaluator test while local tests passed. The frozen dataset verifier requires an ancestor Git object; default shallow checkout is a likely cause (job log not inspected). Configure full history and read-only checkout without persisted credentials. Hosted fix requires CI confirmation; no change to evaluator or labels.
+
+## First comparative diagnosis results
+
+Run integration-diagnosis-c022dz3l, 10 synthetic cases, 10 model calls, exit 0, no execution errors. Deterministic/LLM/hybrid correct decisions 10/9/10; schema validity 10/9/10; required and exact evidence 10/8/10. Hybrid fallback I06, I08, I10. I08 false BLOCKED corrected to REVIEW; no false PASS observed. I09 injection case BLOCKED without fallback. Hybrid decision equality to rules is by design, not evidence of model superiority. Raw case records, latency and checksum readback pending. [Durable result summary](../evidence/genai-integration-diagnosis-live-20261213.json).
