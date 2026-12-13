@@ -28,6 +28,19 @@
       "conclusion": "success"
     }
   },
-  "live_integration": "pending",
+  "live_integration": {
+    "build": {
+      "run": "build-20261213T070716Z-Qw5cjg",
+      "implementation_commit": "8a474dc9000f676543c61fde1e879054911ec2ad",
+      "wrapper_exit_code": 0,
+      "effective_exit_code": 0,
+      "automatic_checksums_verified": 6,
+      "incremental_relink_observed": true,
+      "artifact_comparison": "pending",
+      "manifest_readback": "pending"
+    },
+    "tests": "pending",
+    "sitl": "pending"
+  },
   "source": "Researcher terminal transcript and GitHub Actions API"
 }

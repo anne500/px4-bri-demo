@@ -52,3 +52,5 @@ Shared evidence finalizer V1 implemented for build, tests and SITL; offline and 
 Finalizer offline V1 verified locally and in hosted CI. Added EXIT handler subprocess fixtures and fail-closed initial test status propagation; verification pending.
 
 Shared evidence finalizer EXIT handler fixture verification PASS locally and in hosted CI. Next: live wrapper integration against existing compiled checkout; no fresh compilation required by the validation plan.
+
+Live build finalizer integration PASS (6 automatic checksums, exit 0). Incremental relink observed; artifact comparison and manifest readback next, then remaining wrappers.
