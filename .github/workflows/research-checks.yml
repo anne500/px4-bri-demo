@@ -15,3 +15,6 @@ jobs:
 
       - name: Check Bash script syntax
         run: bash -n scripts/common.sh && bash -n scripts/setup_environment.sh && bash -n scripts/build_baseline.sh && bash -n scripts/run_tests.sh
+
+      - name: Check concurrency implementation syntax
+        run: bash -n scripts/run_concurrency_experiment.sh && python3 -m py_compile scripts/analyze_concurrency.py

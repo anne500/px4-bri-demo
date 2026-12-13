@@ -14,6 +14,8 @@ Doctoral research began in Fall 2024 and continued through Fall 2026. Earlier Ub
 
 Initial repository structural CI passed ([run](https://github.com/anne500/px4-bri-demo/actions/runs/48999789051)). New pinned-source, environment, build and regression scripts are available in [automation instructions](docs/AUTOMATION.md); Source verification and incremental build passed; both artifact hashes matched the frozen baseline. See [automation verification](docs/AUTOMATION_VERIFICATION_20261212.md). Both automated test stages passed 179/179 on December 12. See [regression verification](docs/AUTOMATION_TEST_VERIFICATION_20261212.md). Full PX4 hosted CI, simulation and agent evaluation remain planned.
 
+See [controlled concurrency protocol](docs/CONCURRENCY_EXPERIMENT.md) for the next experiment. December 12 automated evidence checks passed 21/21 locally.
+
 ## 📊 Verified local baseline
 
 ![Baseline metrics](assets/metrics.svg)
