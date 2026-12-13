@@ -17,3 +17,7 @@ Researcher terminal readback PASS: seven test methods in 0.007 s, eight frozen i
 ## Initial V2 live run (preserve unchanged)
 
 Run integration-logs-v2-hnrvl9i6 completed eight calls, exit 0, no execution errors. Disposition scores against approved references: rules 7/8, model 2/8 (all REVIEW), hybrid 7/8; five policy disagreements corrected. All three missed L04. Source inspection found an overescaped literal-plus regex in the rule comparator. Offline contract tests did not test reference disposition accuracy. Preserve original implementation and results; separate regression test and corrected version after evidence readback. Human qualitative scoring and manifest verification pending. No release authorization.
+
+## V2 initial run readback
+
+25/25 checksums verified, eight valid model schemas, exit 0. Mean rule/LLM/hybrid seconds 0.0000951375/25.7177186/25.7178897. Preliminary assistant assessment: L05 identified hostname resolution despite wrong disposition; L06 and L07 gave more targeted context than generic rules; L08 conflated integration acceptance with downstream validation. L04 missed gitlink mismatch and suggested manifest changes based on historical build. Full-response fallback discards potentially useful context. Proposed future separate authoritative disposition from unvalidated advisory text; no remediation execution. Human scoring pending. Preserve original results.

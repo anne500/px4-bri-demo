@@ -257,3 +257,5 @@ V2 development evaluator implemented: log-pattern baseline, raw model and adviso
 ✅ Integration V2 offline verification: 7/7 test methods, 8/8 frozen input and baseline output contracts. [Evidence](evidence/genai-integration-v2-offline-20261213.json). Live comparison pending.
 
 V2 development pilot: 8 live calls, no execution errors; rules/model/hybrid disposition scores 7/8, 2/8, 7/8. [Initial results](evidence/genai-integration-v2-live-20261213.json). Baseline defect identified; evidence readback and human qualitative scoring pending.
+
+✅ V2 initial live evidence readback: 25/25 checksums, 8/8 schema-valid model outputs. [Evidence and preliminary analysis](evidence/genai-integration-v2-live-20261213.json). Human scoring pending.

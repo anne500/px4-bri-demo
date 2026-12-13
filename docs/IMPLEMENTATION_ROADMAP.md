@@ -124,3 +124,5 @@ V2 evaluator and seven offline test methods implemented. Next offline verificati
 V2 offline verification complete: 7/7 test methods and 8/8 frozen input/baseline contracts. Live comparative inference and human evaluation pending.
 
 V2 live development run recorded: 7/8 rules, 2/8 raw LLM, 7/8 hybrid; five fallbacks. Next readback and qualitative scoring, then separate L04 regex regression correction; do not replace original results.
+
+V2 initial evidence readback complete (25/25 checksums, 8/8 schema validity). Preliminary assistant analysis recorded; human rubric scoring and separate baseline regression correction pending.

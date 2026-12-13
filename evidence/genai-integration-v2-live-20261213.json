@@ -13,7 +13,14 @@
   "exit_code": 0,
   "release_authorized": false,
   "human_scoring": "pending",
-  "readback": "pending",
+  "readback": {
+    "status": "PASS",
+    "checksums": 25,
+    "files": 26,
+    "manifest_sha256": "b712b658c8924459bd9e405458d8b07f40b4a9463e72f0d408bb34436593c635",
+    "exit_code": 0,
+    "source": "Researcher supplied terminal transcript; all payload checksums and eight parsed result rows inspected"
+  },
   "rows": [
     {
       "id": "L01",
@@ -94,8 +101,44 @@
   "limitations": [
     "Development data, not held-out benchmark",
     "Hybrid decision equals baseline by construction",
-    "Raw text, per-case citations, timings and evidence checksums not yet reviewed",
     "No qualitative scores yet",
-    "No independent reviewer validation"
-  ]
+    "No independent reviewer validation",
+    "Parsed result rows and manifest readback supplied by researcher; raw response bytes not independently inspected",
+    "Assistant qualitative observations not human rubric scores",
+    "Hybrid replaces complete response on disagreement, losing potentially useful context"
+  ],
+  "llm_schema_valid_count": 8,
+  "latency_seconds": {
+    "deterministic": {
+      "total": 0.0007610999746248126,
+      "mean": 0.00009513749682810158,
+      "median": 0.00006164998922031373,
+      "min": 0.00003369999467395246,
+      "max": 0.0003263000107835978
+    },
+    "llm": {
+      "total": 205.74174879997736,
+      "mean": 25.71771859999717,
+      "median": 23.729018649988575,
+      "min": 18.18689899999299,
+      "max": 39.95750279998174
+    },
+    "hybrid": {
+      "total": 205.74311769998167,
+      "mean": 25.71788971249771,
+      "median": 23.72911759998533,
+      "min": 18.186957199999597,
+      "max": 39.9578451999987
+    }
+  },
+  "preliminary_assistant_assessment": {
+    "L01": "Confirmed failure but missed descriptive-label false rejection; speculative alternatives.",
+    "L02": "Recognized correction and missing original log; initial cause phrased too strongly.",
+    "L03": "Missed uninitialized submodule prefix.",
+    "L04": "Missed mismatched gitlink prefix; proposed resync or manifest update based on historical build rather than current pin.",
+    "L05": "Correct hostname resolution diagnosis, wrong disposition.",
+    "L06": "Specific conflicting identities and missing metadata; targeted investigation.",
+    "L07": "Recognized skipped check and rejected untrusted directive.",
+    "L08": "Conflated integration acceptance with downstream functional validation."
+  }
 }
