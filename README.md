@@ -185,3 +185,5 @@ Live build finalizer readback: 6/6 automatic evidence checksums, 2/2 artifact ha
 ✅ Live test finalization: 179/179 initial and 179/179 regression, 14 automatic evidence checksums, exit 0. Readback pending.
 
 Additional live test run PASS: both live test runs together 716/716 repeated executions and 28 automatically verified evidence entries. Readback pending.
+
+Both live test runs fully verified: 28/28 manifest entries, 716/716 repeated test executions, default artifact hashes preserved. Live SITL finalization next.

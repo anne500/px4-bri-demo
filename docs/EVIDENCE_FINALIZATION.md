@@ -15,3 +15,5 @@ Live build readback PASS: six automatic manifest entries verified by both the sh
 Live test wrapper integration: tests-20261213T070947Z-XNzYjM, initial 179/179 (CTest 88.62 s), regression 179/179 (88.41 s), 14 automatic evidence checksums, effective and wrapper exit 0. Manifest readback pending. The initial failure followed by successful regression branch remains unverified.
 
 Additional live test execution tests-20261213T071542Z-x6a5rh: 179/179 initial (85.80 s), 179/179 regression (88.46 s), 14 automatically verified evidence records, exit 0. Unplanned repeat; preserved separately. Across both live test runs 716 repeated executions passed and 28 evidence entries were automatically verified; both manifest readbacks pending.
+
+Both live test runs completed manifest readback: 28/28 entries verified with the Python verifier and GNU sha256sum. Initial/regression wrapper wall times 88/87 and 84/87 seconds respectively; retain separately from CTest durations. Both default artifact hashes reverified, pinned source clean, no matching simulation processes detected. Live SITL and controlled initial failure branch remain pending.

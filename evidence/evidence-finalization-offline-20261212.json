@@ -60,8 +60,15 @@
       "wrapper_exit_code": 0,
       "effective_exit_code": 0,
       "automatic_checksums_verified": 14,
-      "manifest_readback": "pending",
-      "source": "Researcher supplied complete terminal transcript; local files not directly inspected"
+      "manifest_readback": "PASS",
+      "source": "Researcher supplied complete terminal transcript; local files not directly inspected",
+      "gnu_sha256sum_readback_passed": 14,
+      "initial_wall_seconds": 88,
+      "regression_wall_seconds": 87,
+      "initial_exit_code": 0,
+      "regression_exit_code": 0,
+      "missing_or_empty_required": [],
+      "readback_source": "Researcher terminal transcript"
     },
     "sitl": "pending",
     "additional_test_run": {
@@ -74,8 +81,21 @@
       "wrapper_exit_code": 0,
       "effective_exit_code": 0,
       "automatic_checksums_verified": 14,
-      "manifest_readback": "pending",
-      "source": "Researcher terminal transcript; exact implementation commit not printed in repeat invocation"
+      "manifest_readback": "PASS",
+      "source": "Researcher terminal transcript; exact implementation commit not printed in repeat invocation",
+      "gnu_sha256sum_readback_passed": 14,
+      "initial_wall_seconds": 84,
+      "regression_wall_seconds": 87,
+      "initial_exit_code": 0,
+      "regression_exit_code": 0,
+      "missing_or_empty_required": [],
+      "readback_source": "Researcher terminal transcript"
+    },
+    "test_post_readback": {
+      "artifact_checks_passed": 2,
+      "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+      "source_clean": true,
+      "matching_simulation_processes_detected": false
     }
   },
   "source": "Researcher terminal transcript and GitHub Actions API"
