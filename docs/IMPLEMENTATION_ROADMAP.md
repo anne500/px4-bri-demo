@@ -34,3 +34,5 @@ December 12: v0.2.0-automation published; both draft asset downloads hash-verifi
 Clean-build pilot implementation added; fresh compilation and subsequent regression verification pending.
 
 Clean-build V1 false rejection documented; V2 canonical submodule identity and guarded prebuild resume implemented. Runtime verification pending.
+
+Clean-build V2 fresh compilation PASS (1196/1196, exit 0); original artifact preservation PASS. Both output hashes differ from baseline. Functional regression, package identity comparison and V2 evidence readback pending.

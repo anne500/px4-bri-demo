@@ -1,0 +1,30 @@
+{
+  "run": "clean-build-20261213T062645Z-7V62ns",
+  "implementation_commit": "8c52eeb242cdb2f7f76c6beab6e04ec52e666bc2",
+  "prior_run": "clean-build-20261213T060837Z-HJAhFL",
+  "exit_code": 0,
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "submodule_identities_matched": 46,
+  "comparator_tests_passed": 8,
+  "prior_checksums_passed": 11,
+  "build_steps_completed": 1196,
+  "baseline_artifacts_verified": 2,
+  "baseline_sbom_packages": 249,
+  "clean_sbom_packages": 249,
+  "executable": {
+    "baseline_sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
+    "clean_sha256": "ca2260fe65f42d4dc9e5a06179a3a0f4fe1fed2b3c9a76455b54cb73e4354979",
+    "clean_bytes": 58040680,
+    "byte_identical": false
+  },
+  "sbom": {
+    "baseline_sha256": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b",
+    "clean_sha256": "445f6e6de3cc32a32ab6c294dcb4125d187e3b99f2f858fe59fe863a773041d7",
+    "clean_bytes": 160031,
+    "byte_identical": false
+  },
+  "wall_seconds": null,
+  "run_checksum_readback": "pending",
+  "functional_regression": "pending",
+  "source": "Researcher supplied terminal transcript; no direct local file access."
+}
