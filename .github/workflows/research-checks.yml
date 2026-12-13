@@ -63,3 +63,6 @@ jobs:
 
       - name: Test local pipeline orchestration with synthetic evidence
         run: python3 scripts/test_pipeline.py -v
+
+      - name: Test BRI evidence interface
+        run: python3 scripts/test_bri_evidence.py -v
