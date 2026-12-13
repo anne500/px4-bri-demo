@@ -10,3 +10,5 @@ Run from research checkout:
     bash scripts/run_concurrency_experiment.sh
 
 The ignored runs directory contains raw evidence; review before publication. Full hosted experiment not yet verified.
+
+Execution completed December 12. See [results](CONCURRENCY_RESULTS_20261212.md). Preflight text above is retained as the original protocol checkpoint.

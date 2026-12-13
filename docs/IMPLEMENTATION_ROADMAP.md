@@ -10,3 +10,5 @@
 | D | Comparative evaluation and independent reproduction | Planned |
 
 Upstream baseline reference: [PX4 commit](https://github.com/PX4/PX4-Autopilot/tree/935addf1d6bec6e955b155494a52e7eb4b750eb3). No source modifications were made in the December 2026 experiments. Repository structural checks are not PX4 build verification. Do not interpret a green workflow as flight readiness or evidence of GenAI effectiveness.
+
+Controlled concurrency experiment: 10/10 trials completed December 12; [results](CONCURRENCY_RESULTS_20261212.md). Raw evidence publication and targeted mitigation remain pending.

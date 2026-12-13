@@ -1,0 +1,339 @@
+{
+  "local_date": "2026-12-12",
+  "run_id": "concurrency-20261213T004508Z-fGv2lJ",
+  "implementation_commit": "f78b31d986938f906f161ed2ee1e151c161dd8cc",
+  "upstream_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "source": "Derived from researcher-supplied full terminal transcript; original JUnit and raw logs remain local",
+  "trials": [
+    {
+      "trial": 1,
+      "parallelism": 1,
+      "total": 179,
+      "passed": 179,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "ctest_seconds": 97.54,
+      "wall_seconds": 98,
+      "recovery": false,
+      "failed_names": [],
+      "log_occurrences": {
+        "instance": 0,
+        "lock": 0,
+        "socket": 0,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 2,
+      "parallelism": 2,
+      "total": 179,
+      "passed": 165,
+      "failed": 14,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 45.53,
+      "wall_seconds": 46,
+      "recovery": false,
+      "failed_names": [
+        "sitl-bson",
+        "sitl-file2",
+        "sitl-float",
+        "sitl-hrt",
+        "sitl-int",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-perf",
+        "sitl-search_min",
+        "sitl-lightware_laser_test",
+        "sitl-rc_tests",
+        "sitl-uorb_tests",
+        "dyn",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 12,
+        "lock": 1,
+        "socket": 6,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 3,
+      "parallelism": 4,
+      "total": 179,
+      "passed": 160,
+      "failed": 19,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 26.7,
+      "wall_seconds": 26,
+      "recovery": false,
+      "failed_names": [
+        "sitl-bson",
+        "sitl-dataman",
+        "sitl-file2",
+        "sitl-float",
+        "sitl-hrt",
+        "sitl-int",
+        "sitl-IntrusiveSortedList",
+        "sitl-List",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-param",
+        "sitl-perf",
+        "sitl-search_min",
+        "sitl-lightware_laser_test",
+        "sitl-rc_tests",
+        "sitl-uorb_tests",
+        "sitl-imu_filtering",
+        "dyn",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 15,
+        "lock": 3,
+        "socket": 7,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 4,
+      "parallelism": 4,
+      "total": 179,
+      "passed": 159,
+      "failed": 20,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 26.55,
+      "wall_seconds": 27,
+      "recovery": false,
+      "failed_names": [
+        "sitl-bson",
+        "sitl-dataman",
+        "sitl-file2",
+        "sitl-float",
+        "sitl-hrt",
+        "sitl-int",
+        "sitl-IntrusiveSortedList",
+        "sitl-List",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-param",
+        "sitl-perf",
+        "sitl-search_min",
+        "sitl-controllib_test",
+        "sitl-lightware_laser_test",
+        "sitl-rc_tests",
+        "sitl-uorb_tests",
+        "sitl-imu_filtering",
+        "dyn",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 16,
+        "lock": 2,
+        "socket": 7,
+        "symlink": 1
+      }
+    },
+    {
+      "trial": 5,
+      "parallelism": 1,
+      "total": 179,
+      "passed": 179,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "ctest_seconds": 105.93,
+      "wall_seconds": 106,
+      "recovery": false,
+      "failed_names": [],
+      "log_occurrences": {
+        "instance": 0,
+        "lock": 0,
+        "socket": 0,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 6,
+      "parallelism": 2,
+      "total": 179,
+      "passed": 163,
+      "failed": 16,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 44.17,
+      "wall_seconds": 44,
+      "recovery": false,
+      "failed_names": [
+        "sitl-bson",
+        "sitl-file2",
+        "sitl-IntrusiveQueue",
+        "sitl-IntrusiveSortedList",
+        "sitl-List",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-param",
+        "sitl-perf",
+        "sitl-search_min",
+        "sitl-sleep",
+        "sitl-versioning",
+        "sitl-lightware_laser_test",
+        "posix_hrt_test",
+        "posix_cdev_test",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 14,
+        "lock": 1,
+        "socket": 7,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 7,
+      "parallelism": 2,
+      "total": 179,
+      "passed": 164,
+      "failed": 15,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 43.87,
+      "wall_seconds": 44,
+      "recovery": false,
+      "failed_names": [
+        "sitl-file2",
+        "sitl-IntrusiveQueue",
+        "sitl-IntrusiveSortedList",
+        "sitl-List",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-param",
+        "sitl-perf",
+        "sitl-sleep",
+        "sitl-versioning",
+        "sitl-controllib_test",
+        "sitl-lightware_laser_test",
+        "posix_hrt_test",
+        "posix_cdev_test",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 14,
+        "lock": 0,
+        "socket": 0,
+        "symlink": 1
+      }
+    },
+    {
+      "trial": 8,
+      "parallelism": 4,
+      "total": 179,
+      "passed": 158,
+      "failed": 21,
+      "skipped": 0,
+      "exit_code": 8,
+      "ctest_seconds": 26.51,
+      "wall_seconds": 27,
+      "recovery": false,
+      "failed_names": [
+        "sitl-atomic_bitset",
+        "sitl-bitset",
+        "sitl-bson",
+        "sitl-dataman",
+        "sitl-file2",
+        "sitl-int",
+        "sitl-IntrusiveQueue",
+        "sitl-IntrusiveSortedList",
+        "sitl-List",
+        "sitl-mathlib",
+        "sitl-matrix",
+        "sitl-param",
+        "sitl-perf",
+        "sitl-sleep",
+        "sitl-versioning",
+        "sitl-controllib_test",
+        "sitl-lightware_laser_test",
+        "sitl-imu_filtering",
+        "posix_hrt_test",
+        "posix_cdev_test",
+        "posix_wqueue_test"
+      ],
+      "log_occurrences": {
+        "instance": 19,
+        "lock": 1,
+        "socket": 7,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 9,
+      "parallelism": 1,
+      "total": 179,
+      "passed": 179,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "ctest_seconds": 100.82,
+      "wall_seconds": 101,
+      "recovery": false,
+      "failed_names": [],
+      "log_occurrences": {
+        "instance": 0,
+        "lock": 0,
+        "socket": 0,
+        "symlink": 0
+      }
+    },
+    {
+      "trial": 10,
+      "parallelism": 1,
+      "total": 179,
+      "passed": 179,
+      "failed": 0,
+      "skipped": 0,
+      "exit_code": 0,
+      "ctest_seconds": 99.54,
+      "wall_seconds": 99,
+      "recovery": true,
+      "failed_names": [],
+      "log_occurrences": {
+        "instance": 0,
+        "lock": 0,
+        "socket": 0,
+        "symlink": 0
+      }
+    }
+  ],
+  "groups": [
+    {
+      "parallelism": 1,
+      "trials": 3,
+      "passed": 537,
+      "failed": 0,
+      "mean_ctest_seconds": 101.43
+    },
+    {
+      "parallelism": 2,
+      "trials": 3,
+      "passed": 492,
+      "failed": 45,
+      "mean_ctest_seconds": 44.52333333333333
+    },
+    {
+      "parallelism": 4,
+      "trials": 3,
+      "passed": 477,
+      "failed": 60,
+      "mean_ctest_seconds": 26.58666666666667
+    }
+  ],
+  "limitations": [
+    "Single machine; requested concurrency not measured overlap",
+    "CTest scheduling and carryover not fully controlled",
+    "Log occurrences are not unique failure counts",
+    "No independent reproduction or measured GenAI effect"
+  ]
+}
