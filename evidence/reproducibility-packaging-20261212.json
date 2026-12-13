@@ -20,7 +20,31 @@
     "sitl-20261213T072304Z-6WBt0l": 6
   },
   "internal_archive_verification": "PASS per packager output",
-  "external_readback": "pending",
+  "external_readback": "PASS",
   "public_privacy_review": "pending",
-  "source": "Researcher supplied terminal transcript; local archive bytes not directly inspected; personal path omitted"
+  "source": "Researcher supplied terminal transcript; local archive bytes not directly inspected; personal path omitted",
+  "original_fingerprint_readback": "PASS",
+  "gzip_integrity": "PASS",
+  "internal_readback_count": 95,
+  "regular_members_verified": 96,
+  "exact_membership": "PASS",
+  "archive_mode": "0600",
+  "checksum_mode": "0600",
+  "checksum_bytes": 119,
+  "privacy_screening": {
+    "text_files_with_local_identifiers": 25,
+    "selected_credential_pattern_matches": 0,
+    "raw_ulog_files_excluded": 2,
+    "inventory": {
+      "json": 7,
+      "log": 21,
+      "metrics": 14,
+      "tag": 3,
+      "sha256": 4,
+      "txt": 38,
+      "ulg": 2,
+      "xml": 6
+    },
+    "publication_approval": false
+  }
 }

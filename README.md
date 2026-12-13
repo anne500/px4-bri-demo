@@ -199,3 +199,5 @@ Controlled test-wrapper failure fixtures implemented (four synthetic scenarios);
 Private reproducibility evidence packager implemented for eight runs (87 records). [Archive protocol](docs/REPRODUCIBILITY_ARCHIVE_PROTOCOL.md). Local packaging and public privacy review pending.
 
 ✅ Private reproducibility archive created: 87 payload files, eight manifests, 96 regular members; internal validation passed. External readback and privacy review pending. [Packaging evidence](evidence/reproducibility-packaging-20261212.json).
+
+Private reproducibility archive readback verified: 95/95 internal hashes, 96 regular members, mode 0600. Preliminary privacy screening complete; public candidate pending.
