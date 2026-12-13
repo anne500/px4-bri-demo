@@ -211,3 +211,7 @@ Public reproducibility candidate V2 generated successfully: 52 outputs, 12516 te
 Public reproducibility candidate integrity verified: 54/54 checksums, 55 files, 12516 telemetry rows. Manual publication review pending; private archive unchanged.
 
 Public reproducibility archive packaged and locally verified (55/55 files). Proposed v0.3.0-reproducibility release awaits owner approval and remote verification.
+
+### Third research release published
+
+✅ [v0.3.0-reproducibility](https://github.com/anne500/px4-bri-demo/releases/tag/v0.3.0-reproducibility) published December 13, 2026. Eight runs, 87 original checksum records, 52 selected outputs, 12516 telemetry rows and 55 public archive files. Both draft downloads and published tag/asset metadata verified. Across three releases: 208 cumulative original evidence checksum records; 33 offline test methods across successive revisions. Full CI/CD and GenAI agent evaluation remain future work. [Publication evidence](evidence/public-reproducibility-archive-20261212.json).

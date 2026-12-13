@@ -14,7 +14,34 @@
   "telemetry_rows": 12516,
   "exit_code": 0,
   "gzip_integrity": "PASS",
-  "publication_approved": false,
-  "remote_verification": "pending",
-  "source": "Researcher terminal transcript; local bytes not directly inspected"
+  "publication_approved": true,
+  "remote_verification": "PASS: both draft assets downloaded and checked against original SHA-256 and sizes",
+  "source": "Researcher supplied Windows PowerShell transcripts: draft creation, remote download verification and published release/tag/asset metadata verification",
+  "approval_basis": "Research owner executed draft upload and publication commands; not independent privacy audit",
+  "publication": {
+    "tag": "v0.3.0-reproducibility",
+    "draft": false,
+    "prerelease": false,
+    "immutable": false,
+    "target_commitish": "a1f5c9c56021211c69e098c8e8b6550e57ab3767",
+    "actual_tag_commit": "a1f5c9c56021211c69e098c8e8b6550e57ab3767",
+    "published_at": "2026-12-13T08:09:18Z",
+    "url": "https://github.com/anne500/px4-bri-demo/releases/tag/v0.3.0-reproducibility",
+    "published_asset_metadata": "PASS",
+    "assets": [
+      {
+        "id": 873664961,
+        "name": "px4-reproducibility-evidence-20261212-public.tar.gz",
+        "size": 760396,
+        "sha256": "67b541afa6ee3717dcd149a5a6b6e3cbab26003bbf25f3b7f3eee3989a4cc4b8"
+      },
+      {
+        "id": 873664962,
+        "name": "px4-reproducibility-evidence-20261212-public.tar.gz.sha256",
+        "size": 118,
+        "sha256": "c0e547d42b81b3705cac8c8bcdfe75fe1bed62887b030da2ad18e815af899585"
+      }
+    ],
+    "post_publication_binary_download": "not performed"
+  }
 }

@@ -82,3 +82,5 @@ Public reproducibility candidate V2 generation PASS; four timestamp regression t
 Public reproducibility candidate readback PASS; next owner privacy review, public archive packaging and draft release verification before publication.
 
 Public reproducibility archive packaging PASS. Next owner approval, draft release upload and downloaded asset verification, then publication. No additional engineering experiments required.
+
+Privacy-aware evidence publication milestone complete: v0.3.0-reproducibility published and tag/asset metadata verified, both draft downloads verified before publication. Immutable release protection not enabled. Next: deterministic end-to-end CI/CD orchestration and governance, then GenAI agents. No completed experiment reruns needed merely to close publication.
