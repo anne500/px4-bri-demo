@@ -1,0 +1,58 @@
+{
+  "run": "sitl-20261213T050736Z-djNrIg",
+  "date_local": "2026-12-12",
+  "controller_commit": "34050edcf35e437ce72146a60aa551a6f3dc549e",
+  "controller_version": 2,
+  "status": "PASS",
+  "exit_code": 0,
+  "offline_regression": {
+    "passed": 4,
+    "total": 4,
+    "seconds": 0.002
+  },
+  "binary_sha256": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
+  "commands": {
+    "commander status": true,
+    "listener sensor_combined -n 3": true,
+    "listener vehicle_local_position -n 3": true,
+    "logger status": true
+  },
+  "cleanup": [
+    "SIGTERM"
+  ],
+  "old_logs_unchanged": true,
+  "natural_px4_exit_code": 0,
+  "shutdown_acknowledged": true,
+  "residual_before_cleanup": [
+    {
+      "pid": 102913,
+      "session": 102747,
+      "process": "Gazebo"
+    }
+  ],
+  "residual_after_cleanup": [],
+  "final_px4_exit_code": 0,
+  "remaining_simulation_processes": [],
+  "ulog": {
+    "sha256": "f28d9a64d8c59ef0bf1ae7d6c2f37a69df2fe4e543f8df93a0beae22f96fe70a",
+    "bytes": 3805456,
+    "source_checksum_match": true,
+    "file_corruption": false,
+    "dropouts": 0,
+    "datasets": 86,
+    "duration_seconds": 16.676,
+    "samples": {
+      "sensor_combined": 4167,
+      "vehicle_local_position": 2085
+    }
+  },
+  "wall_seconds": 34.774,
+  "provenance": "Researcher supplied terminal output; one live V2 run; raw console and run-wide checksums pending review.",
+  "limitations": [
+    "Gazebo exit code not independently captured",
+    "Pattern and session based process checks",
+    "No independent reproduction",
+    "No GenAI efficacy or flight safety claim",
+    "Elapsed comparison confounded by V1 timeout"
+  ]
+}

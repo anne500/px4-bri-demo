@@ -5,3 +5,5 @@ Run `PX4_DIR=/path/to/PX4-Autopilot bash scripts/run_sitl.sh` on the existing Li
 ## V2 correction
 
 See [V1 results](SITL_AUTOMATION_V1_RESULTS.md). Run `python3 scripts/test_sitl_console.py` before the live pilot. Raw console retained; ANSI CSI normalized for parsing only. V2 live validation pending.
+
+V2 local pilot passed all four offline tests and live acceptance. See [V2 results](SITL_AUTOMATION_V2_RESULTS.md). Raw console review and run-wide checksum verification pending.
