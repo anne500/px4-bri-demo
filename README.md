@@ -179,3 +179,5 @@ Evidence finalization offline verification: 20/20 local tests and hosted CI pass
 Evidence EXIT handler: 5/5 subprocess fixture tests passed locally, hosted CI passed. Live wrapper integration remains pending.
 
 ✅ Live build evidence finalization: six automatically verified evidence files, exit 0. Incremental artifact identity comparison pending.
+
+Live build finalizer readback: 6/6 automatic evidence checksums, 2/2 artifact hashes unchanged, 3 s incremental invocation, exit 0. Test and SITL live finalization pending.

@@ -36,8 +36,18 @@
       "effective_exit_code": 0,
       "automatic_checksums_verified": 6,
       "incremental_relink_observed": true,
-      "artifact_comparison": "pending",
-      "manifest_readback": "pending"
+      "artifact_comparison": "Both complete hashes identical to prior fresh-build record",
+      "manifest_readback": "PASS",
+      "gnu_sha256sum_readback_passed": 6,
+      "wall_seconds": 3,
+      "sbom_packages": 249,
+      "missing_or_empty_required": [],
+      "artifact_readback_passed": 2,
+      "binary_sha256": "ca2260fe65f42d4dc9e5a06179a3a0f4fe1fed2b3c9a76455b54cb73e4354979",
+      "sbom_sha256": "445f6e6de3cc32a32ab6c294dcb4125d187e3b99f2f858fe59fe863a773041d7",
+      "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+      "source_clean": true,
+      "readback_source": "Researcher terminal transcript"
     },
     "tests": "pending",
     "sitl": "pending"
