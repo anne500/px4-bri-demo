@@ -181,3 +181,5 @@ Evidence EXIT handler: 5/5 subprocess fixture tests passed locally, hosted CI pa
 ✅ Live build evidence finalization: six automatically verified evidence files, exit 0. Incremental artifact identity comparison pending.
 
 Live build finalizer readback: 6/6 automatic evidence checksums, 2/2 artifact hashes unchanged, 3 s incremental invocation, exit 0. Test and SITL live finalization pending.
+
+✅ Live test finalization: 179/179 initial and 179/179 regression, 14 automatic evidence checksums, exit 0. Readback pending.

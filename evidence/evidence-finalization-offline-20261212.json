@@ -49,7 +49,20 @@
       "source_clean": true,
       "readback_source": "Researcher terminal transcript"
     },
-    "tests": "pending",
+    "tests": {
+      "run": "tests-20261213T070947Z-XNzYjM",
+      "implementation_commit": "3319df3ce845027ca39cad74ce4952dfdf9b8e84",
+      "initial_passed": 179,
+      "regression_passed": 179,
+      "failed": 0,
+      "initial_ctest_seconds": 88.62,
+      "regression_ctest_seconds": 88.41,
+      "wrapper_exit_code": 0,
+      "effective_exit_code": 0,
+      "automatic_checksums_verified": 14,
+      "manifest_readback": "pending",
+      "source": "Researcher supplied complete terminal transcript; local files not directly inspected"
+    },
     "sitl": "pending"
   },
   "source": "Researcher terminal transcript and GitHub Actions API"
