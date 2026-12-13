@@ -18,6 +18,8 @@ See [controlled concurrency protocol](docs/CONCURRENCY_EXPERIMENT.md) and [compl
 
 ![Concurrency results](assets/concurrency-results.svg) December 12 automated evidence checks passed 21/21 locally.
 
+[Partitioned test scheduling intervention](docs/PARTITIONED_TESTS.md) is implemented; execution pending. Concurrency evidence checks passed 35/35 locally.
+
 ## 📊 Verified local baseline
 
 ![Baseline metrics](assets/metrics.svg)

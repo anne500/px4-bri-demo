@@ -26,3 +26,5 @@ Transcript signature counts: 90 instance-0 already-running messages, 8 lock acqu
 See [structured per-trial evidence](../evidence/concurrency-20261212.json), including failed names. Derived from the researcher-supplied transcript; original JUnit, logs, inventory and summary remain local pending preservation and publication review. The December 11 release is unchanged.
 
 Next: checksum new raw evidence, inspect JUnit classification, test targeted resource serialization as a separate intervention, then simulation lifecycle automation. No GenAI efficacy or flight readiness claim.
+
+Local checksum verification subsequently passed 35/35 files. The JUnit-derived summary confirmed all trial counts and 90 failed executions with the exact instance-0 already-running signature. Raw evidence publication remains pending.
