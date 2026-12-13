@@ -161,3 +161,5 @@ V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup 
 Clean-build V1 exposed a false rejection from Git descriptive labels; all 46 commit/path identities matched. V2 adds canonical comparison and guarded prebuild resume. [V1 evidence](evidence/clean-build-v1-20261212.json).
 
 ✅ Clean-build V2: 1196/1196 build steps completed, 46/46 source identities matched, both original artifact hashes preserved. Both SBOMs contain 249 packages; output hashes differ. [Evidence](evidence/clean-build-v2-20261212.json). Functional verification pending.
+
+Clean-build evidence readback: 134 seconds, 19/19 checksums and 249/249 SBOM name/version records matched. Parsed SBOM documents differ only in creationInfo; functional validation remains pending.

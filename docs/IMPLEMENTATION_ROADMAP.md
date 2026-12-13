@@ -36,3 +36,5 @@ Clean-build pilot implementation added; fresh compilation and subsequent regress
 Clean-build V1 false rejection documented; V2 canonical submodule identity and guarded prebuild resume implemented. Runtime verification pending.
 
 Clean-build V2 fresh compilation PASS (1196/1196, exit 0); original artifact preservation PASS. Both output hashes differ from baseline. Functional regression, package identity comparison and V2 evidence readback pending.
+
+Clean-build V2 readback: 134 s, 19/19 evidence checksums, 4/4 artifact checksums, 249/249 SBOM name/version records matched. Only creationInfo differs at parsed top level. Functional regression next; executable byte equality not established.

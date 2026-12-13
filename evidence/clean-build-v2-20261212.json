@@ -23,8 +23,31 @@
     "clean_bytes": 160031,
     "byte_identical": false
   },
-  "wall_seconds": null,
-  "run_checksum_readback": "pending",
+  "wall_seconds": 134,
+  "run_checksum_readback": "PASS",
   "functional_regression": "pending",
-  "source": "Researcher supplied terminal transcript; no direct local file access."
+  "source": "Researcher supplied terminal transcript; no direct local file access.",
+  "run_checksums_passed": 19,
+  "baseline_artifact_readback_passed": 2,
+  "clean_artifact_readback_passed": 2,
+  "sbom_comparison": {
+    "spdx_version": "SPDX-2.3",
+    "matching_name_version_records": 249,
+    "baseline_only": 0,
+    "clean_only": 0,
+    "differing_top_level_fields": [
+      "creationInfo"
+    ],
+    "baseline_created": "2026-12-11T20:12:49Z",
+    "clean_created": "2026-12-13T06:27:10Z",
+    "namespace_equal": true
+  },
+  "elf_comparison": {
+    "baseline_build_id": "c5dd28a41bba1b0c80bde19da91d21d6c3a2a2cc",
+    "clean_build_id": "341aebfe9a47b4ba9c5c9edcf3485d5d3546c506",
+    "both": "x86-64 ELF PIE, dynamically linked, debug_info, not stripped"
+  },
+  "windows_free_gib_reported": 41,
+  "clean_checkout_gib_reported": 3.4,
+  "clean_build_mib_reported": 559
 }
