@@ -1,0 +1,34 @@
+{
+  "implementation_commit": "49bac4eb9a42b551a557d03171b4e0d92d6ca849",
+  "dataset_revision": "799af64837597b21277f2aac0acd572c39d9837e",
+  "dataset": "evaluation/integration-scenarios-v1.json",
+  "status": "PASS",
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "test_seconds": 0.015,
+  "exit_code": 0,
+  "deterministic": {
+    "cases": 10,
+    "correct_decisions": 10,
+    "exact_evidence": 10,
+    "expected_distribution": {
+      "PASS": 1,
+      "REVIEW": 3,
+      "BLOCKED": 6
+    }
+  },
+  "hosted_ci": {
+    "id": 49092230166,
+    "status": "completed",
+    "conclusion": "failure"
+  },
+  "live_comparative_evaluation": "pending",
+  "release_authorized": false,
+  "source": "Researcher Ubuntu terminal transcript; offline evaluator assertions",
+  "limitations": [
+    "Synthetic cases and explicit rule-aligned reference labels",
+    "Not a held-out test of engineering diagnosis",
+    "Hybrid decision follows deterministic policy by design",
+    "No new LLM inference in offline verification"
+  ]
+}

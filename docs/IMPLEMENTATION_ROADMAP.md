@@ -108,3 +108,5 @@ First live Qwen integration evidence selection PASS (6/6 IDs, 42.344 s); raw evi
 First live integration contract pilot closed with 3/3 checksum readback. Ten synthetic diagnosis cases defined in evaluation/integration-scenarios-v1.json; evaluator and inference pending.
 
 Synthetic integration diagnosis evaluator V1 and seven offline tests implemented. Verify offline then run ten live model calls; no engineering reruns.
+
+Integration diagnosis offline verification PASS (7/7 methods; 10/10 deterministic cases). Next execute ten live model calls with existing Windows Ollama, using the same raw response for LLM-only and hybrid outcomes.

@@ -241,3 +241,5 @@ Windows Ollama inventory verified; bounded Qwen integration-agent adapter implem
 ✅ First live integration contract pilot readback: 3/3 checksums, six model-selected IDs. Next: [synthetic diagnosis cases](evaluation/integration-scenarios-v1.json); evaluation pending.
 
 Integration diagnosis evaluator V1 implemented: frozen ten-case synthetic pilot, deterministic vs raw LLM vs rule-governed hybrid. Evaluation pending.
+
+✅ Synthetic integration diagnosis offline verification: 7/7 test methods, 10/10 deterministic cases. [Evidence](evidence/genai-integration-diagnosis-offline-20261213.json). Live comparison pending.
