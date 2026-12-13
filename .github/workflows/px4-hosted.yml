@@ -1,0 +1,43 @@
+name: PX4 hosted research pipeline
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: px4-hosted-research
+  cancel-in-progress: false
+jobs:
+  pipeline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Record runner and capacity
+        run: |
+          mkdir -p hosted-evidence
+          { git rev-parse HEAD; uname -a; cat /etc/os-release; nproc; free -h; df -h; } > hosted-evidence/environment.txt
+          cat hosted-evidence/environment.txt
+          test "$(df -Pk . | awk 'NR==2 {print $4}')" -ge 12582912
+      - name: Offline orchestration tests
+        run: python3 scripts/test_pipeline.py -v
+      - name: Set up pinned PX4 and dependencies
+        run: |
+          bash scripts/setup_environment.sh --install-deps
+          python3 -c 'import pyulog'
+          df -h .
+      - name: Execute deterministic pipeline
+        run: python3 scripts/run_pipeline.py
+      - name: Collect minimal research result
+        if: always()
+        run: |
+          python3 scripts/export_hosted_result.py
+      - name: Retain selected research result
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: px4-research-result
+          path: hosted-evidence/
+          retention-days: 14
+          if-no-files-found: error
