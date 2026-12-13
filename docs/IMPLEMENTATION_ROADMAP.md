@@ -42,3 +42,5 @@ Clean-build V2 readback: 134 s, 19/19 evidence checksums, 4/4 artifact checksums
 Fresh-checkout functional regression PASS: 358/358 repeated executions across two selected 179-case suites. Evidence readback and fresh SITL lifecycle next.
 
 Fresh regression evidence readback PASS: 12/12 checksums, 4/4 post-test artifact hashes; initial invocation 430 s, regression 86 s. Next fresh default SITL lifecycle.
+
+Fresh default SITL V2 runtime PASS: fresh binary fingerprint, 4/4 observation commands, natural PX4 exit 0, targeted Gazebo cleanup, zero dropouts and residual processes. Evidence readback and consolidated assessment next.

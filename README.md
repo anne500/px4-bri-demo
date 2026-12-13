@@ -167,3 +167,5 @@ Clean-build evidence readback: 134 seconds, 19/19 checksums and 249/249 SBOM nam
 ✅ Fresh-checkout functional regression: 179/179 initial and 179/179 serial regression, exit 0. [Results](evidence/clean-build-regression-20261212.json). Evidence readback and fresh SITL lifecycle pending.
 
 Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checksums after testing, both invocations exit 0. Fresh default SITL runtime validation pending.
+
+✅ Fresh-build SITL V2: 4/4 observation commands, natural PX4 exit 0, targeted Gazebo cleanup, zero residual processes and telemetry dropouts. [Runtime results](evidence/clean-build-sitl-20261212.json). Local evidence readback pending.

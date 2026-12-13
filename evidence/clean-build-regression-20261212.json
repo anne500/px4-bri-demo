@@ -21,7 +21,7 @@
   "initial_invocation_wall_seconds": 430,
   "regression_invocation_wall_seconds": 86,
   "local_evidence_readback": "PASS",
-  "fresh_sitl_validation": "pending",
+  "fresh_sitl_validation": "PASS: controller V2, 4/4 observations, natural PX4 exit 0, targeted SIGTERM Gazebo cleanup, zero residual processes and ULog dropouts; evidence readback pending",
   "source": "Researcher supplied console transcript; local files not directly inspected.",
   "initial_exit_code": 0,
   "regression_exit_code": 0,

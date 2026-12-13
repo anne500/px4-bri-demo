@@ -49,5 +49,6 @@
   },
   "windows_free_gib_reported": 41,
   "clean_checkout_gib_reported": 3.4,
-  "clean_build_mib_reported": 559
+  "clean_build_mib_reported": 559,
+  "fresh_sitl_validation": "PASS: fresh binary fingerprint matched; see clean-build-sitl-20261212.json"
 }

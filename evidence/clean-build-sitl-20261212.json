@@ -1,0 +1,43 @@
+{
+  "run": "sitl-20261213T065355Z-NYDtAn",
+  "research_commit": "96e2961d8d0633e3cfe642a8568cac3590bba9ea",
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "clean_build_run": "clean-build-20261213T062645Z-7V62ns",
+  "controller_version": 2,
+  "status": "PASS",
+  "binary_sha256": "ca2260fe65f42d4dc9e5a06179a3a0f4fe1fed2b3c9a76455b54cb73e4354979",
+  "commands": {
+    "commander status": true,
+    "listener sensor_combined -n 3": true,
+    "listener vehicle_local_position -n 3": true,
+    "logger status": true
+  },
+  "cleanup": [
+    "SIGTERM"
+  ],
+  "old_logs_unchanged": true,
+  "natural_px4_exit_code": 0,
+  "shutdown_acknowledged": true,
+  "residual_before_cleanup_count": 1,
+  "residual_before_cleanup_type": "Gazebo",
+  "residual_after_cleanup_count": 0,
+  "final_px4_exit_code": 0,
+  "remaining_simulation_processes_count": 0,
+  "ulog": {
+    "sha256": "050c13ed0ace4ff295ef0ca5dcdf0a99bd0a6c6898aeb67027166b85c5f0988c",
+    "bytes": 3809145,
+    "source_checksum_match": true,
+    "file_corruption": false,
+    "dropouts": 0,
+    "datasets": 86,
+    "duration_seconds": 16.724,
+    "samples": {
+      "sensor_combined": 4181,
+      "vehicle_local_position": 2091
+    }
+  },
+  "wall_seconds": 31.348,
+  "experiment_exit_code": 0,
+  "local_evidence_readback": "pending",
+  "source": "Researcher supplied terminal output, December 12 PST; local files not directly inspected. Process identifiers and absolute paths omitted."
+}
