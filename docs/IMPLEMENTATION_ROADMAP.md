@@ -100,3 +100,5 @@ Hosted end-to-end CI/CD pilot completed successfully (run 49087532650). Selected
 GenAI evidence interface V1 implemented, pending offline verification and live model integration.
 
 GenAI evidence interface offline verification PASS (7/7). Next verify existing Windows Ollama availability and implement bounded model adapter; no additional PX4 engineering run required.
+
+Existing Windows Ollama verified; first bounded integration model adapter implemented. Next verify loopback access and run one live evidence selection.
