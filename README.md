@@ -150,4 +150,4 @@ V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup 
 
 ### 🔐 Public evidence candidate
 
-[Selection protocol and generator](docs/PUBLIC_EVIDENCE_PROTOCOL_20261212.md). Allowlisted telemetry and structured metrics only; local execution and review pending.
+[Selection protocol and generator](docs/PUBLIC_EVIDENCE_PROTOCOL_20261212.md). Allowlisted telemetry and structured metrics only; local execution passed, 39/39 candidate checksums and 23,209 telemetry rows verified. Manual publication review pending.

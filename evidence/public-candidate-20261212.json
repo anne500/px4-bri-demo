@@ -1,0 +1,30 @@
+{
+  "date_local": "2026-12-12",
+  "generator_commit": "0f2ec059683c1ba5b8aa08cfc77cd61761520da5",
+  "status": "PASS",
+  "exit_code": 0,
+  "publication_approved": false,
+  "selected_outputs": 37,
+  "unchanged_outputs": 33,
+  "telemetry_csv_outputs": 4,
+  "withheld_records": 62,
+  "checksummed_files": 39,
+  "checksum_passed": 39,
+  "total_candidate_files": 40,
+  "telemetry_rows": 23209,
+  "telemetry_csv_lines": 23213,
+  "rows": {
+    "v1_sensor": 11304,
+    "v1_position": 5653,
+    "v2_sensor": 4167,
+    "v2_position": 2085
+  },
+  "candidate_disk_usage_reported": "3.5M",
+  "provenance": "Researcher supplied terminal output; generator and separate checksum verification passed; candidate bytes not independently inspected.",
+  "limitations": [
+    "Manual privacy review pending",
+    "No public archive or release yet",
+    "Raw evidence withheld",
+    "Pattern screening does not prove absence of sensitive metadata"
+  ]
+}

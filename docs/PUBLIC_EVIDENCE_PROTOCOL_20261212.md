@@ -19,3 +19,7 @@ Publication and derivative generation remain pending.
 The two ULogs exposed all requested fields, 13 information keys each, no corruption flag and zero recorded dropouts. Expected CSV rows: 11304, 5653, 4167, 2085 (23209 total). Conservative V1 selects source/submodule records, metrics and trials CSV; free-form logs, XML, inventories and summaries stay private. Published research summaries already exist in repository evidence records. The generator verifies original manifests and the private archive hash, exports allowlisted telemetry relative to ULog start, records provenance and screens the candidate. It does not upload or approve publication. Local execution and manual review pending.
 
 Run `python3 scripts/prepare_public_evidence.py NEW_OUTPUT_DIR PRIVATE_ARCHIVE_PATH` with `umask 077`.
+
+## Verified candidate generation
+
+December 12 local: generator exit 0, 37 selected outputs (33 unchanged and four derived CSVs), 62 withheld records, 39/39 separate checksum checks passed, 40 files including checksum manifest. CSV data rows 23,209 (23,213 lines with four headers), matching expected per-topic counts. Candidate disk usage reported 3.5M. See [machine-readable results](../evidence/public-candidate-20261212.json). Candidate remains unapproved for publication until manual review. No raw ULogs included.
