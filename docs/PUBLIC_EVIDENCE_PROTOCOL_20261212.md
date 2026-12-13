@@ -31,3 +31,7 @@ Researcher supplied all 19 metrics files, two trial CSV schemas and sample rows,
 ## Public archive verification
 
 December 12 local: public archive creation exit 0, 40 regular files, 39 candidate checksums verified before packaging and after extraction, external SHA-256 and gzip integrity passed. Reported compressed size 1.4M. SHA-256 `0e593c15612c7b771d0c8af5fd10d40ec4d332389b45c39c50f1af5dc6cc2827`. See [archive verification record](../evidence/public-archive-20261212.json). Owner approval, release publication and remote download verification pending. Original candidate and private evidence remain separate.
+
+## Published release
+
+Owner executed final publication after verifying both downloaded draft assets against local SHA-256 hashes. GitHub API confirmed `v0.2.0-automation` published 2026-12-13 05:38:26 UTC (December 12 21:38:26 PST), draft false, prerelease false, tag points directly to `a0a49dd481170f97784659382a2d9cd06022f9da`. Both published asset sizes and digests match the verified draft. Archive 1,392,900 bytes; checksum file 113 bytes. Baseline release remains published with original target and asset hashes. Neither release has immutable-release enforcement enabled; do not move tags or replace evidence assets. Post-publication binary download not performed. Private originals remain local. [Release](https://github.com/anne500/px4-bri-demo/releases/tag/v0.2.0-automation).

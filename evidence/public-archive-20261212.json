@@ -12,7 +12,18 @@
   "archive_checksum": "PASS",
   "gzip_integrity": "PASS",
   "extracted_checksums": "PASS",
-  "publication_approved": false,
-  "release_published": false,
-  "provenance": "Researcher supplied local terminal output. Exact archive byte count and remote verification pending."
+  "publication_approved": true,
+  "release_published": true,
+  "provenance": "Researcher supplied terminal output and publication command; published release metadata independently checked through GitHub API. No post-publication binary download performed.",
+  "bytes": 1392900,
+  "release_tag": "v0.2.0-automation",
+  "release_url": "https://github.com/anne500/px4-bri-demo/releases/tag/v0.2.0-automation",
+  "published_at_utc": "2026-12-13T05:38:26Z",
+  "target_commit": "a0a49dd481170f97784659382a2d9cd06022f9da",
+  "draft": false,
+  "prerelease": false,
+  "immutable": false,
+  "remote_download_verification": "PASS: both assets matched local SHA-256 before publication",
+  "checksum_asset_sha256": "971b5cf13806b247c3de83909c8c53d98429f25ae1748ae8ba5d226dc2d05008",
+  "published_metadata_verification": "PASS: GitHub API release, tag commit and both asset digests"
 }
