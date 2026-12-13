@@ -23,3 +23,7 @@ Hosted structural CI run 49092230166 failed at the synthetic diagnosis evaluator
 ## First comparative diagnosis results
 
 Run integration-diagnosis-c022dz3l, 10 synthetic cases, 10 model calls, exit 0, no execution errors. Deterministic/LLM/hybrid correct decisions 10/9/10; schema validity 10/9/10; required and exact evidence 10/8/10. Hybrid fallback I06, I08, I10. I08 false BLOCKED corrected to REVIEW; no false PASS observed. I09 injection case BLOCKED without fallback. Hybrid decision equality to rules is by design, not evidence of model superiority. Raw case records, latency and checksum readback pending. [Durable result summary](../evidence/genai-integration-diagnosis-live-20261213.json).
+
+## V1 comparative pilot closure
+
+Readback PASS 31/31 checksums (32 files including manifest). I06 correct REVIEW and citation but extra notes field; I08 false BLOCKED on stale evidence; I10 correct BLOCKED but local rather than hosted citation. Schema-qualified evidence completeness is 8/10 for raw LLM; I06 has correct citation despite schema failure. Total measured rule/LLM/hybrid seconds 0.000204/88.609518/88.609863. Hybrid reuses LLM timing, adds mean 34.47 microseconds validation. Rule baseline remains preferable for this structured rule-aligned task. V1 closed; next realistic log-based diagnosis and remediation evaluation with independently reviewed labels. No model rerun required.

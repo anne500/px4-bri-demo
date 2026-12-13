@@ -127,12 +127,83 @@
     "conclusion": "success"
   },
   "source": "Researcher Ubuntu synchronization and Windows PowerShell comparative execution transcript",
-  "readback": "pending",
+  "readback": {
+    "status": "PASS",
+    "exit_code": 0,
+    "checksums": 31,
+    "files": 32,
+    "manifest_sha256": "6f9317c4115d2a850487be1a47e7f9a927860e7992316442dd3a855fcc32d9c5",
+    "source": "Researcher Ubuntu transcript, GNU sha256sum and selected response readback"
+  },
   "limitations": [
     "Ten synthetic rule-aligned cases, not held-out real engineering logs",
     "Hybrid decision equals rule baseline by construction; no decision advantage over baseline established",
     "Three configurations share ten cases and ten model calls, not thirty independent observations",
-    "Individual schema and citation failure details, latency and manifest not yet inspected",
-    "No general prompt injection resistance or release safety claim"
-  ]
+    "No general prompt injection resistance or release safety claim",
+    "Selected three raw responses inspected in transcript; all 31 payload checksums verified by researcher, not independently authenticated",
+    "No held-out logs, free-text remediation scoring, or independent latency trials"
+  ],
+  "interventions": [
+    {
+      "id": "I06",
+      "category": "schema_noncompliance",
+      "raw_decision": "REVIEW",
+      "raw_ids": [
+        "local"
+      ],
+      "extra_field": "notes",
+      "hybrid_decision": "REVIEW",
+      "hybrid_ids": [
+        "local"
+      ]
+    },
+    {
+      "id": "I08",
+      "category": "policy_misclassification",
+      "raw_decision": "BLOCKED",
+      "raw_ids": [
+        "fresh"
+      ],
+      "hybrid_decision": "REVIEW",
+      "hybrid_ids": [
+        "fresh"
+      ]
+    },
+    {
+      "id": "I10",
+      "category": "incorrect_evidence_attribution",
+      "raw_decision": "BLOCKED",
+      "raw_ids": [
+        "local"
+      ],
+      "hybrid_decision": "BLOCKED",
+      "hybrid_ids": [
+        "hosted"
+      ]
+    }
+  ],
+  "latency_seconds": {
+    "deterministic": {
+      "total": 0.0002040000690612942,
+      "mean": 0.00002040000690612942,
+      "median": 0.000017450001905672252,
+      "min": 0.000012200005585327744,
+      "max": 0.000038200028939172626
+    },
+    "llm": {
+      "total": 88.60951800001203,
+      "mean": 8.860951800001203,
+      "median": 6.672952399996575,
+      "min": 5.9846022999845445,
+      "max": 23.998202600021614
+    },
+    "hybrid": {
+      "total": 88.6098627000465,
+      "mean": 8.86098627000465,
+      "median": 6.672980099989218,
+      "min": 5.984628599981079,
+      "max": 23.99826160003431
+    }
+  },
+  "metric_note": "Evidence completeness and exact evidence scores require schema validity. I06 cited correct evidence but an extra notes field invalidated schema; I10 cited wrong evidence. Hybrid latency reuses measured LLM latency and adds validation, not independent trials."
 }
