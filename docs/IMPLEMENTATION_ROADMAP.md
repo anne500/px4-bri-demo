@@ -40,3 +40,5 @@ Clean-build V2 fresh compilation PASS (1196/1196, exit 0); original artifact pre
 Clean-build V2 readback: 134 s, 19/19 evidence checksums, 4/4 artifact checksums, 249/249 SBOM name/version records matched. Only creationInfo differs at parsed top level. Functional regression next; executable byte equality not established.
 
 Fresh-checkout functional regression PASS: 358/358 repeated executions across two selected 179-case suites. Evidence readback and fresh SITL lifecycle next.
+
+Fresh regression evidence readback PASS: 12/12 checksums, 4/4 post-test artifact hashes; initial invocation 430 s, regression 86 s. Next fresh default SITL lifecycle.

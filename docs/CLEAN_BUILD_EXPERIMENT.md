@@ -15,3 +15,5 @@ Fresh compilation completed 1196/1196 Ninja steps, exit 0, after guarded prebuil
 ## Fresh-checkout regression
 
 Run tests-20261213T063442Z-11gmfr: initial and serial regression CTest each passed 179/179 selected cases (95.57 s and 86.86 s respectively), automation exit 0. Fresh test target distinct from the default SITL binary. The excluded antlr4_tests_NOT_BUILT placeholder is outside the selected regression suite. Local evidence checksums, artifact preservation after testing and fresh default SITL lifecycle remain to be verified. [Regression evidence](../evidence/clean-build-regression-20261212.json).
+
+Regression evidence readback: initial build-and-test invocation 430 s, regression invocation 86 s, both exit 0; 12/12 evidence checksums and 4/4 original/fresh default artifact hashes passed after tests. Fresh source remains pinned and clean. Reported checkout 9.8 GiB, test target 6.5 GiB, Windows free 35 GiB. Fresh default SITL runtime validation remains pending.

@@ -165,3 +165,5 @@ Clean-build V1 exposed a false rejection from Git descriptive labels; all 46 com
 Clean-build evidence readback: 134 seconds, 19/19 checksums and 249/249 SBOM name/version records matched. Parsed SBOM documents differ only in creationInfo; functional validation remains pending.
 
 ✅ Fresh-checkout functional regression: 179/179 initial and 179/179 serial regression, exit 0. [Results](evidence/clean-build-regression-20261212.json). Evidence readback and fresh SITL lifecycle pending.
+
+Fresh regression readback: 12/12 evidence checksums, 4/4 default artifact checksums after testing, both invocations exit 0. Fresh default SITL runtime validation pending.

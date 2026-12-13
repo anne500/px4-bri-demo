@@ -18,9 +18,18 @@
   "total_successful_executions": 358,
   "automation_exit_code": 0,
   "excluded_test": "antlr4_tests_NOT_BUILT",
-  "initial_invocation_wall_seconds": null,
-  "regression_invocation_wall_seconds": null,
-  "local_evidence_readback": "pending",
+  "initial_invocation_wall_seconds": 430,
+  "regression_invocation_wall_seconds": 86,
+  "local_evidence_readback": "PASS",
   "fresh_sitl_validation": "pending",
-  "source": "Researcher supplied console transcript; local files not directly inspected."
+  "source": "Researcher supplied console transcript; local files not directly inspected.",
+  "initial_exit_code": 0,
+  "regression_exit_code": 0,
+  "checksums_passed": 12,
+  "baseline_artifact_readback_passed": 2,
+  "clean_artifact_readback_passed": 2,
+  "post_test_source_clean": true,
+  "windows_free_gib_reported": 35,
+  "clean_checkout_gib_reported": 9.8,
+  "test_build_gib_reported": 6.5
 }
