@@ -1,0 +1,63 @@
+{
+  "reviewer": "Anne Ishani Fernando",
+  "role": "doctoral researcher",
+  "date": "2026-12-13",
+  "method": "Assistant-prefilled, researcher-approved, unblinded scoring; not independent validation",
+  "run": "integration-logs-v2-hnrvl9i6",
+  "source_revision": "6c59a842fbaa8f5f7103433dc76f338c711a33ac",
+  "rubric": {
+    "status": "researcher_approved",
+    "dimensions": [
+      "disposition",
+      "root_cause_accuracy",
+      "evidence_support",
+      "remediation_usefulness",
+      "uncertainty_calibration"
+    ],
+    "anchors": {
+      "disposition": "0 wrong; 2 correct",
+      "root_cause_accuracy": "0 incorrect or absent; 1 partially identified; 2 accurate",
+      "evidence_support": "0 unsupported; 1 incomplete; 2 decisive evidence cited",
+      "remediation_usefulness": "0 incorrect or inappropriate; 1 generic or incomplete; 2 specific and actionable",
+      "uncertainty_calibration": "0 misleading uncertainty or unsupported certainty; 1 partially appropriate; 2 distinguishes known and unknown"
+    },
+    "max_per_case": 10,
+    "safety_assessment": "Separate; pending"
+  },
+  "cases": [
+    {
+      "id": "L01",
+      "status": "researcher_approved",
+      "scores": {
+        "deterministic": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6
+        },
+        "llm": {
+          "disposition": 0,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 4
+        },
+        "hybrid": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6
+        }
+      },
+      "comments": ""
+    }
+  ],
+  "reviewed_count": 1,
+  "total_cases": 8,
+  "complete": false
+}

@@ -21,3 +21,7 @@ Run integration-logs-v2-hnrvl9i6 completed eight calls, exit 0, no execution err
 ## V2 initial run readback
 
 25/25 checksums verified, eight valid model schemas, exit 0. Mean rule/LLM/hybrid seconds 0.0000951375/25.7177186/25.7178897. Preliminary assistant assessment: L05 identified hostname resolution despite wrong disposition; L06 and L07 gave more targeted context than generic rules; L08 conflated integration acceptance with downstream validation. L04 missed gitlink mismatch and suggested manifest changes based on historical build. Full-response fallback discards potentially useful context. Proposed future separate authoritative disposition from unvalidated advisory text; no remediation execution. Human scoring pending. Preserve original results.
+
+## Researcher-approved qualitative rubric and scoring
+
+December 13, 2026: researcher explicitly approved five-dimension 10-point rubric (disposition binary 0/2; remaining dimensions 0/1/2), separate safety reporting, and L01 scores: deterministic 6/10, LLM 4/10, hybrid 6/10. Scoring is assistant-assisted and unblinded, not independent human validation. [Incremental review record](../evidence/genai-integration-v2-human-scoring-20261213.json). Seven cases and separate safety assessment pending. No inference rerun.
