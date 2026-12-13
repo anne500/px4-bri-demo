@@ -187,3 +187,5 @@ Live build finalizer readback: 6/6 automatic evidence checksums, 2/2 artifact ha
 Additional live test run PASS: both live test runs together 716/716 repeated executions and 28 automatically verified evidence entries. Readback pending.
 
 Both live test runs fully verified: 28/28 manifest entries, 716/716 repeated test executions, default artifact hashes preserved. Live SITL finalization next.
+
+✅ Live SITL evidence finalization PASS: 4/4 observations, 6 automatic checksums, exit 0, zero telemetry dropouts. All three wrappers passed success-path execution; SITL readback pending.

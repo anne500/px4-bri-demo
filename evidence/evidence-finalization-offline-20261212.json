@@ -70,7 +70,49 @@
       "missing_or_empty_required": [],
       "readback_source": "Researcher terminal transcript"
     },
-    "sitl": "pending",
+    "sitl": {
+      "run": "sitl-20261213T072304Z-6WBt0l",
+      "implementation_commit": "1e560d9be1a804cf16d8ca6cedadbc412b6153e3",
+      "controller_version": 2,
+      "status": "PASS",
+      "binary_sha256": "ca2260fe65f42d4dc9e5a06179a3a0f4fe1fed2b3c9a76455b54cb73e4354979",
+      "commands": {
+        "commander status": true,
+        "listener sensor_combined -n 3": true,
+        "listener vehicle_local_position -n 3": true,
+        "logger status": true
+      },
+      "cleanup": [
+        "SIGTERM"
+      ],
+      "old_logs_unchanged": true,
+      "natural_px4_exit_code": 0,
+      "shutdown_acknowledged": true,
+      "residual_before_cleanup_count": 1,
+      "residual_after_cleanup_count": 0,
+      "remaining_simulation_processes_count": 0,
+      "final_px4_exit_code": 0,
+      "ulog": {
+        "sha256": "1c9f670b5047b6ed31cf9ba3bae0001e13ef151652602e675d0d4afc50951d09",
+        "bytes": 3791887,
+        "source_checksum_match": true,
+        "file_corruption": false,
+        "dropouts": 0,
+        "datasets": 85,
+        "duration_seconds": 16.644,
+        "samples": {
+          "sensor_combined": 4162,
+          "vehicle_local_position": 2082
+        }
+      },
+      "wall_seconds": 30.95,
+      "automatic_checksums_verified": 6,
+      "effective_exit_code": 0,
+      "wrapper_exit_code": 0,
+      "manifest_readback": "pending",
+      "dataset_difference": "85 versus 86 previously; identity and cause not established",
+      "source": "Researcher terminal transcript; personal paths and process identifiers omitted"
+    },
     "additional_test_run": {
       "run": "tests-20261213T071542Z-x6a5rh",
       "initial_passed": 179,
