@@ -24,3 +24,6 @@ jobs:
 
       - name: Check SITL pilot syntax
         run: bash -n scripts/run_sitl.sh && python3 -m py_compile scripts/sitl_lifecycle.py
+
+      - name: Test SITL console normalization
+        run: python3 scripts/test_sitl_console.py

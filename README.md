@@ -139,3 +139,5 @@ December 12: PX4 exited naturally with code 0; residual Gazebo required targeted
 ### 🔧 SITL automation pilot
 
 [Lifecycle controller and execution instructions](docs/SITL_AUTOMATION.md). Implementation pending local runtime validation.
+
+V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup and telemetry preservation succeeded. [V1 results and V2 correction](docs/SITL_AUTOMATION_V1_RESULTS.md).

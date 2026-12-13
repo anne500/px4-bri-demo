@@ -1,0 +1,35 @@
+{
+  "run": "sitl-20261213T045742Z-ihcOOz",
+  "controller_commit": "7f41a26fd0ace90e2571100b7666e19717e07939",
+  "status": "FAIL",
+  "exit_code": 1,
+  "error": "Missing console evidence: \\bDisarmed\\b",
+  "console_bytes": 5227,
+  "command_received": true,
+  "disarmed_response_present": true,
+  "diagnosis": "ANSI CSI color reset ends in word character m directly before Disarmed; raw word-boundary regex rejects response.",
+  "shutdown_command_reached": false,
+  "cleanup": [
+    "SIGTERM"
+  ],
+  "final_px4_exit_code": 0,
+  "residual_after_cleanup": 0,
+  "previous_logs_unchanged": true,
+  "ulog": {
+    "sha256": "dbb97b6ca7d1c7bcdab81aa78a522a6f226185c9bc1eb48b3e59460111262c4d",
+    "bytes": 10129225,
+    "source_checksum_match": true,
+    "file_corruption": false,
+    "dropouts": 0,
+    "datasets": 86,
+    "duration_seconds": 45.224,
+    "sensor_samples": 11304,
+    "position_samples": 5653
+  },
+  "wall_seconds": 62.917,
+  "local_checksums": {
+    "passed": 5,
+    "total": 5
+  },
+  "provenance": "Researcher terminal output; raw evidence retained locally"
+}

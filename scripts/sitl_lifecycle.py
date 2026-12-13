@@ -13,6 +13,11 @@ import subprocess
 import sys
 import time
 
+ANSI_CSI = re.compile(r"\x1b\[[0-?]*[ -/]*[@-~]")
+
+def normalize_console(data):
+    return ANSI_CSI.sub("", data.decode(errors="replace")).replace("\r\n", "\n").replace("\r", "\n")
+
 def digest(path):
     with path.open("rb") as f:
         return hashlib.file_digest(f, "sha256").hexdigest()
@@ -44,7 +49,7 @@ def main():
            if not k.startswith(("PX4_", "GZ_", "IGN_"))}
     env.update(HEADLESS="1", PX4_SIM_MODEL="gz_x500", GZ_IP="127.0.0.1",
                GZ_PARTITION="px4-bri-" + run.name)
-    result = {"status": "FAIL", "binary_sha256": digest(binary),
+    result = {"controller_version": 2, "status": "FAIL", "binary_sha256": digest(binary),
               "commands": {}, "cleanup": [], "old_logs_unchanged": False}
     master, slave = pty.openpty()
     proc = None
@@ -72,7 +77,7 @@ def main():
             deadline = time.monotonic() + timeout
             while time.monotonic() < deadline:
                 pump(0.2)
-                output = transcript[start:].decode(errors="replace")
+                output = normalize_console(transcript[start:])
                 if re.search(pattern, output):
                     return output
                 if proc.poll() is not None:
@@ -87,7 +92,7 @@ def main():
             wait_text(r"pxh>", 0, 120)
             pump(15)
             for cmd, marker in [
-                ("commander status", r"\bDisarmed\b"),
+                ("commander status", r"(?m)^INFO\s+\[commander\]\s+Disarmed[ \t]*$"),
                 ("listener sensor_combined -n 3", r"TOPIC: sensor_combined instance 0 #3"),
                 ("listener vehicle_local_position -n 3", r"TOPIC: vehicle_local_position instance 0 #3"),
                 ("logger status", r"Full File Logging Running")]:
@@ -96,12 +101,14 @@ def main():
                 wait_text(marker, start, 30)
                 output = wait_text(marker + r"[\s\S]*pxh>", start, 15)
                 result["commands"][cmd] = True
+            shutdown_start = len(transcript)
             os.write(master, b"shutdown\n")
             deadline = time.monotonic() + 30
             while proc.poll() is None and time.monotonic() < deadline:
                 pump(0.2)
+            pump(0.5)
             result["natural_px4_exit_code"] = proc.poll()
-            result["shutdown_acknowledged"] = b"Exiting NOW." in transcript
+            result["shutdown_acknowledged"] = "Exiting NOW." in normalize_console(transcript[shutdown_start:])
             if proc.poll() != 0 or not result["shutdown_acknowledged"]:
                 raise RuntimeError("Natural PX4 shutdown not verified")
         except (Exception, KeyboardInterrupt) as exc:
