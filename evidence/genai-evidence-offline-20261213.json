@@ -1,0 +1,28 @@
+{
+  "implementation_commit": "94789dac405571b486620b3604ac961b18dd7240",
+  "status": "PASS",
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "seconds": 0.008,
+  "exit_code": 0,
+  "context_facts": 6,
+  "release_authorized": false,
+  "source_fingerprints": {
+    "evidence/pipeline-live-20261213.json": "04329a1e905c92ac36cc735e7366c671b3e687b5092018e79d93963ea1b66d4d",
+    "evidence/pipeline-hosted-20261213.json": "e79c7b0166a71a28b63b22ce86df5b271d68396d386a8eac5c6b51c77fd1dc51"
+  },
+  "hosted_ci": {
+    "id": 49090532345,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "ollama_cli_in_wsl": "not found",
+  "windows_model_availability": "pending",
+  "model_execution": "not performed",
+  "source": "Researcher terminal transcript",
+  "limitations": [
+    "Historical evidence only",
+    "Fingerprints calculated from local files, not independently matched to reference Git revision",
+    "Deterministic validator tests, not model evaluation"
+  ]
+}
