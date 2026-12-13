@@ -63,7 +63,20 @@
       "manifest_readback": "pending",
       "source": "Researcher supplied complete terminal transcript; local files not directly inspected"
     },
-    "sitl": "pending"
+    "sitl": "pending",
+    "additional_test_run": {
+      "run": "tests-20261213T071542Z-x6a5rh",
+      "initial_passed": 179,
+      "regression_passed": 179,
+      "failed": 0,
+      "initial_ctest_seconds": 85.8,
+      "regression_ctest_seconds": 88.46,
+      "wrapper_exit_code": 0,
+      "effective_exit_code": 0,
+      "automatic_checksums_verified": 14,
+      "manifest_readback": "pending",
+      "source": "Researcher terminal transcript; exact implementation commit not printed in repeat invocation"
+    }
   },
   "source": "Researcher terminal transcript and GitHub Actions API"
 }

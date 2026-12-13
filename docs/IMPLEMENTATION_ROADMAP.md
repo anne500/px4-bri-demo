@@ -58,3 +58,5 @@ Live build finalizer integration PASS (6 automatic checksums, exit 0). Increment
 Live build finalization readback complete: 6/6 evidence entries, 2/2 artifact checks and matching prior fresh-build hashes. Next live test wrapper and SITL finalization.
 
 Live test finalization PASS: 358/358 repeated test executions, 14 automatic checksums, exit 0. Readback and SITL wrapper next.
+
+Additional successful live test execution recorded separately. No further test reruns needed for success-path validation; readback of both runs and SITL finalization next.

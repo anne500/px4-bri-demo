@@ -13,3 +13,5 @@ Live build integration: run build-20261213T070716Z-Qw5cjg returned exit 0 and au
 Live build readback PASS: six automatic manifest entries verified by both the shared verifier and GNU sha256sum; both current artifact hashes match the earlier fresh-build hashes and pass readback. Incremental invocation 3 s, SBOM 249 packages, no missing required files, execution and effective exit 0. Pinned source clean. This demonstrates incremental artifact preservation for this run, not independent bit-for-bit reproduction.
 
 Live test wrapper integration: tests-20261213T070947Z-XNzYjM, initial 179/179 (CTest 88.62 s), regression 179/179 (88.41 s), 14 automatic evidence checksums, effective and wrapper exit 0. Manifest readback pending. The initial failure followed by successful regression branch remains unverified.
+
+Additional live test execution tests-20261213T071542Z-x6a5rh: 179/179 initial (85.80 s), 179/179 regression (88.46 s), 14 automatically verified evidence records, exit 0. Unplanned repeat; preserved separately. Across both live test runs 716 repeated executions passed and 28 evidence entries were automatically verified; both manifest readbacks pending.
