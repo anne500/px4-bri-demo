@@ -193,3 +193,5 @@ Both live test runs fully verified: 28/28 manifest entries, 716/716 repeated tes
 ✅ All three live finalization success paths verified: 40/40 automatic evidence records across build, two test runs and SITL. Controlled failure fixture pending.
 
 Controlled test-wrapper failure fixtures implemented (four synthetic scenarios); verification pending. No further live success-path runs required.
+
+✅ Controlled wrapper verification: 4/4 scenarios, 36/36 synthetic checksums; initial failure preserved despite passing diagnostic regression. [Finalization assessment](docs/EVIDENCE_FINALIZATION_ASSESSMENT_20261212.md). New evidence packaging next.

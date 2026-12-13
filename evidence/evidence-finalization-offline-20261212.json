@@ -165,6 +165,46 @@
     "wrappers_verified": 3,
     "automatic_records_readback": 40,
     "status": "PASS",
-    "controlled_initial_failure": "pending"
+    "controlled_initial_failure": "PASS in isolated production-wrapper fixture"
+  },
+  "controlled_wrapper": {
+    "commit": "90cb21dd2c1ac4aec187c4606f9ff88280939fff",
+    "passed": 4,
+    "failed": 0,
+    "seconds": 0.43,
+    "suite_exit_code": 0,
+    "synthetic_checksums": 36,
+    "scenarios": [
+      {
+        "initial": 0,
+        "regression": 0,
+        "cases": 179,
+        "wrapper": 0
+      },
+      {
+        "initial": 8,
+        "regression": 0,
+        "cases": 179,
+        "wrapper": 8
+      },
+      {
+        "initial": 0,
+        "regression": 8,
+        "cases": 179,
+        "wrapper": 8
+      },
+      {
+        "initial": 0,
+        "regression": 0,
+        "cases": 178,
+        "wrapper": 1
+      }
+    ],
+    "github_actions": {
+      "run_id": 49081818379,
+      "status": "completed",
+      "conclusion": "success"
+    },
+    "source": "Researcher terminal transcript; synthetic temporary fixtures, not live PX4 runs"
   }
 }
