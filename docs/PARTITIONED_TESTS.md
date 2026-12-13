@@ -5,3 +5,5 @@ After the December 12 concurrency experiment, test a conservative two-stage sche
 Run: bash scripts/run_partitioned_tests.sh with PX4_DIR set to the existing checkout.
 
 Status: implementation committed; execution pending. Original concurrency evidence integrity: 35/35 checks passed locally, plus earlier 21/21. Supplied JUnit-derived summary confirms 90 distinct failed test executions bearing the exact already-running signature (12+15+16+14+14+19). Other signature counts remain transcript-derived. Raw files not independently retrieved or publicly released.
+
+Execution verified: [results](PARTITIONED_RESULTS_20261212.md). All three repetitions passed. Original protocol retained.

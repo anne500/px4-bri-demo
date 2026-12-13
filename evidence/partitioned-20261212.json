@@ -1,0 +1,87 @@
+{
+  "local_date": "2026-12-12",
+  "run_id": "partitioned-20261213T040401Z-Ax03WO",
+  "implementation_commit": "1f6cfe8a2dc8faa99ec355f36c62c1ed24ee0bba",
+  "upstream_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "trials": [
+    {
+      "trial": 1,
+      "parallel": {
+        "passed": 151,
+        "total": 151,
+        "exit_code": 0,
+        "wall_seconds": 27,
+        "ctest_seconds": 26.4
+      },
+      "serial": {
+        "passed": 28,
+        "total": 28,
+        "exit_code": 0,
+        "wall_seconds": 42,
+        "ctest_seconds": 42.71
+      },
+      "passed": 179,
+      "total": 179,
+      "wall_seconds": 69,
+      "success": true
+    },
+    {
+      "trial": 2,
+      "parallel": {
+        "passed": 151,
+        "total": 151,
+        "exit_code": 0,
+        "wall_seconds": 26,
+        "ctest_seconds": 26.39
+      },
+      "serial": {
+        "passed": 28,
+        "total": 28,
+        "exit_code": 0,
+        "wall_seconds": 43,
+        "ctest_seconds": 42.87
+      },
+      "passed": 179,
+      "total": 179,
+      "wall_seconds": 69,
+      "success": true
+    },
+    {
+      "trial": 3,
+      "parallel": {
+        "passed": 151,
+        "total": 151,
+        "exit_code": 0,
+        "wall_seconds": 26,
+        "ctest_seconds": 26.4
+      },
+      "serial": {
+        "passed": 28,
+        "total": 28,
+        "exit_code": 0,
+        "wall_seconds": 43,
+        "ctest_seconds": 42.74
+      },
+      "passed": 179,
+      "total": 179,
+      "wall_seconds": 69,
+      "success": true
+    }
+  ],
+  "comparison": {
+    "serial_mean_wall_seconds": 101.66666666666667,
+    "partitioned_mean_wall_seconds": 69,
+    "observed_reduction_percent": 32.131147540983605,
+    "observed_speedup": 1.4734299516908214
+  },
+  "raw_file_count": 23,
+  "source": "Researcher-supplied terminal transcript and JUnit-derived summary",
+  "limitations": [
+    "Single environment, three repetitions",
+    "Name-based partition",
+    "Sequential intervention; load and order may confound timing",
+    "Shell counters not monotonic; compare like counters only",
+    "Raw files remain local; checksums pending",
+    "No GenAI efficacy claim"
+  ]
+}
