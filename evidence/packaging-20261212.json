@@ -1,0 +1,25 @@
+{
+  "date_local": "2026-12-12",
+  "packager_commit": "f17692a60c8af19773d7c093e6b196969f3dfcfe",
+  "filename": "px4-automation-evidence-20261212-private.tar.gz",
+  "classification": "private",
+  "bytes": 5285171,
+  "sha256": "87b3aa8d62a79076129b2250d95618499ad83f11f03406d142edbb6f52516463",
+  "runs": 6,
+  "payload_files": 89,
+  "run_manifests": 6,
+  "package_manifests": 1,
+  "archive_members": 96,
+  "exit_code": 0,
+  "internal_readback": "PASS",
+  "external_checksum": "PASS",
+  "gzip_integrity": "PASS",
+  "external_member_count": 96,
+  "file_mode": "0600",
+  "provenance": "Researcher supplied terminal output; same-system local verification; raw archive not uploaded.",
+  "limitations": [
+    "Not independent backup",
+    "Public privacy review pending",
+    "No immutable storage guarantee"
+  ]
+}
