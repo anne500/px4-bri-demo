@@ -26,5 +26,15 @@
     "No public archive or release yet",
     "Raw evidence withheld",
     "Pattern screening does not prove absence of sensitive metadata"
-  ]
+  ],
+  "review": {
+    "metrics_files_reviewed": 19,
+    "trial_csv_schemas_reviewed": 2,
+    "telemetry_csv_schemas_reviewed": 4,
+    "raw_ulog_log_xml_files_reported": 0,
+    "selected_sensitive_pattern_matches_reported": 0,
+    "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+    "status": "supplied review output accepted for archive preparation; owner publication approval pending",
+    "limitations": "Full candidate bytes not independently inspected; sample rows and selected pattern scan are not comprehensive privacy review."
+  }
 }

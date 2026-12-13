@@ -23,3 +23,7 @@ Run `python3 scripts/prepare_public_evidence.py NEW_OUTPUT_DIR PRIVATE_ARCHIVE_P
 ## Verified candidate generation
 
 December 12 local: generator exit 0, 37 selected outputs (33 unchanged and four derived CSVs), 62 withheld records, 39/39 separate checksum checks passed, 40 files including checksum manifest. CSV data rows 23,209 (23,213 lines with four headers), matching expected per-topic counts. Candidate disk usage reported 3.5M. See [machine-readable results](../evidence/public-candidate-20261212.json). Candidate remains unapproved for publication until manual review. No raw ULogs included.
+
+## Candidate review output
+
+Researcher supplied all 19 metrics files, two trial CSV schemas and sample rows, four telemetry schemas and sample rows, manifest summary and negative selected-pattern screening. No raw ULog, log or XML files listed. Results agree with prior recorded evidence. Archive preparation may proceed; owner approval and final local review of the actual candidate are required before upload. No comprehensive privacy audit or independent byte inspection is claimed. Preserve the original candidate manifest as historical preparation evidence; document any release approval separately.
