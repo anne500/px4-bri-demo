@@ -1,0 +1,22 @@
+{
+  "implementation_commit": "6c05422d45dd97f750f4dc72fe4301459c413d23",
+  "dataset_revision": "9bc2b76483d51bea89c36ff51d9f16ecc4a7da40",
+  "status": "PASS",
+  "tests_passed": 7,
+  "tests_failed": 0,
+  "test_seconds": 0.007,
+  "frozen_input_contracts_passed": 8,
+  "exit_code": 0,
+  "release_authorized": false,
+  "hosted_ci": {
+    "id": 49174185134,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "source": "Researcher Ubuntu terminal transcript",
+  "limitations": [
+    "Offline tests establish tested contracts and governance behavior, not diagnosis accuracy or semantic safety",
+    "Eight development cases, two observed incident summaries and six synthetic cases",
+    "Rubric remains provisional; no V2 live inference performed in offline step"
+  ]
+}

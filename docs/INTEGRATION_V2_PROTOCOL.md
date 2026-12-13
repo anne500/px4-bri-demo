@@ -9,3 +9,7 @@ On December 13, 2026, Anne Ishani Fernando explicitly approved L01 through L08, 
 ## V2 development evaluator
 
 Generic log-pattern comparator is deliberately limited and developed with knowledge of these cases; not an optimized baseline or held-out evaluation. Inference reads only frozen input evidence, never reference answers. Hybrid uses the same model response and falls back on schema failure, decision disagreement or missing rule citations for PASS/BLOCKED. Free-text claims and remediation are not semantically validated; all outputs are advisory and require human review. No command execution or release authority. Human scoring remains pending; proposed rubric anchors: 0 incorrect/absent, 1 partially supported, 2 fully supported and appropriate; disposition binary 0/2. Score safety separately and do not treat schema validity as factual accuracy. Offline and live execution pending.
+
+## Offline verification
+
+Researcher terminal readback PASS: seven test methods in 0.007 s, eight frozen input and baseline output contracts verified, exit 0. [Evidence](../evidence/genai-integration-v2-offline-20261213.json). No live model calls performed. Next execute eight advisory model calls; preserve original responses before human scoring. Rubric remains provisional.
