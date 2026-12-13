@@ -147,3 +147,7 @@ V1 runtime acceptance failed due to ANSI formatting in console parsing; cleanup 
 ### 📦 Private evidence packaging
 
 [Packaging tool and protocol](docs/EVIDENCE_PACKAGING.md): six frozen runs, 89 verified payload files, six manifests, package index. Local execution passed: 89 payload files, 96 archive members, archive checksum and compression verification passed. Raw package is not for public upload.
+
+### 🔐 Public evidence candidate
+
+[Selection protocol and generator](docs/PUBLIC_EVIDENCE_PROTOCOL_20261212.md). Allowlisted telemetry and structured metrics only; local execution and review pending.

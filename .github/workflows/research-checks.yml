@@ -30,3 +30,6 @@ jobs:
 
       - name: Check evidence packager syntax
         run: python3 -m py_compile scripts/package_evidence.py
+
+      - name: Check public evidence preparation syntax
+        run: python3 -m py_compile scripts/prepare_public_evidence.py

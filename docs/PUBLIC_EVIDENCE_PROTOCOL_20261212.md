@@ -13,3 +13,9 @@ Preliminary researcher screening found machine-specific metadata in text logs, X
 - Generate new checksum manifest, verify compressed archive, then publish separately from the December 11 frozen release and verify remote download.
 
 Publication and derivative generation remain pending.
+
+## Candidate generator V1
+
+The two ULogs exposed all requested fields, 13 information keys each, no corruption flag and zero recorded dropouts. Expected CSV rows: 11304, 5653, 4167, 2085 (23209 total). Conservative V1 selects source/submodule records, metrics and trials CSV; free-form logs, XML, inventories and summaries stay private. Published research summaries already exist in repository evidence records. The generator verifies original manifests and the private archive hash, exports allowlisted telemetry relative to ULog start, records provenance and screens the candidate. It does not upload or approve publication. Local execution and manual review pending.
+
+Run `python3 scripts/prepare_public_evidence.py NEW_OUTPUT_DIR PRIVATE_ARCHIVE_PATH` with `umask 077`.
