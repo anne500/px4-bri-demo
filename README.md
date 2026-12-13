@@ -227,3 +227,5 @@ Local pipeline preflight passed; nine synthetic orchestration tests implemented,
 ✅ Local end-to-end pipeline milestone closed: 37/37 pipeline and stage checksums verified, 179/179 regression, 6265 SITL observations, 236.998 s total, release authorization false. Hosted full execution remains pending.
 
 Manual hosted CI/CD pilot implemented; [protocol](docs/HOSTED_PIPELINE_PROTOCOL.md). Hosted execution pending.
+
+✅ Hosted CI/CD pilot complete: [successful run](https://github.com/anne500/px4-bri-demo/actions/runs/49087532650), 648.824 s engineering pipeline, 30 reported checksum records, four stages PASS, no release authorization. [Research evidence](evidence/pipeline-hosted-20261213.json). Cross-environment functional acceptance demonstrated, not bitwise reproducibility. Next GenAI agents.

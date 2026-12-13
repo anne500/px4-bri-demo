@@ -1,0 +1,84 @@
+{
+  "workflow_run": 49087532650,
+  "job_id": 150996393147,
+  "repository_commit": "b59841af222f1fd7fa4f3db4cbb7fb70500a8e3d",
+  "workflow_conclusion": "success",
+  "job_seconds": 845,
+  "dependency_setup_seconds": 183,
+  "pipeline_status": "ELIGIBLE_FOR_REVIEW",
+  "release_authorized": false,
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "wall_seconds": 648.824,
+  "pipeline_checksums": 5,
+  "stages": [
+    {
+      "kind": "integration",
+      "status": "PASS",
+      "submodules": 46
+    },
+    {
+      "kind": "build",
+      "status": "PASS",
+      "exit_code": 0,
+      "checksums": 6,
+      "manifest_sha256": "fb19aa73f36b68b33f87ad723fa332739598f8ad1d6b7be15dd22af56e0e2c4a"
+    },
+    {
+      "kind": "tests",
+      "status": "PASS",
+      "exit_code": 0,
+      "checksums": 13,
+      "manifest_sha256": "13fa779571d0abcfdfe8a29bb240d235af4f85a6341855ea28d8b2d88b925819"
+    },
+    {
+      "kind": "sitl",
+      "status": "PASS",
+      "exit_code": 0,
+      "checksums": 6,
+      "manifest_sha256": "3ae5a40bd8b3c8c6f2a401f58ccfc598a46f9d80b475586f8a975cff8b8764df"
+    }
+  ],
+  "artifact_hashes": {
+    "build/px4_sitl_default/bin/px4": "86d9847dab21de8fe7547a2921d6afc6d98a27af66e31f6125aa60bc116adb5c",
+    "build/px4_sitl_default/px4_sitl_default.sbom.spdx.json": "0ac746b2cb23a565887fead9ad220bf4cebd9c654b2c3a7e24b3f738fc95e09b"
+  },
+  "environment": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "kernel": "7.0.0-1018-aws",
+    "architecture": "x86_64",
+    "logical_cpus": 4,
+    "ram_gib_reported": 15,
+    "swap_gib": 3,
+    "initial_root_available_reported": "88G"
+  },
+  "actions_artifact": {
+    "id": 16666115182,
+    "name": "px4-research-result",
+    "size_bytes": 1454,
+    "reported_digest": "sha256:d45c1a9dec2668072d6aa6e0bf0302620091fd3cfd2f96b9dbfd84622171251a",
+    "expires_at": "2026-12-27T08:45:42Z",
+    "downloaded_files": [
+      {
+        "name": "environment.txt",
+        "bytes": 1268,
+        "sha256": "4a0fc4521e75ae88345305e5410bb3091949de239eb5a3b0e3c417b0614e9a84"
+      },
+      {
+        "name": "result.json",
+        "bytes": 1153,
+        "sha256": "4d4744cf690aa142e5a6251cea6d434e1316a3804ea32a0cfabf90965756119d"
+      }
+    ]
+  },
+  "reported_checksums": 30,
+  "source": "Researcher PowerShell download transcript and previously retrieved GitHub run, job and artifact metadata",
+  "limitations": [
+    "Hosted stage verification reported by runner, raw stage files not retained in downloaded artifact",
+    "Downloaded file fingerprints recorded, not independently compared to runner-side file fingerprints or archive digest",
+    "Environment summary omits runner hostname",
+    "Regression 179 acceptance enforced by pipeline, individual cases not exported",
+    "Fresh hosted versus incremental local timing not controlled",
+    "Binary and SBOM identity across environments not established",
+    "Node.js 20 action runtime deprecation warning; workflow succeeded"
+  ]
+}

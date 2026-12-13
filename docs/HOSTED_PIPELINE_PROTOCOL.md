@@ -1,3 +1,7 @@
 # Hosted research pilot V1
 
 Manual dispatch only, Ubuntu 24.04, read-only token, no automatic release or deployment. Reuses the local pinned-source setup and pipeline. Runner capacity, dependencies and Gazebo compatibility remain unverified; setup or storage failure is a valid pilot outcome. No cache or destructive runner cleanup is configured. Selected result JSON and runner environment only are retained for 14 days; raw stage logs and telemetry are not uploaded. GitHub Actions console is visible according to repository visibility; do not supply secrets. The environment record contains hosted runner information, not local workstation data. Hosted results are not directly comparable to cached local timing. Workflow has a 60-minute job limit. A timeout can prevent artifact collection. No execution has yet been requested.
+
+## First hosted result: December 13, 2026
+
+[Run 49087532650](https://github.com/anne500/px4-bri-demo/actions/runs/49087532650) succeeded. Job 845 s; engineering pipeline 648.824 s; four stages PASS; 46 submodules; 30 reported checksum records; ELIGIBLE_FOR_REVIEW, release_authorized false. Downloaded two selected files and recorded SHA-256 fingerprints. Local and hosted functional acceptance agrees, executable and SBOM hashes differ. Raw hosted evidence not exported; no independent byte-level readback of stage evidence or archive digest. Node.js runtime warning nonfatal. [Durable summarized evidence](../evidence/pipeline-hosted-20261213.json). Local and hosted CI/CD pilot milestone complete.
