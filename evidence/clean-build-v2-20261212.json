@@ -25,7 +25,7 @@
   },
   "wall_seconds": 134,
   "run_checksum_readback": "PASS",
-  "functional_regression": "pending",
+  "functional_regression": "PASS: both selected 179-case CTest invocations passed in fresh checkout; local manifest readback pending",
   "source": "Researcher supplied terminal transcript; no direct local file access.",
   "run_checksums_passed": 19,
   "baseline_artifact_readback_passed": 2,

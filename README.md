@@ -163,3 +163,5 @@ Clean-build V1 exposed a false rejection from Git descriptive labels; all 46 com
 ✅ Clean-build V2: 1196/1196 build steps completed, 46/46 source identities matched, both original artifact hashes preserved. Both SBOMs contain 249 packages; output hashes differ. [Evidence](evidence/clean-build-v2-20261212.json). Functional verification pending.
 
 Clean-build evidence readback: 134 seconds, 19/19 checksums and 249/249 SBOM name/version records matched. Parsed SBOM documents differ only in creationInfo; functional validation remains pending.
+
+✅ Fresh-checkout functional regression: 179/179 initial and 179/179 serial regression, exit 0. [Results](evidence/clean-build-regression-20261212.json). Evidence readback and fresh SITL lifecycle pending.

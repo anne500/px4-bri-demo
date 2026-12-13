@@ -11,3 +11,7 @@ Resume: `bash scripts/run_clean_build.sh "$HOME/doctoral-research/px4/PX4-Autopi
 ## V2 outcome (December 12 PST)
 
 Fresh compilation completed 1196/1196 Ninja steps, exit 0, after guarded prebuild resume. All 46 submodule identities matched and 11 prior evidence checksums passed. Both original artifact hashes remained unchanged. Both builds generated SBOMs with 249 packages; executable and SBOM hashes differ. See [V2 evidence](../evidence/clean-build-v2-20261212.json). Build duration 134 seconds; 19/19 V2 evidence checksums and 4/4 baseline/fresh artifact readbacks passed. All 249 name/version records matched, both SPDX-2.3 documents have the same namespace, and only creationInfo differs at the parsed JSON top level. Nested creationInfo comparison and executable difference diagnosis remain open. Functional validation pending. Same-machine clean compilation succeeded; bit-for-bit reproduction has not been demonstrated. No causal attribution of hash differences yet.
+
+## Fresh-checkout regression
+
+Run tests-20261213T063442Z-11gmfr: initial and serial regression CTest each passed 179/179 selected cases (95.57 s and 86.86 s respectively), automation exit 0. Fresh test target distinct from the default SITL binary. The excluded antlr4_tests_NOT_BUILT placeholder is outside the selected regression suite. Local evidence checksums, artifact preservation after testing and fresh default SITL lifecycle remain to be verified. [Regression evidence](../evidence/clean-build-regression-20261212.json).

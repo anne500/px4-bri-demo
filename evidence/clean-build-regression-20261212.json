@@ -1,0 +1,26 @@
+{
+  "run": "tests-20261213T063442Z-11gmfr",
+  "clean_build_run": "clean-build-20261213T062645Z-7V62ns",
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "research_commit": "16fa29ec95548f638fb136d52cfcdb677339c0d0",
+  "jobs": 4,
+  "test_parallel": 1,
+  "initial": {
+    "passed": 179,
+    "failed": 0,
+    "ctest_seconds": 95.57
+  },
+  "regression": {
+    "passed": 179,
+    "failed": 0,
+    "ctest_seconds": 86.86
+  },
+  "total_successful_executions": 358,
+  "automation_exit_code": 0,
+  "excluded_test": "antlr4_tests_NOT_BUILT",
+  "initial_invocation_wall_seconds": null,
+  "regression_invocation_wall_seconds": null,
+  "local_evidence_readback": "pending",
+  "fresh_sitl_validation": "pending",
+  "source": "Researcher supplied console transcript; local files not directly inspected."
+}
