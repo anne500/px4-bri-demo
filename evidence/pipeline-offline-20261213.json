@@ -1,0 +1,91 @@
+{
+  "implementation_commit": "f68ff60b0f67ff77d901b66c91123929a86aeed2",
+  "test_commit": "1d839ec5efad9196b7d6dfe12ba135882e75f6c6",
+  "status": "PASS",
+  "tests_passed": 9,
+  "tests_failed": 0,
+  "seconds": 0.158,
+  "exit_code": 0,
+  "blocked_failure_scenarios": 8,
+  "eligible_success_scenarios": 1,
+  "release_authorized_count": 0,
+  "scenarios": [
+    {
+      "scenario": "success",
+      "decision": "ELIGIBLE_FOR_REVIEW",
+      "stages": [
+        "build",
+        "tests",
+        "sitl"
+      ]
+    },
+    {
+      "scenario": "integration",
+      "decision": "BLOCKED",
+      "stages": []
+    },
+    {
+      "scenario": "build",
+      "decision": "BLOCKED",
+      "stages": [
+        "build"
+      ]
+    },
+    {
+      "scenario": "tamper",
+      "decision": "BLOCKED",
+      "stages": [
+        "build"
+      ]
+    },
+    {
+      "scenario": "test_failure",
+      "decision": "BLOCKED",
+      "stages": [
+        "build",
+        "tests"
+      ]
+    },
+    {
+      "scenario": "short_regression",
+      "decision": "BLOCKED",
+      "stages": [
+        "build",
+        "tests"
+      ]
+    },
+    {
+      "scenario": "artifact_change",
+      "decision": "BLOCKED",
+      "stages": [
+        "build",
+        "tests"
+      ]
+    },
+    {
+      "scenario": "sitl_identity",
+      "decision": "BLOCKED",
+      "stages": [
+        "build",
+        "tests",
+        "sitl"
+      ]
+    },
+    {
+      "scenario": "old_manifest_change",
+      "decision": "BLOCKED",
+      "stages": [
+        "build",
+        "tests",
+        "sitl"
+      ]
+    }
+  ],
+  "hosted_structural_ci": {
+    "run_id": 49085924539,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "source": "Researcher terminal transcript; mocked integration and stage execution; real orchestration and evidence finalizer",
+  "live_pipeline": "pending"
+}

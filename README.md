@@ -219,3 +219,5 @@ Public reproducibility archive packaged and locally verified (55/55 files). Prop
 Local deterministic CI/CD orchestration pilot implemented; [protocol](docs/PIPELINE_PROTOCOL.md). Execution and hosted full pipeline remain pending. No automatic release authorization.
 
 Local pipeline preflight passed; nine synthetic orchestration tests implemented, execution pending.
+
+✅ Local pipeline offline verification: 9/9 scenarios, all eight injected failures blocked, no release authorization. [Evidence](evidence/pipeline-offline-20261213.json). Live local pilot pending.

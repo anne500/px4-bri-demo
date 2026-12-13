@@ -86,3 +86,5 @@ Public reproducibility archive packaging PASS. Next owner approval, draft releas
 Privacy-aware evidence publication milestone complete: v0.3.0-reproducibility published and tag/asset metadata verified, both draft downloads verified before publication. Immutable release protection not enabled. Next: deterministic end-to-end CI/CD orchestration and governance, then GenAI agents. No completed experiment reruns needed merely to close publication.
 
 Local end-to-end orchestration V1 implemented, pending offline and live verification. Hosted full CI/CD and GenAI phases remain open.
+
+Local orchestration offline verification PASS (9/9). Live end-to-end pilot next; hosted full CI/CD remains pending.
