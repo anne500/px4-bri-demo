@@ -21,3 +21,6 @@ jobs:
 
       - name: Check partitioned test implementation syntax
         run: bash -n scripts/run_partitioned_tests.sh && python3 -m py_compile scripts/analyze_partitioned.py
+
+      - name: Check SITL pilot syntax
+        run: bash -n scripts/run_sitl.sh && python3 -m py_compile scripts/sitl_lifecycle.py

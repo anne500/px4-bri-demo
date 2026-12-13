@@ -135,3 +135,7 @@ Original raw archive and binary ULog remain local; selected anonymized evidence,
 ## 🚁 Direct-launch simulation lifecycle
 
 December 12: PX4 exited naturally with code 0; residual Gazebo required targeted SIGTERM. New ULog passed checksum and structural validation (415,884 combined sensor/position samples). [Experimental results](docs/SITL_LIFECYCLE_RESULTS_20261212.md). Automated lifecycle verification remains pending.
+
+### 🔧 SITL automation pilot
+
+[Lifecycle controller and execution instructions](docs/SITL_AUTOMATION.md). Implementation pending local runtime validation.

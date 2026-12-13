@@ -13,3 +13,5 @@ Pinned source: `935addf1d6bec6e955b155494a52e7eb4b750eb3`. Gazebo Harmonic 8.16.
 Compared with December 11 launcher exit 130, this manual run establishes natural PX4 exit and separate Gazebo cleanup. It does not establish causal attribution to Make/Ninja, Gazebo exit code, complete final log writes, or independent reproduction. No flight or arming experiment. Raw telemetry remains local. Automated controller remains pending live verification.
 
 Machine-readable record: [sitl-lifecycle-20261212.json](../evidence/sitl-lifecycle-20261212.json).
+
+Local archive copy `archive/20261212-lifecycle/telemetry/04_26_15.ulg` verified against the recorded SHA-256; archive disk usage approximately 235 MiB. Same-drive copy, not independent backup or public raw evidence.

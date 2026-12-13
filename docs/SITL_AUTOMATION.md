@@ -1,0 +1,3 @@
+# SITL automation pilot
+
+Run `PX4_DIR=/path/to/PX4-Autopilot bash scripts/run_sitl.sh` on the existing Linux build. PyULog required. Do not run alongside other simulator jobs. The controller uses a PTY, a separate session, a unique Gazebo partition and bounded prompt/command waits. Only read-only console observations and shutdown are issued. Cleanup signals target members of the launched session, not arbitrary matching processes. SIGKILL fallback is a failed acceptance result. New ULog copied to run directory, prior ULogs hashed before and after. Summary distinguishes natural PX4 exit from managed cleanup. Gazebo exit code is not independently captured. This is a first implementation pending live verification; no claim of production reliability or hardware safety.
