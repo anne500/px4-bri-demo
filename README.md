@@ -131,3 +131,7 @@ See [publication verification](docs/EVIDENCE_PUBLICATION_20261211.md).
 PX4 and Gazebo are upstream projects. Their respective licenses apply. This is independent research, not an official PX4 release or flight safety certification. Related research: [ReleaseTruth](https://github.com/anne500/release-truth).
 
 Original raw archive and binary ULog remain local; selected anonymized evidence, SBOM and derived telemetry are published. No production deployment or physical flight is authorized by this demonstration.
+
+## 🚁 Direct-launch simulation lifecycle
+
+December 12: PX4 exited naturally with code 0; residual Gazebo required targeted SIGTERM. New ULog passed checksum and structural validation (415,884 combined sensor/position samples). [Experimental results](docs/SITL_LIFECYCLE_RESULTS_20261212.md). Automated lifecycle verification remains pending.

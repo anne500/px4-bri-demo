@@ -14,3 +14,5 @@ Upstream baseline reference: [PX4 commit](https://github.com/PX4/PX4-Autopilot/t
 Controlled concurrency experiment: 10/10 trials completed December 12; [results](CONCURRENCY_RESULTS_20261212.md). Raw evidence publication and targeted mitigation remain pending.
 
 Partitioned mitigation verified: [3/3 successful repetitions](PARTITIONED_RESULTS_20261212.md), 537/537 executions. Raw evidence preservation pending.
+
+December 12: manual direct-launch SITL lifecycle verified, PX4 exit 0, separate targeted Gazebo cleanup, both ULog checksums passed and new ULog parsed. Automated lifecycle controller and raw evidence publication pending.

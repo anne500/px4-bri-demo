@@ -1,0 +1,52 @@
+{
+  "date_local": "2026-12-12",
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "launch": "direct executable from generated gz_bridge working directory",
+  "headless": true,
+  "model": "gz_x500",
+  "gazebo_version": "8.16.0",
+  "px4_exit_code": 0,
+  "shutdown_message": "Exiting NOW.",
+  "manual_interrupt": false,
+  "gazebo_residual_pid": 100697,
+  "gazebo_cleanup": "targeted SIGTERM; no matching processes after 5 seconds",
+  "gazebo_exit_code": null,
+  "disarmed": true,
+  "heading_good_for_control": false,
+  "dist_bottom_valid": false,
+  "logger": {
+    "subscriptions": 201,
+    "written_mib_at_status": 221.57,
+    "average_kib_s": 216.35,
+    "dropouts_since_status": 0,
+    "peak_buffer_bytes": 53385,
+    "buffer_bytes": 1024000
+  },
+  "ulog": {
+    "filename": "04_26_15.ulg",
+    "bytes": 245705130,
+    "sha256": "1d26e018fefbf59c99f1355bdcd1d20a1aa3abfe76bc133d57f73e125f329e26",
+    "checksum_verified": true,
+    "baseline_checksum_verified": true,
+    "start_us": 9092000,
+    "last_us": 1118176000,
+    "duration_seconds": 1109.084,
+    "datasets": 86,
+    "dropouts": 0,
+    "file_corruption": false,
+    "sensor_samples": 277251,
+    "sensor_hz": 249.983,
+    "position_samples": 138633,
+    "position_hz": 124.998
+  },
+  "source_clean": true,
+  "provenance": "Researcher supplied terminal transcripts; manual single run, not independent reproduction.",
+  "limitations": [
+    "No Gazebo exit code captured",
+    "Process check is pattern based",
+    "No causal attribution of earlier launcher exit",
+    "ULog parser success does not prove complete final writes",
+    "Raw telemetry local, not published",
+    "No flight or safety certification"
+  ]
+}
