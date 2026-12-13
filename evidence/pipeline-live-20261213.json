@@ -1,0 +1,54 @@
+{
+  "repository_commit": "85af16c70266cb9b702a9f8eb87f7833005b479f",
+  "run": "pipeline-u8xr09c4",
+  "source_commit": "935addf1d6bec6e955b155494a52e7eb4b750eb3",
+  "status": "ELIGIBLE_FOR_REVIEW",
+  "release_authorized": false,
+  "exit_code": 0,
+  "wall_seconds": 236.998,
+  "stages": [
+    {
+      "kind": "integration",
+      "status": "PASS",
+      "submodules": 46
+    },
+    {
+      "kind": "build",
+      "status": "PASS",
+      "exit_code": 0,
+      "run": "build-20261213T081831Z-7sDooI",
+      "manifest_sha256": "a7da9f7e4d0e5f5a5f77b2f5c443b187598cd7c5dfb8a26410030e300fba2e8c",
+      "checksums": 6
+    },
+    {
+      "kind": "tests",
+      "status": "PASS",
+      "exit_code": 0,
+      "run": "tests-20261213T081836Z-8cfBkb",
+      "manifest_sha256": "d1b23ac5ef2608336c86f10a6a27df35aa8e240a456f34b5abb22ec51396bb81",
+      "checksums": 20
+    },
+    {
+      "kind": "sitl",
+      "status": "PASS",
+      "exit_code": 0,
+      "run": "sitl-20261213T082137Z-z8ToHL",
+      "manifest_sha256": "ae3423c4e3f59934fb563d40c7b681e75034a350c0727910cbe8ee7d6a788b72",
+      "checksums": 6
+    }
+  ],
+  "artifact_hashes": {
+    "build/px4_sitl_default/bin/px4": "b0e53b65ade638d9805686340a8fedff596af90058f0da52644505a87533d3ac",
+    "build/px4_sitl_default/px4_sitl_default.sbom.spdx.json": "58e7f774fd16305bebe053d7a023c746e42fc66654347a16561c286121436c0b"
+  },
+  "stage_checksum_records": 32,
+  "source": "Researcher terminal transcript; successful pipeline checks, not direct inspection of local files",
+  "readback": "pending",
+  "limitations": [
+    "Existing local checkout and build cache",
+    "No hosted full pipeline execution",
+    "No GenAI execution",
+    "No release authorization",
+    "Stage checksum counts include copied historical CTest records"
+  ]
+}

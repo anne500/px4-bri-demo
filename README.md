@@ -221,3 +221,5 @@ Local deterministic CI/CD orchestration pilot implemented; [protocol](docs/PIPEL
 Local pipeline preflight passed; nine synthetic orchestration tests implemented, execution pending.
 
 ✅ Local pipeline offline verification: 9/9 scenarios, all eight injected failures blocked, no release authorization. [Evidence](evidence/pipeline-offline-20261213.json). Live local pilot pending.
+
+✅ First live local end-to-end pipeline passed in 236.998 s: four engineering stages, 32 stage checksums, eligible for review without release authorization. [Live evidence](evidence/pipeline-live-20261213.json). Local readback and hosted full pipeline pending.

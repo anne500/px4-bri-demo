@@ -88,3 +88,5 @@ Privacy-aware evidence publication milestone complete: v0.3.0-reproducibility pu
 Local end-to-end orchestration V1 implemented, pending offline and live verification. Hosted full CI/CD and GenAI phases remain open.
 
 Local orchestration offline verification PASS (9/9). Live end-to-end pilot next; hosted full CI/CD remains pending.
+
+First live local pipeline PASS (236.998 s, four engineering stages, 32 stage checksums). Next: targeted evidence readback, then hosted pipeline design and execution. No rerun needed for readback.
