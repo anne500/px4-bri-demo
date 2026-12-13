@@ -47,12 +47,33 @@
     }
   },
   "wall_seconds": 34.774,
-  "provenance": "Researcher supplied terminal output; one live V2 run; raw console and run-wide checksums pending review.",
+  "provenance": "Researcher supplied terminal output; one live V2 run; normalized console reviewed and five local checksums verified.",
   "limitations": [
     "Gazebo exit code not independently captured",
     "Pattern and session based process checks",
     "No independent reproduction",
     "No GenAI efficacy or flight safety claim",
     "Elapsed comparison confounded by V1 timeout"
-  ]
+  ],
+  "local_checksums": {
+    "passed": 5,
+    "total": 5
+  },
+  "console_review": {
+    "disarmed": true,
+    "navigation_mode": "Hold",
+    "failsafe": false,
+    "sensor_observed_samples": 3,
+    "sensor_interval_us": 4000,
+    "position_observed_samples": 3,
+    "position_interval_us": 8000,
+    "position_velocity_valid": true,
+    "heading_good_for_control": false,
+    "dist_bottom_valid": false,
+    "logger_subscriptions": 201,
+    "logger_average_kib_s": 223.08,
+    "logger_peak_buffer_bytes": 42476,
+    "logger_buffer_bytes": 1024000,
+    "shutdown_acknowledged": true
+  }
 }

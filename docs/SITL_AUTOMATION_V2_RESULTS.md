@@ -13,6 +13,8 @@ Run `sitl-20261213T050736Z-djNrIg`, December 12 local. Controller commit `34050e
 | Wall seconds | 62.917 | 34.774 |
 | Residual matching processes after cleanup | 0 | 0 |
 
-The observed 44.73% shorter elapsed time is descriptive only: V1 incurred a console timeout. One V2 execution is not a reliability benchmark. Gazebo exit code was not independently captured. Raw console review and run-wide checksum verification remain pending. No hardware, flight, safety certification or GenAI efficacy claim.
+The observed 44.73% shorter elapsed time is descriptive only: V1 incurred a console timeout. One V2 execution is not a reliability benchmark. Gazebo exit code was not independently captured. Normalized console review and all five run-file checksum checks passed. No hardware, flight, safety certification or GenAI efficacy claim.
 
 Machine-readable [evidence](../evidence/sitl-automation-v2-20261212.json).
+
+Console review: Disarmed, Hold, no active failsafe, 3 samples each at 4 ms and 8 ms intervals, position and velocity validity true; heading-good-for-control and distance-to-ground validity false. Logger 201 subscriptions, 223.08 KiB/s, peak buffer 42476/1024000 bytes. Explicit shutdown acknowledgement present. Cumulative six-run checksum verification 89/89.
