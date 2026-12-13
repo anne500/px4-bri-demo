@@ -70,3 +70,5 @@ All three live finalization success paths verified, 40/40 automatically checksum
 Controlled full test-wrapper fixtures implemented; execution pending. Four scenarios exercise actual wrapper and finalizer with synthetic commands in isolated temporary directories.
 
 Shared finalization scoped verification complete: 40/40 live records and 4/4 controlled wrapper scenarios. Next package eight new experimental runs separately; full CI/CD and GenAI work remain open.
+
+New private reproducibility evidence packager implemented; local execution and public selection pending. Previous release packager unchanged.

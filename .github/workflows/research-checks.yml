@@ -48,3 +48,6 @@ jobs:
 
       - name: Test complete test wrapper with synthetic commands
         run: python3 scripts/test_test_wrapper.py -v
+
+      - name: Check reproducibility archive packager syntax
+        run: python3 -m py_compile scripts/package_reproducibility_evidence.py
