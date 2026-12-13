@@ -20,3 +20,5 @@ December 12: manual direct-launch SITL lifecycle verified, PX4 exit 0, separate 
 December 12: SITL V2 local automated lifecycle pilot passed, following preserved V1 console parsing failure. Raw evidence review, repeated validation and public packaging pending.
 
 V2 console review and five checksums verified. Cumulative automated evidence 89/89. Next: private evidence packaging, then separately reviewed publication.
+
+All six run manifests revalidated: 89/89. Private evidence packaging implementation added; local execution pending.

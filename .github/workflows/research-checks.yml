@@ -27,3 +27,6 @@ jobs:
 
       - name: Test SITL console normalization
         run: python3 scripts/test_sitl_console.py
+
+      - name: Check evidence packager syntax
+        run: python3 -m py_compile scripts/package_evidence.py
