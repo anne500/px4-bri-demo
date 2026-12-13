@@ -189,3 +189,5 @@ Additional live test run PASS: both live test runs together 716/716 repeated exe
 Both live test runs fully verified: 28/28 manifest entries, 716/716 repeated test executions, default artifact hashes preserved. Live SITL finalization next.
 
 ✅ Live SITL evidence finalization PASS: 4/4 observations, 6 automatic checksums, exit 0, zero telemetry dropouts. All three wrappers passed success-path execution; SITL readback pending.
+
+✅ All three live finalization success paths verified: 40/40 automatic evidence records across build, two test runs and SITL. Controlled failure fixture pending.

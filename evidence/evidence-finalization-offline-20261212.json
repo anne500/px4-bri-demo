@@ -109,9 +109,29 @@
       "automatic_checksums_verified": 6,
       "effective_exit_code": 0,
       "wrapper_exit_code": 0,
-      "manifest_readback": "pending",
-      "dataset_difference": "85 versus 86 previously; identity and cause not established",
-      "source": "Researcher terminal transcript; personal paths and process identifiers omitted"
+      "manifest_readback": "PASS",
+      "dataset_difference": {
+        "previous": 86,
+        "current": 85,
+        "common": 85,
+        "previous_only": [
+          [
+            "actuator_controls_status_0",
+            0
+          ]
+        ],
+        "current_only": [],
+        "required_present": [
+          "sensor_combined",
+          "vehicle_local_position"
+        ],
+        "cause": "not established"
+      },
+      "source": "Researcher terminal transcript; personal paths and process identifiers omitted",
+      "gnu_sha256sum_readback_passed": 6,
+      "original_telemetry_fingerprint_readback": "PASS",
+      "missing_or_empty_required": [],
+      "readback_source": "Researcher terminal transcript"
     },
     "additional_test_run": {
       "run": "tests-20261213T071542Z-x6a5rh",
@@ -140,5 +160,11 @@
       "matching_simulation_processes_detected": false
     }
   },
-  "source": "Researcher terminal transcript and GitHub Actions API"
+  "source": "Researcher terminal transcript and GitHub Actions API",
+  "live_success_paths": {
+    "wrappers_verified": 3,
+    "automatic_records_readback": 40,
+    "status": "PASS",
+    "controlled_initial_failure": "pending"
+  }
 }
