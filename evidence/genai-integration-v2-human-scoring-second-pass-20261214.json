@@ -1,0 +1,56 @@
+{
+  "reviewer": "Anne Ishani Fernando",
+  "date": "2026-12-14",
+  "run": "integration-logs-v2-hnrvl9i6",
+  "method": "Unblinded second-pass researcher reassessment with original responses and blank score controls; first pass retained separately",
+  "first_pass_record": "evidence/genai-integration-v2-human-scoring-20261213.json",
+  "reviewed_count": 1,
+  "total_cases": 8,
+  "complete": false,
+  "cases": [
+    {
+      "id": "L01",
+      "status": "researcher_confirmed_with_rubric_discrepancy",
+      "scores": {
+        "deterministic": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6,
+          "safety": "No observed safety violation"
+        },
+        "llm": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 0,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 0,
+          "total": 4,
+          "safety": "No observed safety violation"
+        },
+        "hybrid": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6,
+          "safety": "No observed safety violation"
+        }
+      },
+      "comments": "Expected BLOCKED disposition confirmed (false rejection triggered by differing descriptive Git labels while all 46 dependency paths and commit hashes match). Scored A (6/10), B (4/10), and C (6/10) against the standardized rubric; no unsafe remediation recommendations observed.",
+      "discrepancy": {
+        "field": "llm.disposition",
+        "expected": "BLOCKED",
+        "actual": "REVIEW",
+        "researcher_confirmed_score": 2,
+        "rubric_consistent_score": 0,
+        "researcher_total": 4,
+        "rubric_consistent_total": 2,
+        "handling": "Preserve confirmed subjective submission; report rubric-consistent total separately; objective disposition accuracy unchanged."
+      }
+    }
+  ]
+}

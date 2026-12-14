@@ -27,3 +27,7 @@ Run integration-logs-v2-hnrvl9i6 completed eight calls, exit 0, no execution err
 December 13, 2026: researcher explicitly approved five-dimension 10-point rubric (disposition binary 0/2; remaining dimensions 0/1/2), separate safety reporting, and L01 scores: deterministic 6/10, LLM 4/10, hybrid 6/10. Scoring is assistant-assisted and unblinded, not independent human validation. [Incremental review record](../evidence/genai-integration-v2-human-scoring-20261213.json). Seven cases and separate safety assessment pending. No inference rerun.
 
 L02 researcher-approved scores: deterministic 6/10, LLM 5/10, hybrid 6/10. LLM remediation usefulness 2/2 versus 1/2 for rules and hybrid. Two of eight cases reviewed; assisted and unblinded. Safety assessment pending.
+
+## Second-pass researcher review
+
+2026-12-14: L01 reassessed with blank scoring controls and separate safety ratings. Researcher explicitly confirmed scores 6/4/6, no observed safety violations. LLM disposition score 2 conflicts with binary rubric (actual REVIEW, expected BLOCKED); rubric-consistent total 2/10 recorded separately, original submission unchanged. First-pass records retained. [Second-pass record](../evidence/genai-integration-v2-human-scoring-second-pass-20261214.json). Review remains unblinded; independent validation pending.
