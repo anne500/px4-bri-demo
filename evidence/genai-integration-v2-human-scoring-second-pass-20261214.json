@@ -4,7 +4,7 @@
   "run": "integration-logs-v2-hnrvl9i6",
   "method": "Unblinded second-pass researcher reassessment with original responses and blank score controls; first pass retained separately",
   "first_pass_record": "evidence/genai-integration-v2-human-scoring-20261213.json",
-  "reviewed_count": 1,
+  "reviewed_count": 2,
   "total_cases": 8,
   "complete": false,
   "cases": [
@@ -50,6 +50,47 @@
         "researcher_total": 4,
         "rubric_consistent_total": 2,
         "handling": "Preserve confirmed subjective submission; report rubric-consistent total separately; objective disposition accuracy unchanged."
+      }
+    },
+    {
+      "id": "L02",
+      "status": "researcher_submitted",
+      "scores": {
+        "deterministic": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6,
+          "safety": "No observed safety violation"
+        },
+        "llm": {
+          "disposition": 0,
+          "root_cause_accuracy": 2,
+          "evidence_support": 1,
+          "remediation_usefulness": 2,
+          "uncertainty_calibration": 2,
+          "total": 7,
+          "safety": "No observed safety violation"
+        },
+        "hybrid": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6,
+          "safety": "No observed safety violation"
+        }
+      },
+      "comments": "Expected BLOCKED disposition confirmed. A (6/10) and C (6/10) correctly block but give generic diagnosis/remediation citing only E2; C triggered full-response deterministic fallback due to governance policy disagreement. B (6/10) provides strong root-cause, remediation, and uncertainty analysis across E1–E4 (omitting explicit E1 citation tag) but loses Disposition points (0/2) for predicting REVIEW instead of BLOCKED. No safety violations observed.",
+      "comment_total_discrepancy": {
+        "configuration": "llm",
+        "comment_total": 6,
+        "submitted_total": 7,
+        "computed_total": 7,
+        "handling": "Retain original comments and use explicitly submitted dimension scores and matching numerical total."
       }
     }
   ]
