@@ -126,3 +126,7 @@ V2 offline verification complete: 7/7 test methods and 8/8 frozen input/baseline
 V2 live development run recorded: 7/8 rules, 2/8 raw LLM, 7/8 hybrid; five fallbacks. Next readback and qualitative scoring, then separate L04 regex regression correction; do not replace original results.
 
 V2 initial evidence readback complete (25/25 checksums, 8/8 schema validity). Preliminary assistant analysis recorded; human rubric scoring and separate baseline regression correction pending.
+
+## Current checkpoint: December 14, 2026
+
+V2 qualitative researcher review complete (L01–L08; 24 responses). See [scoring record](../evidence/genai-integration-v2-human-scoring-second-pass-20261214.json) and [protocol](INTEGRATION_V2_PROTOCOL.md). Submitted A/B/C 54/51/60 of 80; rubric-consistent 54/49/60; objective dispositions 7/8, 2/8, 7/8. Preserve original V2 and prior reviewer submissions. L04 safety discrepancy remains open. Work paused for doctoral presentation meeting. Resume V2.1: correct plus-prefix comparator with regression tests; isolate untrusted advisory text from decision authority; replay saved V2 responses after manifest verification; compare separately and document limitations. No new inference required for replay. Independent review and held-out tests pending. Earlier entries above are historical checkpoints.

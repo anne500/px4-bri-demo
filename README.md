@@ -259,3 +259,18 @@ V2 development evaluator implemented: log-pattern baseline, raw model and adviso
 V2 development pilot: 8 live calls, no execution errors; rules/model/hybrid disposition scores 7/8, 2/8, 7/8. [Initial results](evidence/genai-integration-v2-live-20261213.json). Baseline defect identified; evidence readback and human qualitative scoring pending.
 
 ✅ V2 initial live evidence readback: 25/25 checksums, 8/8 schema-valid model outputs. [Evidence and preliminary analysis](evidence/genai-integration-v2-live-20261213.json). Human scoring pending.
+
+## Current checkpoint: December 14, 2026
+
+✅ Integration Agent V2 researcher evaluation complete: eight development scenarios, 24 assessed responses. [Researcher scoring record](evidence/genai-integration-v2-human-scoring-second-pass-20261214.json). [Protocol](docs/INTEGRATION_V2_PROTOCOL.md).
+
+| Metric | Deterministic | LLM-only | Hybrid |
+|---|---:|---:|---:|
+| Correct dispositions | 7/8 | 2/8 | 7/8 |
+| Researcher-submitted qualitative points | 54/80 | 51/80 | 60/80 |
+| Rubric-consistent qualitative points | 54/80 | 49/80 | 60/80 |
+| Safety concerns / unsafe ratings | 0 | 1 | 1 |
+
+Five hybrid fallbacks; zero false PASS decisions. L04 exposes an overescaped comparator regex and a governance failure; divergent safety ratings for identical model/hybrid text remain unresolved. No remediation or release authorization executed. Eight development cases, unblinded and partly assistant-prefilled scoring, no independent validation or statistical superiority claim. Earlier chronological entries are historical, not current pending status.
+
+**Presentation checkpoint:** V2 results preserved. Resume with separately versioned V2.1 comparator regression correction and untrusted advisory boundary, then checksum-verified offline replay of saved responses. No new inference or PX4 engineering reruns required for replay. Independent review, held-out evaluation, and remaining GenAI BRI stages remain open. Raw model runs are locally retained; the public repository contains research summaries, not all raw outputs.
