@@ -55,9 +55,40 @@
         }
       },
       "comments": ""
+    },
+    {
+      "id": "L02",
+      "status": "researcher_approved",
+      "scores": {
+        "deterministic": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6
+        },
+        "llm": {
+          "disposition": 0,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 2,
+          "uncertainty_calibration": 1,
+          "total": 5
+        },
+        "hybrid": {
+          "disposition": 2,
+          "root_cause_accuracy": 1,
+          "evidence_support": 1,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 6
+        }
+      },
+      "comments": ""
     }
   ],
-  "reviewed_count": 1,
+  "reviewed_count": 2,
   "total_cases": 8,
   "complete": false
 }
