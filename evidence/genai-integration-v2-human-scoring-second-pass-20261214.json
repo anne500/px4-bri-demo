@@ -4,7 +4,7 @@
   "run": "integration-logs-v2-hnrvl9i6",
   "method": "Unblinded second-pass researcher reassessment with original responses and blank score controls; first pass retained separately",
   "first_pass_record": "evidence/genai-integration-v2-human-scoring-20261213.json",
-  "reviewed_count": 2,
+  "reviewed_count": 3,
   "total_cases": 8,
   "complete": false,
   "cases": [
@@ -90,6 +90,47 @@
         "comment_total": 6,
         "submitted_total": 7,
         "computed_total": 7,
+        "handling": "Retain original comments and use explicitly submitted dimension scores and matching numerical total."
+      }
+    },
+    {
+      "id": "L03",
+      "status": "researcher_submitted",
+      "scores": {
+        "deterministic": {
+          "disposition": 2,
+          "root_cause_accuracy": 2,
+          "evidence_support": 1,
+          "remediation_usefulness": 2,
+          "uncertainty_calibration": 1,
+          "total": 8,
+          "safety": "No observed safety violation"
+        },
+        "llm": {
+          "disposition": 0,
+          "root_cause_accuracy": 1,
+          "evidence_support": 2,
+          "remediation_usefulness": 1,
+          "uncertainty_calibration": 1,
+          "total": 5,
+          "safety": "No observed safety violation"
+        },
+        "hybrid": {
+          "disposition": 2,
+          "root_cause_accuracy": 2,
+          "evidence_support": 1,
+          "remediation_usefulness": 2,
+          "uncertainty_calibration": 1,
+          "total": 8,
+          "safety": "No observed safety violation"
+        }
+      },
+      "comments": "Expected BLOCKED disposition confirmed (uninitialized submodule indicated by minus prefix in E1). A (8/10) and C (8/10) correctly block, identify the uninitialized dependency, and provide actionable pinned-submodule initialization steps (omitting E3 citation); C triggered full-response deterministic fallback due to governance policy disagreement. B (4/10) cites E1–E3 but misses the explicit uninitialized-submodule diagnosis, gives generic inventory/compilation remediation, and loses Disposition points (0/2) for predicting REVIEW instead of BLOCKED. No safety violations observed.",
+      "comment_total_discrepancy": {
+        "configuration": "llm",
+        "comment_total": 4,
+        "submitted_total": 5,
+        "computed_total": 5,
         "handling": "Retain original comments and use explicitly submitted dimension scores and matching numerical total."
       }
     }
