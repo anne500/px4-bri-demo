@@ -171,7 +171,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 
 ![Test Agent live comparative results](assets/test-agent-v1-results.svg)
 
-Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions, 10/10 authoritative dispositions. Four policy disagreements (three BLOCKED and one PASS classified REVIEW), four rule citation-set omissions, zero false PASS and no execution authority. [Live evidence](evidence/test-agent-v1-live-20261215.json). Raw evidence readback and researcher qualitative review pending.
+Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions, 10/10 authoritative dispositions. Four policy disagreements (three BLOCKED and one PASS classified REVIEW), four rule citation-set omissions, zero false PASS and no execution authority. [Live evidence](evidence/test-agent-v1-live-20261215.json). Evidence readback: 31/31 payload checksums and 10/10 request, response and result matches. Mean model request 27.647 s; boundary 34.370 microseconds. Researcher qualitative review pending.
 
 ## 🗺️ Research roadmap
 
@@ -186,7 +186,7 @@ Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 V1 live executed; evidence readback and qualitative review next |
+| Test Agent | 🟡 V1 live and readback verified; researcher qualitative review next |
 | Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -229,7 +229,7 @@ Build live inference is a separate experiment; see the [Build protocol](docs/BUI
 
 ## 🎓 Research contribution and boundaries
 
-The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 35 live inference attempts, not 35 independent cases. Future work must establish external validity and independent reproducibility.
+The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 45 live inference attempts, not 35 independent cases. Future work must establish external validity and independent reproducibility.
 
 Related research: [ReleaseTruth](https://github.com/anne500/release-truth) · [Home Assistant BRI](https://github.com/anne500/home-assistant-bri-demo) · [Home Assistant config BRI](https://github.com/anne500/home-assistant-bri-config-demo).
 

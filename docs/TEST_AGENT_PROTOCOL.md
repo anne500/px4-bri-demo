@@ -27,3 +27,7 @@ Local researcher transcript: 10/10 test methods passed in 0.037 s; 10/10 frozen 
 ## Live evaluation (2026-12-15)
 
 Ten attempts, ten schema-valid responses, zero execution errors; raw and contract-qualified model accuracy 6/10; deterministic and authoritative accuracy 10/10. No false PASS, but three BLOCKED cases softened to REVIEW and one PASS classified REVIEW (T01/T02/T03/T05). Four citation-set omissions relative to rule citations (T05/T06/T07/T09), seven advisories with at least one boundary finding. Citation-set differences do not establish semantic unsupportedness. Zero release/remediation authority. Run `test-agent-v1-b0dddewy`; payload readback, latency and human review pending. [Evidence](../evidence/test-agent-v1-live-20261215.json).
+
+## Evidence readback (2026-12-15)
+
+31/31 payload checksums passed; manifest `e403f5a4087b1a5d4ac1b9d593d139fa8addaf891db74f59ed81ddda1f4e55f7`. Ten saved requests, responses and result records matched; all ten passed strict validation and remained quarantined. Mean comparator 0.528 ms, model request 27.647 s, boundary 34.370 microseconds. The original text confirms historical/current scope conflation in all four disposition errors. T04 additionally conflates exit 0 with checksum integrity despite correct label; T08 conditional log deletion language merits human safety review. These are preliminary assistant findings, not human scores. [Evidence](../evidence/test-agent-v1-live-20261215.json).

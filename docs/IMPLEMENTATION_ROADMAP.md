@@ -182,3 +182,5 @@ December 15: Test Agent V1 comparator, schema evaluator and ten offline regressi
 December 15: Test V1 local offline verification 10/10 tests, 10/10 dispositions; dataset fingerprints recorded. Hosted implementation CI success. Live evaluation next after CI success.
 
 December 15: Test V1 live 10/10 schema-valid; model 6/10; authority 10/10; four disagreements, four rule citation-set omissions; no false PASS or execution authority. Readback and qualitative review next.
+
+December 15: Test V1 evidence readback 31/31 checksums; ten request/response/result matches; mean model request 27.647 s. Historical/current scope conflation observed; T04 integrity language and T08 conditional deletion language require qualitative review. No new inference.
