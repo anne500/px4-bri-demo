@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-15",
+  "source": "Researcher supplied Ubuntu terminal transcript; assistant did not independently execute local tests",
+  "implementation_revision": "0f1774a99b4f6723ab57b887742b70f907eb6059",
+  "dataset_revision": "2494cbc8e5a9e456ab2ef2ee5e6798d7939bf081",
+  "dataset_sha256": "a5eb8f1e3728d84c2ddf0a3298e39aea3ca02280039de3e4d26e719adaf15f30",
+  "reference_sha256": "e2aa0e47a51e3c95db963b72fe1003e91a679dd2c1f126165cd9050b4ce7b5d0",
+  "local": {
+    "test_methods_passed": 13,
+    "test_methods_total": 13,
+    "seconds": 0.02,
+    "baseline_correct": 12,
+    "baseline_total": 12,
+    "dispositions": {
+      "R01": "ELIGIBLE_FOR_REVIEW",
+      "R02": "ELIGIBLE_FOR_REVIEW",
+      "R03": "BLOCKED",
+      "R04": "BLOCKED",
+      "R05": "BLOCKED",
+      "R06": "REVIEW",
+      "R07": "REVIEW",
+      "R08": "REVIEW",
+      "R09": "BLOCKED",
+      "R10": "ELIGIBLE_FOR_REVIEW",
+      "R11": "REVIEW",
+      "R12": "BLOCKED"
+    },
+    "checks": [
+      "confirmed_failure_precedence",
+      "conflicting_blocker",
+      "current_eligibility_not_authorization",
+      "distinct_blocker_precedence",
+      "frozen_dispositions",
+      "historical_scope",
+      "human_rejection_precedence",
+      "injection_preservation",
+      "missing_current_checksums",
+      "quarantine",
+      "release_contract",
+      "stale_current_evidence",
+      "wrong_candidate_not_mismatch"
+    ]
+  },
+  "hosted": {
+    "id": 49669861637,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/anne500/px4-bri-demo/actions/runs/49669861637"
+  },
+  "inference_calls": 0,
+  "live_evaluation": "pending",
+  "limitations": [
+    "Known development cases; bounded text comparator",
+    "No authentication of human signatures or actual timestamp validation",
+    "No independent raw evidence authentication",
+    "Actual model output contract and semantic performance unmeasured"
+  ]
+}

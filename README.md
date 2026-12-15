@@ -152,7 +152,7 @@ Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and n
 
 ![Release Agent proposed governance](assets/release-agent-v1-governance.svg)
 
-[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification pending; no inference or release execution.
+[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification: 13/13 test methods and 12/12 reference dispositions; hosted implementation CI completed/success (run 49669861637). [Evidence](evidence/release-agent-v1-offline-20261215.json). No inference or release execution; live model performance unmeasured.
 
 ## ⚙️ Engineering foundation
 
@@ -209,7 +209,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 V1 implementation ready for offline verification |
+| Release Agent | 🟡 V1 local offline verified; live evaluation next after hosted checks |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 

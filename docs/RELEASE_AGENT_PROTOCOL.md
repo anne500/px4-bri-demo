@@ -26,3 +26,7 @@ Historical local and hosted records are researcher/runner summaries; hosted orig
 ## Implementation
 
 Separate bounded evaluator `scripts/evaluate_release_v1.py` pins inputs, references and historical source summaries to 2494cbc8e5a9e456ab2ef2ee5e6798d7939bf081. Release-specific enum and strict validator reject PASS, GO, additional authorization fields, invalid or duplicate citations and malformed text fields. The comparator operates on affirmative patterns in approved summary fixtures, not arbitrary live logs, authenticated signatures or actual timestamp validation. Thirteen regression methods cover reference dispositions, historical/current scope, current missing checksums, stale evidence, wrong-candidate evidence, confirmed failure precedence, contradictory and distinct blockers, human rejection, injection preservation, release contract and advisory quarantine. Report false eligibility and blocker recall counts separately. No actual release actions. Local and hosted verification pending.
+
+## Offline verification (2026-12-15)
+
+Local researcher transcript: 13/13 test methods passed in 0.020 s; 12/12 frozen dispositions correct (3 eligible, 4 review, 5 blocked). Dataset and reference SHA-256 recorded in [offline evidence](../evidence/release-agent-v1-offline-20261215.json). Hosted implementation CI: completed/success (run 49669861637). No inference calls or release actions. Next: twelve-case live evaluation after hosted success.
