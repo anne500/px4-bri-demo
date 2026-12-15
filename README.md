@@ -8,7 +8,7 @@
 
 Independent, hardware-independent embedded software case study using [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot). The research investigates evidence-grounded Generative AI (GenAI) agents for Build, Release and Integration (BRI), alongside deterministic engineering checks and human release governance.
 
-**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent is next, followed by Release Agent; independent and held-out evaluation remain open.
+**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 draft evaluation is awaiting researcher review; Release Agent and independent and held-out evaluation remain open.
 
 [Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
 
@@ -161,6 +161,10 @@ The initial 155/179 test pass result was preserved. Serial recovery passed all 1
 
 Automated SITL V2 verified four observation commands, natural PX4 exit 0, targeted Gazebo cleanup and ULog integrity. No physical flight or arming was attempted. Initial shutdown limitations and V1 parsing failure are preserved separately. [Initial SITL evidence](evidence/sitl.json) · [Automated lifecycle results](docs/SITL_AUTOMATION_V2_RESULTS.md).
 
+## 🧪 Test Agent V1 (in preparation)
+
+[Draft protocol](docs/TEST_AGENT_PROTOCOL.md) · [Draft inputs](evaluation/test-scenarios-v1-draft.json) · [Draft references](evaluation/test-scenarios-v1-reference-draft.json). Six historical record summaries and four synthetic cases cover regression failures, recovery, concurrency, SITL lifecycle, coverage and provenance. Researcher approval and freeze pending; no new model calls or engineering executions.
+
 ## 🗺️ Research roadmap
 
 ![Current roadmap with verified and planned milestones](assets/research-roadmap-current.svg)
@@ -174,7 +178,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 Next development milestone |
+| Test Agent | 🟡 V1 draft cases and protocol; researcher review pending |
 | Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
