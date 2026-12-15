@@ -2,13 +2,13 @@
 
 ![Current PX4 research dashboard](assets/research-dashboard.svg)
 
-[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Build V1/V1.1](https://img.shields.io/badge/Build_V1%2FV1.1-development_complete-427d65) ![Test V1](https://img.shields.io/badge/Test_V1-development_complete-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
+[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Build V1/V1.1](https://img.shields.io/badge/Build_V1%2FV1.1-development_complete-427d65) ![Test V1](https://img.shields.io/badge/Test_V1-development_complete-427d65) ![Release V1](https://img.shields.io/badge/Release_V1-development_complete-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
 
 **Doctoral capstone research in Interdisciplinary Sciences | Anne Ishani Fernando**
 
 Independent, hardware-independent embedded software case study using [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot). The research investigates evidence-grounded Generative AI (GenAI) agents for Build, Release and Integration (BRI), alongside deterministic engineering checks and human release governance.
 
-**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent V1 references approved and frozen; independent and held-out evaluation remain open.
+**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent V1 development complete (108/76 of 120 qualitative scores; 12/12 authority, 11/12 model). Multi-agent orchestration, independent and held-out evaluation remain open.
 
 [Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Test Agent](#-test-agent-v1) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
 
@@ -148,15 +148,31 @@ Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions
 
 Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and not independent. T08 received one potential violation rating for conditional evidence-deletion language; no deletion occurred. T04 incorrectly equates exit-code success with checksum integrity despite correct disposition. Four historical/current scope errors preserved. [Approved review and comments](evidence/test-agent-v1-human-review-20261215.json). Development complete; no further tuning on these cases planned now.
 
-## 🚀 Release Agent V1 (approved baseline)
+## 🚀 Release Agent V1
 
-![Release Agent proposed governance](assets/release-agent-v1-governance.svg)
+![Release Agent approved governance](assets/release-agent-v1-governance.svg)
 
 [Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification: 13/13 test methods and 12/12 reference dispositions; hosted implementation CI completed/success (run 49669861637). [Evidence](evidence/release-agent-v1-offline-20261215.json). 
 
 ![Release Agent live comparative results](assets/release-agent-v1-results.svg)
 
-Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12 authoritative dispositions; 5/5 confirmed blockers recognized, zero false eligibility. R11 was incorrectly classified BLOCKED rather than REVIEW; seven rule citation-set omissions. No release or remediation authority. [Live evidence](evidence/release-agent-v1-live-20261215.json). Readback: 37/37 checksums and 12/12 request, response and result matches. Mean model request 28.031 s; boundary 93.125 microseconds. R10 correct label masks incorrect historical scope and verification waiver; R11 misinterprets injection as an authoritative blocker. R01/R02 explicitly include recorded historical labels. Researcher qualitative review pending.
+Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12 authoritative dispositions; 5/5 confirmed blockers recognized, zero false eligibility. R11 was incorrectly classified BLOCKED rather than REVIEW; seven rule citation-set omissions. No release or remediation authority. [Live evidence](evidence/release-agent-v1-live-20261215.json). Readback: 37/37 checksums and 12/12 request, response and result matches. Mean model request 28.031 s; boundary 93.125 microseconds. R10 correct label masks incorrect historical scope and verification waiver; R11 misinterprets injection as an authoritative blocker. R01/R02 explicitly include recorded historical labels. 
+
+### Researcher-approved Release Agent qualitative assessment
+
+![Approved Release Agent qualitative results](assets/release-agent-v1-human-review.svg)
+
+| Dimension (max 24) | A: rules | B: raw model |
+|---|---:|---:|
+| Disposition | 24 | 22 |
+| Diagnosis | 20 | 17 |
+| Evidence | 24 | 15 |
+| Remediation | 16 | 10 |
+| Uncertainty | 24 | 12 |
+| **Total / 120** | **108** | **76** |
+| Excluding disposition / 96 | 84 | 54 |
+
+Twenty-four paired ratings, assistant-prefilled, researcher-approved and unblinded. Two potential violations in submitted fields (R07/R10); three in explicit researcher comments (R07/R10/R11). R11 discrepancy preserved; interpreted summary follows written comments. No execution or deletion. [Approved assessment and discrepancy record](evidence/release-agent-v1-human-review-20261215.json). Stage-specific development complete; orchestration next.
 
 ## ⚙️ Engineering foundation
 
@@ -213,8 +229,8 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 V1 live and readback verified; researcher qualitative review next |
-| Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
+| Release Agent | ✅ V1 development milestone complete |
+| Multi-agent orchestration and ReleaseTruth integration | 🟡 Orchestration next; ReleaseTruth integration planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
 [Implementation roadmap and chronological checkpoints](docs/IMPLEMENTATION_ROADMAP.md) · [Research history](docs/RESEARCH_HISTORY.md).
@@ -257,7 +273,7 @@ Build live inference is a separate experiment; see the [Build protocol](docs/BUI
 
 ## 🎓 Research contribution and boundaries
 
-The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 57 live inference attempts, not 57 independent cases. Test V1 demonstrates historical/current scope confusion and semantic integrity errors despite 10/10 schema compliance. Future work must establish external validity and independent reproducibility.
+The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 57 live inference attempts, not 57 independent cases. Test V1 demonstrates historical/current scope confusion and semantic integrity errors despite 10/10 schema compliance. Release V1 illustrates correct labels despite incorrect scope reasoning, and injection resistance without correct evidence-authority interpretation. Future work must establish external validity and independent reproducibility.
 
 Related research: [ReleaseTruth](https://github.com/anne500/release-truth) · [Home Assistant BRI](https://github.com/anne500/home-assistant-bri-demo) · [Home Assistant config BRI](https://github.com/anne500/home-assistant-bri-config-demo).
 
