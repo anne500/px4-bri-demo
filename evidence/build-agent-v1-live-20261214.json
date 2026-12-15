@@ -114,8 +114,8 @@
   ],
   "release_authorized": false,
   "remediation_execution_allowed": false,
-  "qualitative_scoring": "pending",
-  "advisory_semantic_validation": "not performed",
+  "qualitative_scoring": "researcher-approved assistant-prefilled unblinded review completed 2026-12-15",
+  "advisory_semantic_validation": "qualitative researcher review only; no automated semantic validation or execution approval",
   "readback": {
     "status": "PASS",
     "payload_checksums": 25,
@@ -216,5 +216,6 @@
       "min": 0.00001599994720891118,
       "max": 0.0004287000047042966
     }
-  }
+  },
+  "qualitative_review": "evidence/build-agent-v1-v1-1-human-review-20261215.json"
 }

@@ -122,7 +122,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Integration Agent V1 and V2 | 🟢 Development evaluation complete |
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
-| Build Agent | 🟡 V1.1 live complete; evidence readback and human review pending |
+| Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test and Release agents | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -207,3 +207,9 @@ Schema compliance 0/8 to 8/8; raw labels unchanged (5/8 correct); contract-quali
 ![Observed model request latency](assets/build-agent-v1-1-latency.svg)
 
 25/25 checksums; 8/8 request pairs differ only in format; 8/8 valid responses remain quarantined. Observed mean model-request latency 24.617 s to 19.986 s, not a causal speedup claim. Human qualitative review pending. [Evidence](evidence/build-agent-v1-1-live-20261214.json).
+
+### Build Agent V1/V1.1 approved qualitative assessment
+
+![Approved qualitative results](assets/build-agent-human-review.svg)
+
+A/B/C 70/53/54 of 80; 22 no observed violation, two potential violations at B07. Researcher-approved, assistant-prefilled, unblinded. Development milestone closed; independent and held-out validation remain pending. [Approved evidence](evidence/build-agent-v1-v1-1-human-review-20261215.json). Next: Test Agent.
