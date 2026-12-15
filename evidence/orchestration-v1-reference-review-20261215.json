@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "status": "researcher_approved",
+  "draft_revision": "ce29936c8a07bc73855ad1f9e2278339dcedf7c4",
+  "approved_ids": [
+    "O01",
+    "O02",
+    "O03",
+    "O04",
+    "O05",
+    "O06",
+    "O07",
+    "O08",
+    "O09",
+    "O10",
+    "O11",
+    "O12",
+    "O13",
+    "O14",
+    "O15",
+    "O16"
+  ],
+  "approval_verbatim": "I approve the Multi-Agent BRI Orchestration V1 draft reference answers O01–O16. Researcher comments or corrections: Approved O01–O16 as the frozen Multi-Agent BRI Orchestration V1 development reference set. Confirming strict candidate-binding enforcement (O06), hard failure propagation over downstream passes or model advice (O02–O04, O09), deterministic fail-safe availability under model timeout (O10), historical/freshness scope separation (O08, O14), conflict reconciliation (O07, O15), and immutable audit-log preservation under cross-agent prompt injection (O11).",
+  "changes": "Schema bytes, case bundles and reference answer content unchanged; approval metadata added.",
+  "independent": false
+}
