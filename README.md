@@ -10,7 +10,21 @@ Independent, hardware-independent embedded software case study using [PX4-Autopi
 
 **Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent V1 development complete (108/76 of 120 qualitative scores; 12/12 authority, 11/12 model). Multi-agent orchestration, independent and held-out evaluation remain open.
 
-[Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Test Agent](#-test-agent-v1) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
+[Supported vehicles](#-px4-supported-vehicles) · [Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Test Agent](#-test-agent-v1) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
+
+## 🚁 PX4 supported vehicles
+
+PX4 supports multiple vehicle families. The following overview links to the upstream vehicle documentation and uses the official PX4 airframe illustrations.
+
+| [Multicopter](https://docs.px4.io/main/en/frames_multicopter/) | [Fixed Wing](https://docs.px4.io/main/en/frames_plane/) | [VTOL](https://docs.px4.io/main/en/frames_vtol/) | [Rover](https://docs.px4.io/main/en/frames_rover/) |
+| :---: | :---: | :---: | :---: |
+| [![Multicopter](https://raw.githubusercontent.com/PX4/PX4-Autopilot/4108f343adf497a39718b188057652089fa2a033/docs/assets/airframes/types/QuadRotorX.svg)](https://docs.px4.io/main/en/frames_multicopter/) | [![Fixed Wing](https://raw.githubusercontent.com/PX4/PX4-Autopilot/4108f343adf497a39718b188057652089fa2a033/docs/assets/airframes/types/Plane.svg)](https://docs.px4.io/main/en/frames_plane/) | [![VTOL](https://raw.githubusercontent.com/PX4/PX4-Autopilot/4108f343adf497a39718b188057652089fa2a033/docs/assets/airframes/types/VTOLPlane.svg)](https://docs.px4.io/main/en/frames_vtol/) | [![Rover](https://raw.githubusercontent.com/PX4/PX4-Autopilot/4108f343adf497a39718b188057652089fa2a033/docs/assets/airframes/types/Rover.svg)](https://docs.px4.io/main/en/frames_rover/) |
+
+PX4 also documents experimental or basic support for helicopters, autogyros, airships, submarines and boats; these are not all part of its regular flight-test program. See the [full upstream airframe reference](https://docs.px4.io/main/en/airframes/airframe_reference.html).
+
+**Doctoral research scope:** The vehicle illustrations describe upstream platform capabilities, not the validation coverage of this repository. Our completed PX4 experiments are hardware-independent SITL and engineering evidence assessments on the pinned v1.18.0 source. Other vehicle families are potential future validation targets, not demonstrated results. No physical vehicle or flight-safety certification is claimed.
+
+Source: [PX4 upstream README at 4108f34](https://github.com/PX4/PX4-Autopilot/blob/4108f343adf497a39718b188057652089fa2a033/README.md#supported-vehicles). Illustration links are pinned to that upstream revision; documentation links point to the evolving main documentation.
 
 ## 🏗️ Research architecture
 
