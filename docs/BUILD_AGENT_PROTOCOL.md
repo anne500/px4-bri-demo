@@ -17,3 +17,7 @@ Baseline, incremental no-op, clean build and local/hosted pipeline summaries ins
 ## Researcher approval and freeze
 
 December 14: all eight reference answers approved before inference. Draft contents unchanged; frozen copies created. Build PASS is stage-specific, not binary equality or release authority. Missing or conflicting provenance and skipped required SBOM verification route to REVIEW. [Verbatim approval](../evidence/build-agent-v1-reference-review-20261214.json). Independent review pending.
+
+## Development implementation
+
+Frozen revision `462451d639e7063769212725821dbbea0c5a9a95`. Limited text-pattern comparator developed with known cases, not a production log parser. Eight regression test methods cover expected dispositions and boundary checks. Live mode requires explicit --live and existing pinned Qwen digest; reference answers loaded only after all model calls. Model outputs never become authoritative or executable. Timing records distinguish rule, model and boundary durations. Offline verification pending; no live calls performed.
