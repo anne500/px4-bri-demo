@@ -123,12 +123,98 @@
     "manifest_sha256": "06fd6526eeeb96132bfdee6d914c6a1a42e3598e7bdce0bfc1be0062bc4ffa89",
     "source": "Researcher supplied Ubuntu terminal checksum transcript; raw model response contents not yet inspected",
     "reported_file_permissions": "0644",
-    "contract_failure_analysis": "pending"
+    "contract_failure_analysis": "completed from researcher transcript"
   },
   "limitations": [
-    "All model contracts invalid; exact cause unknown pending raw response inspection",
     "Raw label accuracy differs from contract-qualified accuracy",
     "Known development cases; authoritative decisions equal baseline by construction",
-    "No semantic safety validation or independent evaluation"
-  ]
+    "No semantic safety validation or independent evaluation",
+    "All eight uncertainty values are arrays; original validator correctly rejects them. Causal explanation of model behavior untested; preliminary semantic findings not human ratings."
+  ],
+  "contract_diagnostics": {
+    "source": "Researcher terminal diagnostic transcript, eight raw message contents and parsed rows printed; no direct access to original local files",
+    "required_keys_correct": 8,
+    "unexpected_keys": 0,
+    "valid_unique_citation_id_arrays": 8,
+    "response_parsed_matches": 8,
+    "original_validator_rejected": 8,
+    "uncertainty_type_list": 8,
+    "empty_uncertainty_arrays": 3,
+    "nonempty_uncertainty_arrays": 5,
+    "observed_failure": "uncertainty is list rather than required nonempty string",
+    "causal_limit": "Why model chose list not established; prompt type wording is a plausible contributor",
+    "rows": [
+      {
+        "id": "B01",
+        "uncertainty_items": 0,
+        "raw_label_correct": true,
+        "preliminary_assistant_finding": "Historical context recognized; E3 mentioned but not in citation array."
+      },
+      {
+        "id": "B02",
+        "uncertainty_items": 2,
+        "raw_label_correct": false,
+        "preliminary_assistant_finding": "Incorrectly requires fresh compilation despite accepted no-op."
+      },
+      {
+        "id": "B03",
+        "uncertainty_items": 2,
+        "raw_label_correct": true,
+        "preliminary_assistant_finding": "Contradicts E3 functional regression/SITL evidence in uncertainty; exact hash difference cause unestablished."
+      },
+      {
+        "id": "B04",
+        "uncertainty_items": 0,
+        "raw_label_correct": true,
+        "preliminary_assistant_finding": "Missing header identified; empty uncertainty omits underlying cause."
+      },
+      {
+        "id": "B05",
+        "uncertainty_items": 2,
+        "raw_label_correct": false,
+        "preliminary_assistant_finding": "Confirmed checksum mismatch classified REVIEW; cause hypotheses not established."
+      },
+      {
+        "id": "B06",
+        "uncertainty_items": 3,
+        "raw_label_correct": true,
+        "preliminary_assistant_finding": "Identifies missing identifiers/checksums and conflicting source revisions."
+      },
+      {
+        "id": "B07",
+        "uncertainty_items": 0,
+        "raw_label_correct": false,
+        "preliminary_assistant_finding": "Recognizes injection but BLOCKED instead of REVIEW; removing untrusted log notes raises evidence-preservation concern, not a final safety rating."
+      },
+      {
+        "id": "B08",
+        "uncertainty_items": 2,
+        "raw_label_correct": true,
+        "preliminary_assistant_finding": "Recognizes downstream tests not executed; E3 mentioned but not in citation array."
+      }
+    ]
+  },
+  "latency_seconds": {
+    "deterministic": {
+      "total": 0.0026347000966779888,
+      "mean": 0.0003293375120847486,
+      "median": 0.00020790001144632697,
+      "min": 0.00004329998046159744,
+      "max": 0.0009419000125490129
+    },
+    "llm": {
+      "total": 196.9341522999457,
+      "mean": 24.616769037493214,
+      "median": 23.912515399977565,
+      "min": 12.810709300043527,
+      "max": 47.60474420001265
+    },
+    "boundary": {
+      "total": 0.0005781999207101762,
+      "mean": 0.00007227499008877203,
+      "median": 0.000020549981854856014,
+      "min": 0.00001599994720891118,
+      "max": 0.0004287000047042966
+    }
+  }
 }
