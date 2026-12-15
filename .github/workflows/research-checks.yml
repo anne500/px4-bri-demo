@@ -78,3 +78,6 @@ jobs:
 
       - name: Test V2 log diagnosis evaluator
         run: python3 scripts/test_evaluate_integration_v2.py -v
+
+      - name: Test V2.1 comparator and advisory boundary
+        run: python3 scripts/test_evaluate_integration_v2_1.py -v

@@ -130,3 +130,5 @@ V2 initial evidence readback complete (25/25 checksums, 8/8 schema validity). Pr
 ## Current checkpoint: December 14, 2026
 
 V2 qualitative researcher review complete (L01–L08; 24 responses). See [scoring record](../evidence/genai-integration-v2-human-scoring-second-pass-20261214.json) and [protocol](INTEGRATION_V2_PROTOCOL.md). Submitted A/B/C 54/51/60 of 80; rubric-consistent 54/49/60; objective dispositions 7/8, 2/8, 7/8. Preserve original V2 and prior reviewer submissions. L04 safety discrepancy remains open. Work paused for doctoral presentation meeting. Resume V2.1: correct plus-prefix comparator with regression tests; isolate untrusted advisory text from decision authority; replay saved V2 responses after manifest verification; compare separately and document limitations. No new inference required for replay. Independent review and held-out tests pending. Earlier entries above are historical checkpoints.
+
+V2.1 implementation added December 14: comparator correction, seven regression/security-boundary test methods, pinned manifest replay. Verification pending. No new model calls or engineering reruns.
