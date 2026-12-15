@@ -180,3 +180,5 @@ December 15: T01-T10 researcher approved and frozen; T04 historical summary vers
 December 15: Test Agent V1 comparator, schema evaluator and ten offline regression methods implemented. Historical T04 versus current missing checksum and confirmed mismatch explicitly covered. Local/hosted checks pending.
 
 December 15: Test V1 local offline verification 10/10 tests, 10/10 dispositions; dataset fingerprints recorded. Hosted implementation CI success. Live evaluation next after CI success.
+
+December 15: Test V1 live 10/10 schema-valid; model 6/10; authority 10/10; four disagreements, four rule citation-set omissions; no false PASS or execution authority. Readback and qualitative review next.

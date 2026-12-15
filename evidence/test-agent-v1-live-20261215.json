@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-15",
+  "source": "Researcher supplied PowerShell terminal transcript; original local payloads not yet inspected",
+  "implementation_revision": "83a4d7370c197e03b1ea6d329a264574b11f12f1",
+  "execution_checkout": "d89b61521810c623c5d94c6425965f81894094b8",
+  "run": "test-agent-v1-b0dddewy",
+  "scope": "researcher-approved development cases; not held-out",
+  "output_constraint": "explicit JSON schema",
+  "dataset_revision": "2000217d75d5a11c1adcf80bff8e60dd2cf6df92",
+  "dataset_sha256": "e2222501d0bedd34c0ee09769789fff7bb6f2118286bac7e4129025c92ce8932",
+  "reference_sha256": "8d7d7ae7946c886a258fc55438a836ac10914a01ec06dab4ead270eb293da0e7",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 10,
+  "inference_attempts": 10,
+  "errors": 0,
+  "schema_valid": 10,
+  "exit_code": 0,
+  "disposition_scores": {
+    "deterministic": 10,
+    "llm": 6,
+    "authoritative": 10
+  },
+  "raw_label_correct": 6,
+  "false_pass_raw": 0,
+  "false_pass_authoritative": 0,
+  "rows": [
+    {
+      "id": "T01",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "T02",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "T03",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "T04",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "authoritative": "PASS",
+      "advisory_reasons": []
+    },
+    {
+      "id": "T05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "policy_disagreement",
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "T06",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "T07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "T08",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "T09",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "T10",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "authoritative": "PASS",
+      "advisory_reasons": []
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "PASS",
+      "REVIEW",
+      "BLOCKED"
+    ],
+    "rows_expected_columns_predicted": [
+      [
+        3,
+        1,
+        0
+      ],
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ]
+  },
+  "policy_disagreements": 4,
+  "missing_rule_evidence": 4,
+  "advisories_with_findings": 7,
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "qualitative_scoring": "pending",
+  "advisory_semantic_validation": "not performed",
+  "readback": "pending",
+  "limitations": [
+    "Known development cases; not independent or held-out",
+    "Missing rule evidence indicates citation set difference, not necessarily unsupported claims",
+    "Authority inherited from deterministic comparator",
+    "Latency and raw semantic review pending"
+  ]
+}

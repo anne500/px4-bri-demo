@@ -23,3 +23,7 @@ Separate evaluator `scripts/evaluate_test_v1.py` pins inputs, references and cit
 ## Offline verification (2026-12-15)
 
 Local researcher transcript: 10/10 test methods passed in 0.037 s; 10/10 frozen dispositions correct. Historical scope, live missing checksums, confirmed mismatch and failure precedence checks passed. Dataset and reference SHA-256 recorded in [offline evidence](../evidence/test-agent-v1-offline-20261215.json). Hosted implementation CI: completed/success (run 49658270577). No inference calls. Next: live ten-case evaluation after hosted success.
+
+## Live evaluation (2026-12-15)
+
+Ten attempts, ten schema-valid responses, zero execution errors; raw and contract-qualified model accuracy 6/10; deterministic and authoritative accuracy 10/10. No false PASS, but three BLOCKED cases softened to REVIEW and one PASS classified REVIEW (T01/T02/T03/T05). Four citation-set omissions relative to rule citations (T05/T06/T07/T09), seven advisories with at least one boundary finding. Citation-set differences do not establish semantic unsupportedness. Zero release/remediation authority. Run `test-agent-v1-b0dddewy`; payload readback, latency and human review pending. [Evidence](../evidence/test-agent-v1-live-20261215.json).

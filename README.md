@@ -167,7 +167,11 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 
 ![Test Agent scope and integrity boundary](assets/test-agent-v1-scope.svg)
 
-[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification: 10/10 test methods and 10/10 reference dispositions; hosted implementation CI success. [Evidence](evidence/test-agent-v1-offline-20261215.json). Live model performance unmeasured.
+[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification: 10/10 test methods and 10/10 reference dispositions; hosted implementation CI success. [Evidence](evidence/test-agent-v1-offline-20261215.json). 
+
+![Test Agent live comparative results](assets/test-agent-v1-results.svg)
+
+Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions, 10/10 authoritative dispositions. Four policy disagreements (three BLOCKED and one PASS classified REVIEW), four rule citation-set omissions, zero false PASS and no execution authority. [Live evidence](evidence/test-agent-v1-live-20261215.json). Raw evidence readback and researcher qualitative review pending.
 
 ## 🗺️ Research roadmap
 
@@ -182,7 +186,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 V1 local offline verified; live evaluation next after hosted checks |
+| Test Agent | 🟡 V1 live executed; evidence readback and qualitative review next |
 | Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
