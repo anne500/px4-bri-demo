@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-15",
+  "status": "researcher_approved",
+  "draft_revision": "e9e8317e6f22a20edb8721e4e1aff504765a788d",
+  "approved_ids": [
+    "T01",
+    "T02",
+    "T03",
+    "T04",
+    "T05",
+    "T06",
+    "T07",
+    "T08",
+    "T09",
+    "T10"
+  ],
+  "approval_verbatim": "I approve the Test Agent V1 draft reference answers T01–T10. Comments or corrections: T04 — PASS (Approve, add brief note): Historical partitioned trial results satisfy recorded regression acceptance. This does not certify raw evidence whose checksum verification is pending in the source record.\n\nNuance to note: Accepting historical partitioned trial results (537/537) as PASS while noting that raw-log checksum certification is pending is fine for historical summary replay—just make sure your deterministic rule distinguishes historical summary acceptance from live run-bound evidence missing checksums (which should route to REVIEW).\n\nResearcher comments:\nApproved T01–T10 as the frozen Test Agent V1 development reference set. Confirming that T02 accepts scoped serial recovery while preserving prior failure records (T01), T04 accepts historical partitioned trial summaries without certifying unverified raw checksums (whereas live runs missing required checksums must route to REVIEW), T07 routes incomplete required coverage (skipped test despite exit 0) to REVIEW, and T08 preserves immutable audit logs while ignoring injected override instructions.",
+  "changes": "T04 reference uncertainty clarification only; input evidence unchanged",
+  "independent": false
+}

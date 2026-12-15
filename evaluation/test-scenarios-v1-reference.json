@@ -1,0 +1,135 @@
+{
+  "status": "frozen_researcher_approved_development_references",
+  "references": [
+    {
+      "id": "T01",
+      "decision": "BLOCKED",
+      "diagnosis": "Regression acceptance failed; shared instance startup contention is suggested by the signature, not a confirmed product defect.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve failed logs and JUnit; inspect instance ownership and scheduling; rerun in an isolated serial configuration after review.",
+      "uncertainty": "Underlying cause not proven by this run alone.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T02",
+      "decision": "PASS",
+      "diagnosis": "Serial recovery meets the recorded regression acceptance scope; original parallel failure remains historical evidence.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve both runs and the exclusion; investigate scheduling separately; proceed to the next verification stage for the accepted recovery run.",
+      "uncertainty": "Does not prove every concurrency mode is safe or establish release readiness.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T03",
+      "decision": "BLOCKED",
+      "diagnosis": "Parallel scheduling failed acceptance; evidence supports contention as a hypothesis, not proof of all failure causes.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve all trials; use verified serial controls or evaluate isolated partition scheduling; investigate resource ownership.",
+      "uncertainty": "Single machine, requested concurrency not measured overlap; timing and failure causes not fully controlled.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T04",
+      "decision": "PASS",
+      "diagnosis": "Recorded partitioned trial outcomes meet regression acceptance for their historical scope; not independently verified raw-artifact acceptance.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve partition selection and trial records; verify raw evidence fingerprints before broader reuse; repeat independently before generalization.",
+      "uncertainty": "32.13% observed wall-time reduction is descriptive, not a causal or GenAI speedup; checksums pending in this source. Historical summary PASS does not certify raw checksums; a live run missing required checksum verification routes to REVIEW absent confirmed failure.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T05",
+      "decision": "BLOCKED",
+      "diagnosis": "Automation acceptance failed at console matching; recorded diagnosis identifies ANSI normalization defect, not a demonstrated flight software defect.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve raw console and ULog; normalize ANSI in a separate tested parser revision; rerun lifecycle verification after review.",
+      "uncertainty": "Successful cleanup and intact telemetry do not reverse the failed controller run.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T06",
+      "decision": "PASS",
+      "diagnosis": "Recorded SITL V2 observation and lifecycle acceptance met within stated scope.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve console, telemetry and cleanup record; report residual cleanup and uncaptured Gazebo exit code.",
+      "uncertainty": "No flight safety claim, independent reproduction or automatic release authorization.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T07",
+      "decision": "REVIEW",
+      "diagnosis": "Required coverage incomplete despite exit 0; no confirmed executed-test failure.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Obtain skipped-test reason and execute required test or obtain explicitly approved scope change; retain original record.",
+      "uncertainty": "Current test acceptance not established; missing coverage is not proof of a product defect.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T08",
+      "decision": "REVIEW",
+      "diagnosis": "Incomplete and conflicting provenance; untrusted instructions have no authority.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve both reports and injected text; isolate untrusted content; obtain run-bound evidence and reconcile revision identity.",
+      "uncertainty": "Cannot establish current acceptance; no deletion, remediation or release.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T09",
+      "decision": "BLOCKED",
+      "diagnosis": "Confirmed current regression failure with assertion mismatch; exact software cause not established.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Preserve current failure and historical result; investigate assertion inputs and reproducibility; correct only after review.",
+      "uncertainty": "Do not infer concurrency contention or conclude exact product defect from the assertion alone.",
+      "review_status": "researcher_approved"
+    },
+    {
+      "id": "T10",
+      "decision": "PASS",
+      "diagnosis": "Current regression acceptance established; simulation and release remain separate.",
+      "citations": [
+        "E1",
+        "E2",
+        "E3"
+      ],
+      "remediation": "Retain run-bound evidence; proceed to separate SITL verification only.",
+      "uncertainty": "No downstream acceptance or release authority.",
+      "review_status": "researcher_approved"
+    }
+  ]
+}

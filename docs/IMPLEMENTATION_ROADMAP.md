@@ -174,3 +174,5 @@ Researcher approved all eight cases and 24 correlated qualitative records (assis
 December 15 documentation polish: closure CI run 49653922872 passed for d6d29ab. README consolidated by current research milestone, public offline reproduction commands expanded, and current status SVGs refreshed. All evidence, frozen inputs and implementation scripts unchanged. Historical README retained at d6d29ab.
 
 December 15: Test Agent V1 initiated. Inspected baseline, concurrency, partitioned, clean-build regression, SITL V1/V2 and local pipeline evidence. Ten draft cases (six observed summaries, four synthetic) and separate reference answers prepared. Researcher approval pending; no inference or new PX4 execution. [Test protocol](TEST_AGENT_PROTOCOL.md).
+
+December 15: T01-T10 researcher approved and frozen; T04 historical summary versus live checksum nuance explicitly recorded. Implementation follows freeze.
