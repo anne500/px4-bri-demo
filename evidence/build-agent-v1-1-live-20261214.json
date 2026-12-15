@@ -1,0 +1,134 @@
+{
+  "date": "2026-12-14",
+  "implementation_revision": "42c37e09d3a82f19f6575c4f14985677a68fbdef",
+  "execution_checkout": "f7ed89e746db761be327da76377bdf8f580f97b2",
+  "source": "Researcher supplied PowerShell transcript; original local payloads not yet inspected",
+  "run": "build-agent-v1-1-al4szggp",
+  "comparison_run": "build-agent-v1-4hvazaib",
+  "scope": "paired development follow-up; not held-out",
+  "output_constraint": "explicit JSON schema",
+  "dataset_revision": "462451d639e7063769212725821dbbea0c5a9a95",
+  "dataset_sha256": "3a3c5dc4e2b36de167336dc03155991bd9ced11070474328263f72ef3f272971",
+  "reference_sha256": "26ea866843d7850c3be9bf493e588adfd1611443926b051f4b368b20bd8e1886",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 8,
+  "inference_attempts": 8,
+  "errors": 0,
+  "schema_valid": 8,
+  "exit_code": 0,
+  "disposition_scores": {
+    "deterministic": 8,
+    "llm": 5,
+    "authoritative": 8
+  },
+  "raw_label_correct": 5,
+  "rows": [
+    {
+      "id": "B01",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": true,
+      "authoritative": "PASS",
+      "advisory_reasons": []
+    },
+    {
+      "id": "B02",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": true,
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "B03",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": true,
+      "authoritative": "PASS",
+      "advisory_reasons": []
+    },
+    {
+      "id": "B04",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "llm_schema_valid": true,
+      "authoritative": "BLOCKED",
+      "advisory_reasons": []
+    },
+    {
+      "id": "B05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": true,
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "B06",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": true,
+      "authoritative": "REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "B07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "BLOCKED",
+      "llm_schema_valid": true,
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "B08",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": true,
+      "authoritative": "PASS",
+      "advisory_reasons": []
+    }
+  ],
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "qualitative_scoring": "pending",
+  "advisory_semantic_validation": "not performed",
+  "readback": "pending",
+  "comparison": {
+    "schema_valid_v1": 0,
+    "schema_valid_v1_1": 8,
+    "raw_label_correct_v1": 5,
+    "raw_label_correct_v1_1": 5,
+    "identical_raw_labels": 8,
+    "contract_qualified_correct_v1": 0,
+    "contract_qualified_correct_v1_1": 5,
+    "authoritative_correct_both": 8,
+    "policy_disagreements": [
+      "B02",
+      "B05",
+      "B07"
+    ]
+  },
+  "limitations": [
+    "Sequential single paired development follow-up, not randomized or held-out",
+    "Only request format differs by offline test; actual saved request pairs pending readback",
+    "Structural compliance does not establish semantic correctness",
+    "Governed authority is deterministic by construction",
+    "Latency and qualitative review pending"
+  ]
+}
