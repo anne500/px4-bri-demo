@@ -201,3 +201,9 @@ V1.1 offline verification: 5/5 test methods, 8/8 authoritative dispositions. [Ev
 ![V1 versus V1.1 results](assets/build-agent-v1-1-comparison.svg)
 
 Schema compliance 0/8 to 8/8; raw labels unchanged (5/8 correct); contract-qualified accuracy 0/8 to 5/8. All three policy disagreements persist. [Evidence](evidence/build-agent-v1-1-live-20261214.json). Readback and human review pending.
+
+### Build Agent V1.1 verified paired readback
+
+![Observed model request latency](assets/build-agent-v1-1-latency.svg)
+
+25/25 checksums; 8/8 request pairs differ only in format; 8/8 valid responses remain quarantined. Observed mean model-request latency 24.617 s to 19.986 s, not a causal speedup claim. Human qualitative review pending. [Evidence](evidence/build-agent-v1-1-live-20261214.json).
