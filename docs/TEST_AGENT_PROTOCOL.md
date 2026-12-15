@@ -19,3 +19,7 @@ Researcher approved T01-T10 on December 15, 2026. Historical summary acceptance 
 ## Implementation
 
 Separate evaluator `scripts/evaluate_test_v1.py` pins inputs, references and cited source summaries to freeze revision `2000217d75d5a11c1adcf80bff8e60dd2cf6df92`. Trusted fixture origin distinguishes historical summary replay from current-run cases; this is not a production provenance authenticator. Explicit schema and original strict validator, quarantine and authority boundary reused. Ten offline test methods include scope mutation, missing and mismatched live checksums, failure precedence, recovery, skipped coverage and injection preservation. References read only after live requests finish. Public offline commands: `python3 scripts/test_evaluate_test_v1.py -v` and `python3 scripts/evaluate_test_v1.py --offline`. Local and hosted verification pending; no inference yet.
+
+## Offline verification (2026-12-15)
+
+Local researcher transcript: 10/10 test methods passed in 0.037 s; 10/10 frozen dispositions correct. Historical scope, live missing checksums, confirmed mismatch and failure precedence checks passed. Dataset and reference SHA-256 recorded in [offline evidence](../evidence/test-agent-v1-offline-20261215.json). Hosted implementation CI: completed/success (run 49658270577). No inference calls. Next: live ten-case evaluation after hosted success.

@@ -167,7 +167,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 
 ![Test Agent scope and integrity boundary](assets/test-agent-v1-scope.svg)
 
-[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification pending.
+[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification: 10/10 test methods and 10/10 reference dispositions; hosted implementation CI success. [Evidence](evidence/test-agent-v1-offline-20261215.json). Live model performance unmeasured.
 
 ## 🗺️ Research roadmap
 
@@ -182,7 +182,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 V1 implementation ready for offline verification |
+| Test Agent | 🟡 V1 local offline verified; live evaluation next after hosted checks |
 | Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |

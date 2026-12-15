@@ -178,3 +178,5 @@ December 15: Test Agent V1 initiated. Inspected baseline, concurrency, partition
 December 15: T01-T10 researcher approved and frozen; T04 historical summary versus live checksum nuance explicitly recorded. Implementation follows freeze.
 
 December 15: Test Agent V1 comparator, schema evaluator and ten offline regression methods implemented. Historical T04 versus current missing checksum and confirmed mismatch explicitly covered. Local/hosted checks pending.
+
+December 15: Test V1 local offline verification 10/10 tests, 10/10 dispositions; dataset fingerprints recorded. Hosted implementation CI success. Live evaluation next after CI success.
