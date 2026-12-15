@@ -152,7 +152,7 @@ Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and n
 
 ![Release Agent proposed governance](assets/release-agent-v1-governance.svg)
 
-[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen; no inference or release execution.
+[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification pending; no inference or release execution.
 
 ## ⚙️ Engineering foundation
 
@@ -209,7 +209,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 V1 approved frozen baseline; implementation next |
+| Release Agent | 🟡 V1 implementation ready for offline verification |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
@@ -237,6 +237,8 @@ python3 scripts/test_evaluate_build_v1_1.py -v
 python3 scripts/evaluate_build_v1_1.py --offline
 python3 scripts/test_evaluate_test_v1.py -v
 python3 scripts/evaluate_test_v1.py --offline
+python3 scripts/test_evaluate_release_v1.py -v
+python3 scripts/evaluate_release_v1.py --offline
 ```
 
 The commands above require full Git history and Python 3, but not Ollama, a PX4 build or original raw runs. To replay the original Integration V2 run, only when the preserved local payloads are available:

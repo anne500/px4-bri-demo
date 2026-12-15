@@ -192,3 +192,5 @@ Researcher approved all ten cases, twenty paired ratings; assistant-prefilled an
 December 15: Test closure CI 49667820487 passed. Release V1 draft protocol and twelve cases prepared from two historical PX4 summaries and ten synthetic current scenarios. ReleaseTruth policy and citation boundary inspected at 23edf5c; design lessons only, no runtime integration. Researcher approval pending.
 
 December 15: Release Agent R01-R12 approved and frozen. Historical/current eligibility, wrong-candidate provenance, confirmed blocker precedence and audit-log preservation explicitly confirmed. No input or reference answer text changed.
+
+December 15: Release V1 bounded comparator, release enum schema and thirteen regression methods implemented. Offline verification pending; no inference or release actions.

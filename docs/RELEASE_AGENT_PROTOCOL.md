@@ -22,3 +22,7 @@ Source checkpoint: [research-v3 policy](https://github.com/anne500/release-truth
 ## Limitations
 
 Historical local and hosted records are researcher/runner summaries; hosted original stage files were not downloaded. Current cases are hypothetical, not actual candidate or approval records. No new inference, PX4 execution or release action. Researcher approved R01–R12 on December 15, 2026. See [approval](../evidence/release-agent-v1-reference-review-20261215.json). Input evidence and reference answers unchanged.
+
+## Implementation
+
+Separate bounded evaluator `scripts/evaluate_release_v1.py` pins inputs, references and historical source summaries to 2494cbc8e5a9e456ab2ef2ee5e6798d7939bf081. Release-specific enum and strict validator reject PASS, GO, additional authorization fields, invalid or duplicate citations and malformed text fields. The comparator operates on affirmative patterns in approved summary fixtures, not arbitrary live logs, authenticated signatures or actual timestamp validation. Thirteen regression methods cover reference dispositions, historical/current scope, current missing checksums, stale evidence, wrong-candidate evidence, confirmed failure precedence, contradictory and distinct blockers, human rejection, injection preservation, release contract and advisory quarantine. Report false eligibility and blocker recall counts separately. No actual release actions. Local and hosted verification pending.
