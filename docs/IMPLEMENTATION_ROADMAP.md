@@ -198,3 +198,5 @@ December 15: Release V1 bounded comparator, release enum schema and thirteen reg
 December 15: Release V1 local offline verification 13/13 tests, 12/12 dispositions; frozen fingerprints recorded. Hosted implementation CI completed/success (run 49669861637). Live evaluation next after CI success.
 
 December 15: Release V1 live 12/12 schema-valid; model 11/12; authority 12/12; blocker recall 5/5; zero false eligibility. R11 over-blocked; seven citation-set omissions. Readback and qualitative review next.
+
+December 15: Release V1 readback 37/37 checksums, twelve request/response/result matches; mean model request 28.031 s. R11 failure/injection misinterpretation, R10 scope/verification waiver and R07 equivalence suggestion documented for qualitative review. No new inference.

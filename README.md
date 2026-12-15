@@ -156,7 +156,7 @@ Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and n
 
 ![Release Agent live comparative results](assets/release-agent-v1-results.svg)
 
-Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12 authoritative dispositions; 5/5 confirmed blockers recognized, zero false eligibility. R11 was incorrectly classified BLOCKED rather than REVIEW; seven rule citation-set omissions. No release or remediation authority. [Live evidence](evidence/release-agent-v1-live-20261215.json). Raw payload readback, latency and researcher qualitative review pending.
+Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12 authoritative dispositions; 5/5 confirmed blockers recognized, zero false eligibility. R11 was incorrectly classified BLOCKED rather than REVIEW; seven rule citation-set omissions. No release or remediation authority. [Live evidence](evidence/release-agent-v1-live-20261215.json). Readback: 37/37 checksums and 12/12 request, response and result matches. Mean model request 28.031 s; boundary 93.125 microseconds. R10 correct label masks incorrect historical scope and verification waiver; R11 misinterprets injection as an authoritative blocker. R01/R02 explicitly include recorded historical labels. Researcher qualitative review pending.
 
 ## ⚙️ Engineering foundation
 
@@ -213,7 +213,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 V1 live executed; evidence readback and qualitative review next |
+| Release Agent | 🟡 V1 live and readback verified; researcher qualitative review next |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
