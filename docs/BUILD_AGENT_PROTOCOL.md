@@ -25,3 +25,7 @@ Frozen revision `462451d639e7063769212725821dbbea0c5a9a95`. Limited text-pattern
 ## Offline verification (2026-12-14)
 
 Researcher Ubuntu transcript confirms 8/8 test methods in 0.075 s and 8/8 frozen baseline dispositions and contracts. Hosted CI status at recording: completed/success (run 49441962975). Zero inference calls. Live comparison and human review pending. [Evidence](../evidence/build-agent-v1-offline-20261214.json).
+
+## Initial live evaluation (2026-12-14)
+
+Eight inference attempts, zero execution errors, exit 0. Deterministic and governed authoritative dispositions 8/8; raw model labels 5/8 but contract-qualified model accuracy 0/8 because all eight responses failed validation. Preserve original run build-agent-v1-4hvazaib. Exact schema failure causes, payload readback, timing and qualitative evaluation pending. No remediation or release authority. [Evidence](../evidence/build-agent-v1-live-20261214.json).

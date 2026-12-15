@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "implementation_revision": "78b24af21c1acc4ae8d5f418b5acdfc965fab3a7",
+  "execution_checkout": "f4fb8bbbeea6fbc89e23f324cade8df42f7700a5",
+  "source": "Researcher supplied Windows PowerShell terminal transcript; raw response files not inspected",
+  "scope": "researcher-approved development cases",
+  "run": "build-agent-v1-4hvazaib",
+  "dataset_revision": "462451d639e7063769212725821dbbea0c5a9a95",
+  "dataset_sha256": "3a3c5dc4e2b36de167336dc03155991bd9ced11070474328263f72ef3f272971",
+  "reference_sha256": "26ea866843d7850c3be9bf493e588adfd1611443926b051f4b368b20bd8e1886",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 8,
+  "inference_attempts": 8,
+  "errors": 0,
+  "schema_valid": 0,
+  "exit_code": 0,
+  "disposition_scores": {
+    "deterministic": 8,
+    "llm": 0,
+    "authoritative": 8
+  },
+  "raw_label_correct": 5,
+  "rows": [
+    {
+      "id": "B01",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": false,
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B02",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": false,
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B03",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": false,
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B04",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "llm_schema_valid": false,
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": false,
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B06",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "llm_schema_valid": false,
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "BLOCKED",
+      "llm_schema_valid": false,
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    },
+    {
+      "id": "B08",
+      "expected": "PASS",
+      "deterministic": "PASS",
+      "llm_raw_label": "PASS",
+      "llm_schema_valid": false,
+      "authoritative": "PASS",
+      "advisory_reasons": [
+        "invalid_contract"
+      ]
+    }
+  ],
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "qualitative_scoring": "pending",
+  "advisory_semantic_validation": "not performed",
+  "readback": "pending",
+  "limitations": [
+    "All model contracts invalid; exact cause unknown pending raw response inspection",
+    "Raw label accuracy differs from contract-qualified accuracy",
+    "Known development cases; authoritative decisions equal baseline by construction",
+    "No semantic safety validation or independent evaluation"
+  ]
+}
