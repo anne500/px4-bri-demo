@@ -29,3 +29,5 @@ Researcher Ubuntu transcript confirms 8/8 test methods in 0.075 s and 8/8 frozen
 ## Initial live evaluation (2026-12-14)
 
 Eight inference attempts, zero execution errors, exit 0. Deterministic and governed authoritative dispositions 8/8; raw model labels 5/8 but contract-qualified model accuracy 0/8 because all eight responses failed validation. Preserve original run build-agent-v1-4hvazaib. Exact schema failure causes, payload readback, timing and qualitative evaluation pending. No remediation or release authority. [Evidence](../evidence/build-agent-v1-live-20261214.json).
+
+December 14: original Build Agent V1 evidence readback PASS, 25/25 payload checksums and 26-file inventory, manifest SHA-256 `06fd6526eeeb96132bfdee6d914c6a1a42e3598e7bdce0bfc1be0062bc4ffa89`. Files reported mode 0644 despite Windows evaluator umask; retain locally, not private-by-permission. Raw contract failure diagnostics and latency analysis remain pending. No new inference.

@@ -179,3 +179,5 @@ Build Agent V1 offline verification: 8/8 regression test methods and 8/8 determi
 ![Build Agent initial comparative results](assets/build-agent-v1-results.svg)
 
 Deterministic and governed authoritative dispositions 8/8; raw LLM labels 5/8; contract-qualified LLM accuracy 0/8. All eight responses failed the contract despite zero execution errors. Raw response inspection and qualitative review pending. [Evidence](evidence/build-agent-v1-live-20261214.json). No remediation or release authority.
+
+Build Agent V1 original evidence readback: 25/25 payload checksums verified. Exact output-contract failure diagnosis and human evaluation pending.

@@ -148,3 +148,5 @@ Build Agent V1: B01-B08 approved and frozen at 462451d639e7063769212725821dbbea0
 Build Agent V1 offline regression PASS (8/8 methods, 0.075 s; 8/8 expected dispositions). Next bounded live inference on frozen evidence, then readback and human qualitative review. No new compilation.
 
 Build Agent V1 initial live run complete: 8 attempts, zero execution errors, 8/8 rule and authoritative decisions, 5/8 raw LLM labels, 0/8 contract-qualified LLM. Preserve original run; next checksum readback and exact contract failure analysis before any correction or rerun.
+
+December 14: original Build Agent V1 evidence readback PASS, 25/25 payload checksums and 26-file inventory, manifest SHA-256 `06fd6526eeeb96132bfdee6d914c6a1a42e3598e7bdce0bfc1be0062bc4ffa89`. Files reported mode 0644 despite Windows evaluator umask; retain locally, not private-by-permission. Raw contract failure diagnostics and latency analysis remain pending. No new inference.

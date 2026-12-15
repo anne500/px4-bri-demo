@@ -116,7 +116,15 @@
   "remediation_execution_allowed": false,
   "qualitative_scoring": "pending",
   "advisory_semantic_validation": "not performed",
-  "readback": "pending",
+  "readback": {
+    "status": "PASS",
+    "payload_checksums": 25,
+    "files": 26,
+    "manifest_sha256": "06fd6526eeeb96132bfdee6d914c6a1a42e3598e7bdce0bfc1be0062bc4ffa89",
+    "source": "Researcher supplied Ubuntu terminal checksum transcript; raw model response contents not yet inspected",
+    "reported_file_permissions": "0644",
+    "contract_failure_analysis": "pending"
+  },
   "limitations": [
     "All model contracts invalid; exact cause unknown pending raw response inspection",
     "Raw label accuracy differs from contract-qualified accuracy",
