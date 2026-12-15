@@ -134,3 +134,5 @@ V2 qualitative researcher review complete (L01–L08; 24 responses). See [scorin
 V2.1 implementation added December 14: comparator correction, seven regression/security-boundary test methods, pinned manifest replay. Verification pending. No new model calls or engineering reruns.
 
 V2.1 local regression and original evidence integrity checks complete (14/14 test methods, 25/25 payload checksums). Next: full paired offline replay of original requests, responses and result rows. No inference rerun.
+
+V2.1 paired offline replay PASS on eight known development cases: 8/8 authoritative dispositions; original V2 scores unchanged. Eight advisory records quarantined; zero new inference calls. Next new evidence checksum/readback and comparative assessment. No semantic safety or independent validation claim.

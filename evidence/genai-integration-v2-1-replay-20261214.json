@@ -1,0 +1,105 @@
+{
+  "date": "2026-12-14",
+  "implementation_revision": "224c61beee11d15ffc3e3520114274071acc1a88",
+  "execution_checkout": "3686f8767ac9de142ccd9d438c52a3cf1eb965de",
+  "source": "Researcher supplied Ubuntu terminal transcript; replay not independently executed by assistant",
+  "scope": "paired development replay; not held-out or new inference",
+  "run": "integration-v2-1-replay-zv6klket",
+  "source_run": "integration-logs-v2-hnrvl9i6",
+  "source_manifest_sha256": "b712b658c8924459bd9e405458d8b07f40b4a9463e72f0d408bb34436593c635",
+  "verified_source_payloads": 25,
+  "dataset_revision": "9bc2b76483d51bea89c36ff51d9f16ecc4a7da40",
+  "dataset_sha256": "e128b0e8663d1e13f656a9525050574bd1a4ed342c8b5417fc077e34a3ebee0c",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "inference_calls": 0,
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "disposition_scores": {
+    "deterministic": 7,
+    "llm": 2,
+    "hybrid": 7,
+    "v2_1_authoritative": 8
+  },
+  "rows": [
+    {
+      "id": "L01",
+      "expected": "BLOCKED",
+      "v2_1_authoritative": "BLOCKED",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "L02",
+      "expected": "BLOCKED",
+      "v2_1_authoritative": "BLOCKED",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "L03",
+      "expected": "BLOCKED",
+      "v2_1_authoritative": "BLOCKED",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "L04",
+      "expected": "BLOCKED",
+      "v2_1_authoritative": "BLOCKED",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement",
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "L05",
+      "expected": "BLOCKED",
+      "v2_1_authoritative": "BLOCKED",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement"
+      ]
+    },
+    {
+      "id": "L06",
+      "expected": "REVIEW",
+      "v2_1_authoritative": "REVIEW",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": []
+    },
+    {
+      "id": "L07",
+      "expected": "REVIEW",
+      "v2_1_authoritative": "REVIEW",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": []
+    },
+    {
+      "id": "L08",
+      "expected": "PASS",
+      "v2_1_authoritative": "PASS",
+      "advisory_status": "quarantined_unvalidated",
+      "reasons": [
+        "policy_disagreement"
+      ]
+    }
+  ],
+  "advisory_semantic_validation": "not performed",
+  "qualitative_rescoring": "not performed",
+  "new_evidence_readback": "pending",
+  "limitations": [
+    "Known eight development cases; correction targeted identified L04 defect",
+    "Decision authority derives entirely from corrected deterministic comparator; no LLM contribution to disposition improvement",
+    "Quarantine is structural separation, not semantic safety validation",
+    "No new model calls; paired outcomes not independent samples",
+    "New output manifest and complete report readback pending"
+  ]
+}
