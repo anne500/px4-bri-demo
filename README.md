@@ -165,6 +165,10 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 
 [Approved protocol](docs/TEST_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/test-scenarios-v1.json) · [Frozen references](evaluation/test-scenarios-v1-reference.json) · [Researcher approval](evidence/test-agent-v1-reference-review-20261215.json). Six historical record summaries and four synthetic cases cover regression failures, recovery, concurrency, SITL lifecycle, coverage and provenance. Researcher approved and frozen; historical T04 summary acceptance does not certify raw checksums; missing required live checksums route to REVIEW absent confirmed failure. No new model calls or engineering executions.
 
+![Test Agent scope and integrity boundary](assets/test-agent-v1-scope.svg)
+
+[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification pending.
+
 ## 🗺️ Research roadmap
 
 ![Current roadmap with verified and planned milestones](assets/research-roadmap-current.svg)
@@ -178,7 +182,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 V1 approved frozen baseline; implementation next |
+| Test Agent | 🟡 V1 implementation ready for offline verification |
 | Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -205,6 +209,8 @@ python3 scripts/test_evaluate_build_v1.py -v
 python3 scripts/evaluate_build_v1.py --offline
 python3 scripts/test_evaluate_build_v1_1.py -v
 python3 scripts/evaluate_build_v1_1.py --offline
+python3 scripts/test_evaluate_test_v1.py -v
+python3 scripts/evaluate_test_v1.py --offline
 ```
 
 The commands above require full Git history and Python 3, but not Ollama, a PX4 build or original raw runs. To replay the original Integration V2 run, only when the preserved local payloads are available:
