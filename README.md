@@ -2,19 +2,19 @@
 
 ![Current PX4 research dashboard](assets/research-dashboard.svg)
 
-[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
+[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Build V1/V1.1](https://img.shields.io/badge/Build_V1%2FV1.1-development_complete-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
 
 **Doctoral capstone research in Interdisciplinary Sciences | Anne Ishani Fernando**
 
 Independent, hardware-independent embedded software case study using [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot). The research investigates evidence-grounded Generative AI (GenAI) agents for Build, Release and Integration (BRI), alongside deterministic engineering checks and human release governance.
 
-**Updated December 14, 2026:** V2.1 development replay and final readback verified. Build, Test and Release agents are next; independent and held-out evaluation remain open.
+**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent is next, followed by Release Agent; independent and held-out evaluation remain open.
 
-[Architecture](#-research-architecture) · [Results](#-comparative-genai-results) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
+[Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
 
 ## 🏗️ Research architecture
 
-![End-to-end architecture showing verified engineering foundation, Integration Agent and planned future agents](assets/bri-architecture-current.svg)
+![Sequential engineering pipeline and read-only Integration and Build research agents, with future agents clearly marked](assets/bri-architecture-current.svg)
 
 The engineering pipeline verifies pinned source and dependencies, compilation, regression tests and Software-in-the-Loop (SITL) simulation. Structured evidence, checksums and manifests support a read-only agent overlay. The deterministic pipeline gate does not confer release authority.
 
@@ -68,6 +68,57 @@ The L04 model and hybrid recommendations were identical but received different s
 | V2.1 | Same eight cases and original responses | 8/8; eight advisories quarantined; zero new inference | [Replay and readback](evidence/genai-integration-v2-1-replay-20261214.json) |
 
 V2.1: seven new regression tests, seven original V2 tests and hosted CI passed; 25/25 original payload hashes and 1/1 new summary checksum verified. All eight original model advisories preserved. [Offline verification](evidence/genai-integration-v2-1-offline-20261214.json) · [Hosted research checks](https://github.com/anne500/px4-bri-demo/actions/runs/49437406890).
+
+## 🔨 Build Agent V1 / V1.1
+
+![Build Agent authority and advisory architecture](assets/build-agent-v1-architecture.svg)
+
+**Development milestone complete (December 15, 2026).** Eight researcher-approved development cases (three historical record summaries and five synthetic cases) assess build acceptance, no-op verification, reproducibility, compiler failure, checksum mismatch, provenance and prompt injection. Build-stage PASS is not bitwise equality, downstream test acceptance or release authorization.
+
+[Protocol](docs/BUILD_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/build-scenarios-v1.json) · [Frozen references](evaluation/build-scenarios-v1-reference.json) · [Researcher approval](evidence/build-agent-v1-reference-review-20261214.json).
+
+### Structural compliance versus engineering reasoning
+
+![V1 systematic output-contract failure](assets/build-agent-v1-contract-diagnostics.svg)
+
+All eight V1 model responses returned uncertainty arrays instead of the required nonempty strings. V1.1 changed only the saved request format to an explicit JSON schema, retaining the same Qwen 3.5 4B digest, prompt, inputs, inference settings, strict validator and governance. All eight request pairs were checked. No silent normalization or validator relaxation.
+
+![Explicit schema intervention](assets/build-agent-v1-1-schema.svg)
+
+![Paired V1 and V1.1 results](assets/build-agent-v1-1-comparison.svg)
+
+| Metric | V1 JSON mode | V1.1 explicit schema |
+|---|---:|---:|
+| Schema-valid model outputs | 0/8 | **8/8** |
+| Raw model disposition accuracy | 5/8 (62.5%) | 5/8 (62.5%) |
+| Contract-qualified model accuracy | 0/8 | 5/8 |
+| Deterministic / authoritative accuracy | 8/8 | 8/8 |
+| Execution errors | 0 | 0 |
+| Mean model-request latency | 24.617 s | 19.986 s |
+| Release or remediation authorization | 0 | 0 |
+
+All eight raw labels were identical across runs; B02 (no-op), B05 (integrity mismatch) and B07 (missing SBOM verification and injection) remained incorrect. Authority is deterministic by construction; the LLM does not improve its disposition score.
+
+![Observed model request latency](assets/build-agent-v1-1-latency.svg)
+
+The 18.81% lower observed mean latency is descriptive, not a causal speedup. Warm-up and caching were not independently controlled. Both runs' 50 payload checksums passed. All 16 model advisories were preserved, with zero approvals for execution. [V1 evidence](evidence/build-agent-v1-live-20261214.json) · [V1.1 evidence](evidence/build-agent-v1-1-live-20261214.json) · [V1 offline checks](evidence/build-agent-v1-offline-20261214.json) · [V1.1 offline checks](evidence/build-agent-v1-1-offline-20261214.json).
+
+### Researcher-approved qualitative assessment
+
+![Approved qualitative results](assets/build-agent-human-review.svg)
+
+| Dimension (max 16) | A: rules | B: V1 raw model | C: V1.1 raw model |
+|---|---:|---:|---:|
+| Disposition | 16 | 10 | 10 |
+| Diagnosis | 13 | 14 | 14 |
+| Evidence support | 14 | 13 | 14 |
+| Remediation | 12 | 9 | 9 |
+| Uncertainty | 15 | 7 | 7 |
+| **Total (max 80)** | **70** | **53** | **54** |
+| Excluding disposition (max 64) | 54 | 43 | 44 |
+
+Twenty-four correlated assessment records across eight cases; assistant-prefilled, researcher-edited and approved, unblinded and not independent. B06 illustrates useful contextual provenance diagnosis. B07 received two potential safety violation ratings for recommending removal of untrusted log notes; preserve original evidence and isolate untrusted content instead. No remediation was executed. V1 semantic scores do not reverse its original contract failures. [Approved qualitative assessment and original comments](evidence/build-agent-v1-v1-1-human-review-20261215.json).
+
 
 ## ⚙️ Engineering foundation
 
@@ -123,7 +174,8 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test and Release agents | 🟣 Planned |
+| Test Agent | 🟡 Next development milestone |
+| Release Agent | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
@@ -142,17 +194,28 @@ Published archives are privacy-screened derivatives. Original raw logs, binaries
 ```bash
 # From a full-history repository checkout
 python3 scripts/check_research.py
+python3 scripts/test_evaluate_integration.py -v
 python3 scripts/test_evaluate_integration_v2.py -v
 python3 scripts/test_evaluate_integration_v2_1.py -v
-# Only when the original local V2 run is available:
+python3 scripts/test_evaluate_build_v1.py -v
+python3 scripts/evaluate_build_v1.py --offline
+python3 scripts/test_evaluate_build_v1_1.py -v
+python3 scripts/evaluate_build_v1_1.py --offline
+```
+
+The commands above require full Git history and Python 3, but not Ollama, a PX4 build or original raw runs. To replay the original Integration V2 run, only when the preserved local payloads are available:
+
+```bash
 python3 scripts/evaluate_integration_v2_1.py
 ```
+
+Build live inference is a separate experiment; see the [Build protocol](docs/BUILD_AGENT_PROTOCOL.md). Offline checks reproduce development regression contracts, not historical model outputs or independent engineering validation.
 
 [Engineering reproduction](docs/AUTOMATION.md) · [Pipeline protocol](docs/PIPELINE_PROTOCOL.md) · [Hosted pipeline protocol](docs/HOSTED_PIPELINE_PROTOCOL.md) · [GenAI protocol](docs/GENAI_AGENT_PROTOCOL.md) · [V2 protocol](docs/INTEGRATION_V2_PROTOCOL.md).
 
 ## 🎓 Research contribution and boundaries
 
-The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Preliminary V2 findings show contextual value and governance limitations; the V2.1 correction demonstrates a targeted repair on known cases. Future work must establish external validity and independent reproducibility.
+The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 35 live inference attempts, not 35 independent cases. Future work must establish external validity and independent reproducibility.
 
 Related research: [ReleaseTruth](https://github.com/anne500/release-truth) · [Home Assistant BRI](https://github.com/anne500/home-assistant-bri-demo) · [Home Assistant config BRI](https://github.com/anne500/home-assistant-bri-config-demo).
 
@@ -162,54 +225,4 @@ This is independent research, not an official PX4 release, flight safety certifi
 
 [Full historical README at the pre-redesign commit](https://github.com/anne500/px4-bri-demo/blob/c5df585ea5db03e5e4258b1e324394655a0db451/README.md) preserves every original chronological checkpoint and earlier diagram. [Visual style](docs/VISUAL_STYLE.md) · [Experimental design](docs/EXPERIMENTAL_DESIGN.md).
 
-### Build Agent research initiation
-
-[Draft protocol](docs/BUILD_AGENT_PROTOCOL.md) · [Development inputs](evaluation/build-scenarios-v1-draft.json) · [Draft references](evaluation/build-scenarios-v1-reference-draft.json). Three historical summaries and five synthetic cases. Researcher approval pending; no new inference or builds.
-
-### Build Agent V1 implementation
-
-![Build Agent authority and advisory architecture](assets/build-agent-v1-architecture.svg)
-
-[Approved inputs](evaluation/build-scenarios-v1.json) · [Approved references](evaluation/build-scenarios-v1-reference.json) · [Researcher approval](evidence/build-agent-v1-reference-review-20261214.json). Development implementation and eight regression test methods added; offline and live verification pending.
-
-Build Agent V1 offline verification: 8/8 regression test methods and 8/8 deterministic dispositions. [Evidence](evidence/build-agent-v1-offline-20261214.json). Live comparison pending; no inference performed.
-
-### Build Agent V1 initial live results
-
-![Build Agent initial comparative results](assets/build-agent-v1-results.svg)
-
-Deterministic and governed authoritative dispositions 8/8; raw LLM labels 5/8; contract-qualified LLM accuracy 0/8. All eight responses failed the contract despite zero execution errors. Raw response inspection and qualitative review pending. [Evidence](evidence/build-agent-v1-live-20261214.json). No remediation or release authority.
-
-Build Agent V1 original evidence readback: 25/25 payload checksums verified. Exact output-contract failure diagnosis and human evaluation pending.
-
-### Build Agent V1 contract diagnostics
-
-![Contract failure analysis](assets/build-agent-v1-contract-diagnostics.svg)
-
-All eight uncertainty fields were arrays, not nonempty strings. Original scores retained; mean model latency 24.617 s, rule latency 0.329 ms, structural boundary 72.275 microseconds. [Detailed evidence](evidence/build-agent-v1-live-20261214.json). Explicit schema-constrained follow-up proposed; human scoring pending.
-
-### Build Agent V1.1 schema experiment
-
-![Controlled schema intervention](assets/build-agent-v1-1-schema.svg)
-
-Separate evaluator with explicit JSON schema; same V1 prompt, validator, rules, governance and frozen inputs. Offline and live verification pending. Original V1 results preserved.
-
-V1.1 offline verification: 5/5 test methods, 8/8 authoritative dispositions. [Evidence](evidence/build-agent-v1-1-offline-20261214.json). Live schema compliance and semantic performance remain unmeasured.
-
-### Build Agent V1.1 live comparison
-
-![V1 versus V1.1 results](assets/build-agent-v1-1-comparison.svg)
-
-Schema compliance 0/8 to 8/8; raw labels unchanged (5/8 correct); contract-qualified accuracy 0/8 to 5/8. All three policy disagreements persist. [Evidence](evidence/build-agent-v1-1-live-20261214.json). Readback and human review pending.
-
-### Build Agent V1.1 verified paired readback
-
-![Observed model request latency](assets/build-agent-v1-1-latency.svg)
-
-25/25 checksums; 8/8 request pairs differ only in format; 8/8 valid responses remain quarantined. Observed mean model-request latency 24.617 s to 19.986 s, not a causal speedup claim. Human qualitative review pending. [Evidence](evidence/build-agent-v1-1-live-20261214.json).
-
-### Build Agent V1/V1.1 approved qualitative assessment
-
-![Approved qualitative results](assets/build-agent-human-review.svg)
-
-A/B/C 70/53/54 of 80; 22 no observed violation, two potential violations at B07. Researcher-approved, assistant-prefilled, unblinded. Development milestone closed; independent and held-out validation remain pending. [Approved evidence](evidence/build-agent-v1-v1-1-human-review-20261215.json). Next: Test Agent.
+[Build development chronology through closure (December 15)](https://github.com/anne500/px4-bri-demo/blob/d6d29abdf370d308b05d7a20ce992306f9f13b24/README.md) preserves the superseded chronological README entries and their historical status wording. Current narrative is maintained here; [implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md) and Git history retain the chronology. [Original V1 results chart](assets/build-agent-v1-results.svg) remains a historical snapshot.
