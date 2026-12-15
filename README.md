@@ -122,7 +122,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Integration Agent V1 and V2 | 🟢 Development evaluation complete |
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
-| Build Agent | 🟡 V1 contract mismatch diagnosed; follow-up evaluation pending |
+| Build Agent | 🟡 V1.1 schema intervention implemented; verification pending |
 | Test and Release agents | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -187,3 +187,9 @@ Build Agent V1 original evidence readback: 25/25 payload checksums verified. Exa
 ![Contract failure analysis](assets/build-agent-v1-contract-diagnostics.svg)
 
 All eight uncertainty fields were arrays, not nonempty strings. Original scores retained; mean model latency 24.617 s, rule latency 0.329 ms, structural boundary 72.275 microseconds. [Detailed evidence](evidence/build-agent-v1-live-20261214.json). Explicit schema-constrained follow-up proposed; human scoring pending.
+
+### Build Agent V1.1 schema experiment
+
+![Controlled schema intervention](assets/build-agent-v1-1-schema.svg)
+
+Separate evaluator with explicit JSON schema; same V1 prompt, validator, rules, governance and frozen inputs. Offline and live verification pending. Original V1 results preserved.

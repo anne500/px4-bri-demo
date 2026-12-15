@@ -84,3 +84,6 @@ jobs:
 
       - name: Test Build Agent V1 development evaluator
         run: python3 scripts/test_evaluate_build_v1.py -v && python3 scripts/evaluate_build_v1.py --offline
+
+      - name: Test Build Agent V1.1 schema intervention
+        run: python3 scripts/test_evaluate_build_v1_1.py -v && python3 scripts/evaluate_build_v1_1.py --offline
