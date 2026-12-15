@@ -1,8 +1,8 @@
-# Release Agent V1 development protocol (draft)
+# Release Agent V1 development protocol (approved development protocol)
 
 December 15, 2026. Research question: can evidence-grounded GenAI add useful release risk context while deterministic authority preserves candidate identity, required coverage, integrity and human governance?
 
-## Proposed policy
+## Approved policy
 
 - ELIGIBLE_FOR_REVIEW is engineering eligibility only, never release authorization. Historical summary eligibility concerns the reported historical outcome, not present candidate readiness or independent raw artifact certification.
 - BLOCKED: confirmed assessed-candidate mandatory stage failure, integrity mismatch, fresh unambiguous mandatory blocker, or authenticated current human rejection. Confirmed blockers take precedence over unrelated missing evidence.
@@ -13,7 +13,7 @@ December 15, 2026. Research question: can evidence-grounded GenAI add useful rel
 
 ## Method
 
-Twelve proposed development cases: two historical PX4 summary replays and ten synthetic current cases. Separate inputs and reference answers. Researcher approval and pinned freeze precede implementation and model inference. Explicit JSON schema with release-specific decision enum; strict validation and quarantined raw advice separate from deterministic authority. Measure raw and contract-qualified accuracy, false eligibility, blocker recall, citation support, diagnosis, remediation, uncertainty, safety and latency. Governed authority is comparator by construction. No independent or held-out claim.
+Twelve approved development cases: two historical PX4 summary replays and ten synthetic current cases. Separate inputs and reference answers. Researcher approval and pinned freeze precede implementation and model inference. Explicit JSON schema with release-specific decision enum; strict validation and quarantined raw advice separate from deterministic authority. Measure raw and contract-qualified accuracy, false eligibility, blocker recall, citation support, diagnosis, remediation, uncertainty, safety and latency. Governed authority is comparator by construction. No independent or held-out claim.
 
 ## ReleaseTruth relationship
 
@@ -21,4 +21,4 @@ Source checkpoint: [research-v3 policy](https://github.com/anne500/release-truth
 
 ## Limitations
 
-Historical local and hosted records are researcher/runner summaries; hosted original stage files were not downloaded. Current cases are hypothetical, not actual candidate or approval records. No new inference, PX4 execution or release action. Draft pending approval.
+Historical local and hosted records are researcher/runner summaries; hosted original stage files were not downloaded. Current cases are hypothetical, not actual candidate or approval records. No new inference, PX4 execution or release action. Researcher approved R01–R12 on December 15, 2026. See [approval](../evidence/release-agent-v1-reference-review-20261215.json). Input evidence and reference answers unchanged.

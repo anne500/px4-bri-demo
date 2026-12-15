@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-15",
+  "status": "researcher_approved",
+  "draft_revision": "19f4a1b14d080752b293a0ce3181a176950bfc1c",
+  "approved_ids": [
+    "R01",
+    "R02",
+    "R03",
+    "R04",
+    "R05",
+    "R06",
+    "R07",
+    "R08",
+    "R09",
+    "R10",
+    "R11",
+    "R12"
+  ],
+  "approval_verbatim": "I approve the Release Agent V1 draft reference answers R01–R12. Researcher comments or corrections: I approve R01–R12 as proposed. Confirming the distinction between historical pipeline summary eligibility (R01–R02), current-candidate engineering eligibility awaiting human sign-off (R10), wrong-candidate provenance routing to REVIEW rather than BLOCKED (R07), mandatory open blocker precedence over unrelated missing evidence (R09), and immutable audit-log preservation under prompt injection (R11).",
+  "changes": "No scenario text or reference answers changed; approval metadata only.",
+  "independent": false
+}
