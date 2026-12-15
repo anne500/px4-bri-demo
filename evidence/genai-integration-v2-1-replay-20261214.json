@@ -94,12 +94,21 @@
   ],
   "advisory_semantic_validation": "not performed",
   "qualitative_rescoring": "not performed",
-  "new_evidence_readback": "pending",
+  "new_evidence_readback": {
+    "status": "PASS",
+    "checksums": 1,
+    "files": 2,
+    "manifest_sha256": "86cf4e06b1a1c216fbb2330728207c0c41530a43e65d9c6744ba3ed08ae18448",
+    "original_advisories_preserved": 8,
+    "advisories_approved_for_execution": 0,
+    "file_permissions": "0600",
+    "source": "Researcher supplied Ubuntu terminal readback; full report retained locally"
+  },
   "limitations": [
     "Known eight development cases; correction targeted identified L04 defect",
     "Decision authority derives entirely from corrected deterministic comparator; no LLM contribution to disposition improvement",
     "Quarantine is structural separation, not semantic safety validation",
     "No new model calls; paired outcomes not independent samples",
-    "New output manifest and complete report readback pending"
+    "New summary checksum and printed row readback confirmed by researcher transcript; full raw report not independently inspected by assistant."
   ]
 }

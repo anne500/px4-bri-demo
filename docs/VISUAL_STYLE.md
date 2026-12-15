@@ -18,3 +18,7 @@ A year-round dark-blue theme with subtle winter and Christmas-inspired accents. 
 | Secondary text | Blue gray `#d9e5ef` |
 
 Use semantic labels in addition to color. Keep data and limitations unchanged when restyling. Use dark text on light filled bars and light text on dark panels. Preserve the distinction between verified results and proposed work. Avoid seasonal decorations in technical figures and invented comparative data. New diagrams should follow the role-based conventions of the learning projects while retaining this PX4-specific palette. 
+
+## Current README dashboard (2026-12-14)
+
+Use local accessible SVG assets with fixed viewBox, role, title and description. Current dashboard, BRI architecture, V2.1 governance architecture, decision and qualitative charts, safety findings, CI/CD evidence flow and roadmap use the same palette. Update status and measured data together; keep older assets and chronological README in Git history. Avoid treating historical pending states as current. All new visuals are source-controlled; no external image dependency beyond status badges.

@@ -136,3 +136,7 @@ V2.1 implementation added December 14: comparator correction, seven regression/s
 V2.1 local regression and original evidence integrity checks complete (14/14 test methods, 25/25 payload checksums). Next: full paired offline replay of original requests, responses and result rows. No inference rerun.
 
 V2.1 paired offline replay PASS on eight known development cases: 8/8 authoritative dispositions; original V2 scores unchanged. Eight advisory records quarantined; zero new inference calls. Next new evidence checksum/readback and comparative assessment. No semantic safety or independent validation claim.
+
+## Final V2.1 readback (2026-12-14)
+
+Researcher terminal readback: new summary checksum PASS (1/1), two regular files mode 0600, manifest SHA-256 `86cf4e06b1a1c216fbb2330728207c0c41530a43e65d9c6744ba3ed08ae18448`. All eight original advisories preserved exactly in replay report, all eight quarantined and not approved for execution. 8/8 authoritative dispositions; zero new inference; release and remediation execution false. Scoped development replay complete. No new qualitative scores, semantic safety validation, held-out or independent validation. Full raw report remains local. Next Build Agent.
