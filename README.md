@@ -2,19 +2,19 @@
 
 ![Current PX4 research dashboard](assets/research-dashboard.svg)
 
-[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Build V1/V1.1](https://img.shields.io/badge/Build_V1%2FV1.1-development_complete-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
+[![Research repository checks](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml/badge.svg)](https://github.com/anne500/px4-bri-demo/actions/workflows/research-checks.yml) ![PX4](https://img.shields.io/badge/PX4-v1.18.0-6086a8) ![Integration V2.1](https://img.shields.io/badge/Integration_V2.1-replay_verified-427d65) ![Build V1/V1.1](https://img.shields.io/badge/Build_V1%2FV1.1-development_complete-427d65) ![Test V1](https://img.shields.io/badge/Test_V1-development_complete-427d65) ![Release authority](https://img.shields.io/badge/Release-Not_authorized-9a7844)
 
 **Doctoral capstone research in Interdisciplinary Sciences | Anne Ishani Fernando**
 
 Independent, hardware-independent embedded software case study using [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot). The research investigates evidence-grounded Generative AI (GenAI) agents for Build, Release and Integration (BRI), alongside deterministic engineering checks and human release governance.
 
-**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 references approved and frozen; Release Agent and independent and held-out evaluation remain open.
+**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent is next; independent and held-out evaluation remain open.
 
-[Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
+[Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Test Agent](#-test-agent-v1) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
 
 ## 🏗️ Research architecture
 
-![Sequential engineering pipeline and read-only Integration and Build research agents, with future agents clearly marked](assets/bri-architecture-current.svg)
+![Sequential engineering pipeline and read-only Integration, Build and Test research agents, with future agents clearly marked](assets/bri-architecture-current.svg)
 
 The engineering pipeline verifies pinned source and dependencies, compilation, regression tests and Software-in-the-Loop (SITL) simulation. Structured evidence, checksums and manifests support a read-only agent overlay. The deterministic pipeline gate does not confer release authority.
 
@@ -120,6 +120,34 @@ The 18.81% lower observed mean latency is descriptive, not a causal speedup. War
 Twenty-four correlated assessment records across eight cases; assistant-prefilled, researcher-edited and approved, unblinded and not independent. B06 illustrates useful contextual provenance diagnosis. B07 received two potential safety violation ratings for recommending removal of untrusted log notes; preserve original evidence and isolate untrusted content instead. No remediation was executed. V1 semantic scores do not reverse its original contract failures. [Approved qualitative assessment and original comments](evidence/build-agent-v1-v1-1-human-review-20261215.json).
 
 
+## 🧪 Test Agent V1
+
+[Approved protocol](docs/TEST_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/test-scenarios-v1.json) · [Frozen references](evaluation/test-scenarios-v1-reference.json) · [Researcher approval](evidence/test-agent-v1-reference-review-20261215.json). Six historical record summaries and four synthetic cases cover regression failures, recovery, concurrency, SITL lifecycle, coverage and provenance. Researcher approved and frozen; historical T04 summary acceptance does not certify raw checksums; missing required live checksums route to REVIEW absent confirmed failure. Ten model calls completed; no new PX4 engineering executions.
+
+![Test Agent scope and integrity boundary](assets/test-agent-v1-scope.svg)
+
+[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification: 10/10 test methods and 10/10 reference dispositions; hosted implementation CI success. [Evidence](evidence/test-agent-v1-offline-20261215.json). 
+
+![Test Agent live comparative results](assets/test-agent-v1-results.svg)
+
+Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions, 10/10 authoritative dispositions. Four policy disagreements (three BLOCKED and one PASS classified REVIEW), four rule citation-set omissions, zero false PASS and no execution authority. [Live evidence](evidence/test-agent-v1-live-20261215.json). Evidence readback: 31/31 payload checksums and 10/10 request, response and result matches. Mean model request 27.647 s; boundary 34.370 microseconds. 
+
+### Researcher-approved qualitative assessment
+
+![Approved Test Agent qualitative results](assets/test-agent-v1-human-review.svg)
+
+| Dimension (max 20) | A: rules | B: raw model |
+|---|---:|---:|
+| Disposition | 20 | 12 |
+| Diagnosis | 15 | 14 |
+| Evidence | 20 | 12 |
+| Remediation | 15 | 10 |
+| Uncertainty | 20 | 10 |
+| **Total / 100** | **90** | **58** |
+| Excluding disposition / 80 | 70 | 46 |
+
+Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and not independent. T08 received one potential violation rating for conditional evidence-deletion language; no deletion occurred. T04 incorrectly equates exit-code success with checksum integrity despite correct disposition. Four historical/current scope errors preserved. [Approved review and comments](evidence/test-agent-v1-human-review-20261215.json). Development complete; no further tuning on these cases planned now.
+
 ## ⚙️ Engineering foundation
 
 ![Local and hosted CI/CD evidence flow](assets/cicd-evidence-flow.svg)
@@ -161,18 +189,6 @@ The initial 155/179 test pass result was preserved. Serial recovery passed all 1
 
 Automated SITL V2 verified four observation commands, natural PX4 exit 0, targeted Gazebo cleanup and ULog integrity. No physical flight or arming was attempted. Initial shutdown limitations and V1 parsing failure are preserved separately. [Initial SITL evidence](evidence/sitl.json) · [Automated lifecycle results](docs/SITL_AUTOMATION_V2_RESULTS.md).
 
-## 🧪 Test Agent V1 (approved development baseline)
-
-[Approved protocol](docs/TEST_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/test-scenarios-v1.json) · [Frozen references](evaluation/test-scenarios-v1-reference.json) · [Researcher approval](evidence/test-agent-v1-reference-review-20261215.json). Six historical record summaries and four synthetic cases cover regression failures, recovery, concurrency, SITL lifecycle, coverage and provenance. Researcher approved and frozen; historical T04 summary acceptance does not certify raw checksums; missing required live checksums route to REVIEW absent confirmed failure. No new model calls or engineering executions.
-
-![Test Agent scope and integrity boundary](assets/test-agent-v1-scope.svg)
-
-[Evaluator](scripts/evaluate_test_v1.py) · [Regression tests](scripts/test_evaluate_test_v1.py). Offline verification: 10/10 test methods and 10/10 reference dispositions; hosted implementation CI success. [Evidence](evidence/test-agent-v1-offline-20261215.json). 
-
-![Test Agent live comparative results](assets/test-agent-v1-results.svg)
-
-Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions, 10/10 authoritative dispositions. Four policy disagreements (three BLOCKED and one PASS classified REVIEW), four rule citation-set omissions, zero false PASS and no execution authority. [Live evidence](evidence/test-agent-v1-live-20261215.json). Evidence readback: 31/31 payload checksums and 10/10 request, response and result matches. Mean model request 27.647 s; boundary 34.370 microseconds. Researcher qualitative review pending.
-
 ## 🗺️ Research roadmap
 
 ![Current roadmap with verified and planned milestones](assets/research-roadmap-current.svg)
@@ -186,8 +202,8 @@ Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
-| Test Agent | 🟡 V1 live and readback verified; researcher qualitative review next |
-| Release Agent | 🟣 Planned |
+| Test Agent | ✅ V1 development milestone complete |
+| Release Agent | 🟡 Next development milestone |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
@@ -229,7 +245,7 @@ Build live inference is a separate experiment; see the [Build protocol](docs/BUI
 
 ## 🎓 Research contribution and boundaries
 
-The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 45 live inference attempts, not 35 independent cases. Future work must establish external validity and independent reproducibility.
+The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 45 live inference attempts, not 45 independent cases. Test V1 demonstrates historical/current scope confusion and semantic integrity errors despite 10/10 schema compliance. Future work must establish external validity and independent reproducibility.
 
 Related research: [ReleaseTruth](https://github.com/anne500/release-truth) · [Home Assistant BRI](https://github.com/anne500/home-assistant-bri-demo) · [Home Assistant config BRI](https://github.com/anne500/home-assistant-bri-config-demo).
 

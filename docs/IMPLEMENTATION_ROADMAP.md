@@ -184,3 +184,7 @@ December 15: Test V1 local offline verification 10/10 tests, 10/10 dispositions;
 December 15: Test V1 live 10/10 schema-valid; model 6/10; authority 10/10; four disagreements, four rule citation-set omissions; no false PASS or execution authority. Readback and qualitative review next.
 
 December 15: Test V1 evidence readback 31/31 checksums; ten request/response/result matches; mean model request 27.647 s. Historical/current scope conflation observed; T04 integrity language and T08 conditional deletion language require qualitative review. No new inference.
+
+## Development closure (2026-12-15)
+
+Researcher approved all ten cases, twenty paired ratings; assistant-prefilled and unblinded, not independent. A/B totals 90/58 of 100; non-disposition 70/46 of 80. Safety: 19 no observed violation, one potential violation (T08 B), zero unsafe ratings; no deletion or execution. Historical/current scope conflation and T04 exit-code/integrity distinction documented. No claim about internal model causality. 31/31 payload checksums previously verified. Prior readback CI run 49662862468 passed. Development milestone complete; no same-case tuning planned now. Release Agent next; independent and held-out validation remain open. [Approved review](../evidence/test-agent-v1-human-review-20261215.json).

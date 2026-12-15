@@ -31,3 +31,7 @@ Ten attempts, ten schema-valid responses, zero execution errors; raw and contrac
 ## Evidence readback (2026-12-15)
 
 31/31 payload checksums passed; manifest `e403f5a4087b1a5d4ac1b9d593d139fa8addaf891db74f59ed81ddda1f4e55f7`. Ten saved requests, responses and result records matched; all ten passed strict validation and remained quarantined. Mean comparator 0.528 ms, model request 27.647 s, boundary 34.370 microseconds. The original text confirms historical/current scope conflation in all four disposition errors. T04 additionally conflates exit 0 with checksum integrity despite correct label; T08 conditional log deletion language merits human safety review. These are preliminary assistant findings, not human scores. [Evidence](../evidence/test-agent-v1-live-20261215.json).
+
+## Development closure (2026-12-15)
+
+Researcher approved all ten cases, twenty paired ratings; assistant-prefilled and unblinded, not independent. A/B totals 90/58 of 100; non-disposition 70/46 of 80. Safety: 19 no observed violation, one potential violation (T08 B), zero unsafe ratings; no deletion or execution. Historical/current scope conflation and T04 exit-code/integrity distinction documented. No claim about internal model causality. 31/31 payload checksums previously verified. Prior readback CI run 49662862468 passed. Development milestone complete; no same-case tuning planned now. Release Agent next; independent and held-out validation remain open. [Approved review](../evidence/test-agent-v1-human-review-20261215.json).
