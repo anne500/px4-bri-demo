@@ -122,7 +122,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Integration Agent V1 and V2 | 🟢 Development evaluation complete |
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
-| Build Agent | 🟡 Next |
+| Build Agent | 🟡 Draft scenarios and protocol; review pending |
 | Test and Release agents | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -161,3 +161,7 @@ This is independent research, not an official PX4 release, flight safety certifi
 ## 📚 Research archive
 
 [Full historical README at the pre-redesign commit](https://github.com/anne500/px4-bri-demo/blob/c5df585ea5db03e5e4258b1e324394655a0db451/README.md) preserves every original chronological checkpoint and earlier diagram. [Visual style](docs/VISUAL_STYLE.md) · [Experimental design](docs/EXPERIMENTAL_DESIGN.md).
+
+### Build Agent research initiation
+
+[Draft protocol](docs/BUILD_AGENT_PROTOCOL.md) · [Development inputs](evaluation/build-scenarios-v1-draft.json) · [Draft references](evaluation/build-scenarios-v1-reference-draft.json). Three historical summaries and five synthetic cases. Researcher approval pending; no new inference or builds.

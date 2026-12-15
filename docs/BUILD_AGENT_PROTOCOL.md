@@ -1,0 +1,15 @@
+# Build Agent V1 development protocol (draft)
+
+December 14, 2026. Research question: can grounded model advice add diagnostic context to build evidence without overriding deterministic acceptance or executing remediation?
+
+## Scope and stage policy
+
+PASS: run-specific successful build and required artifact evidence verified or recorded for the identified historical run; for historical summary cases this means acceptance supported by the supplied record, not independent raw-artifact validation. Incremental no-op is distinguished from fresh compilation. BLOCKED: confirmed compilation failure or artifact integrity failure. REVIEW: required evidence missing or conflicting without confirmed failure. Binary equality is not a prerequisite for build-stage acceptance in this protocol. No automatic release, remediation or physical flight. Historical summaries do not establish current checkout readiness.
+
+## Evaluation design
+
+Three observed-record summaries and five synthetic cases. Draft inputs and reference answers stored separately. Researcher approval and frozen revision required before inference. Model sees evidence only, not reference answers. Compare deterministic rules, original model advice and separated authoritative/advisory output on the same cases. Report objective disposition, qualitative dimensions using approved integration rubric, evidence support, safety ratings, latency and schema validity separately. Advisory output remains quarantined even when it agrees with deterministic rules. No transfer of V2 integration scores. No model calls or builds performed for this draft. Known development cases, not held-out.
+
+## Existing evidence
+
+Baseline, incremental no-op, clean build and local/hosted pipeline summaries inspected. Raw runs remain locally retained; no independent raw verification is claimed. Local and hosted durations are not controlled comparisons. Review B01-B08 before implementation and freeze. 
