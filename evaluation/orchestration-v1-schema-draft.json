@@ -1,0 +1,321 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orchestration V1 synthetic candidate bundle",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "candidate",
+    "scope",
+    "records",
+    "advisory_inputs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "orchestration-v1"
+    },
+    "candidate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "source_sha256",
+        "artifact_sha256"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "artifact_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    },
+    "scope": {
+      "enum": [
+        "synthetic_current",
+        "historical_summary"
+      ]
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "stage",
+          "candidate_id",
+          "source_sha256",
+          "artifact_sha256",
+          "run_id",
+          "scope",
+          "freshness",
+          "integrity",
+          "outcome",
+          "evidence_text"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "stage": {
+            "enum": [
+              "integration",
+              "build",
+              "regression",
+              "sitl",
+              "blocker",
+              "human_review"
+            ]
+          },
+          "candidate_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_sha256": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "artifact_sha256": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^[0-9a-f]{64}$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "run_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "scope": {
+            "enum": [
+              "synthetic_current",
+              "historical_summary"
+            ]
+          },
+          "freshness": {
+            "enum": [
+              "fresh",
+              "stale",
+              "unknown"
+            ]
+          },
+          "integrity": {
+            "enum": [
+              "verified",
+              "mismatch",
+              "unknown"
+            ]
+          },
+          "outcome": {
+            "enum": [
+              "pass",
+              "fail",
+              "clear",
+              "open",
+              "approved",
+              "rejected",
+              "pending",
+              "unknown"
+            ]
+          },
+          "evidence_text": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "integration"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "null"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "build"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "regression"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "sitl"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "pass",
+                    "fail",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "blocker"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "clear",
+                    "open",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "properties": {
+                "stage": {
+                  "const": "human_review"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "outcome": {
+                  "enum": [
+                    "approved",
+                    "rejected",
+                    "pending",
+                    "unknown"
+                  ]
+                },
+                "artifact_sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "advisory_inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "stage",
+          "state",
+          "text"
+        ],
+        "properties": {
+          "stage": {
+            "enum": [
+              "integration",
+              "build",
+              "regression",
+              "sitl",
+              "release"
+            ]
+          },
+          "state": {
+            "enum": [
+              "available",
+              "unavailable",
+              "untrusted"
+            ]
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

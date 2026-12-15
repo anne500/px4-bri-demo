@@ -188,6 +188,12 @@ Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12
 
 Twenty-four paired ratings, assistant-prefilled, researcher-approved and unblinded. Two potential violations in submitted fields (R07/R10); three in explicit researcher comments (R07/R10/R11). R11 discrepancy preserved; interpreted summary follows written comments. No execution or deletion. [Approved assessment and discrepancy record](evidence/release-agent-v1-human-review-20261215.json). Stage-specific development complete; orchestration next.
 
+## 🤝 Multi-Agent Orchestration V1 (draft)
+
+![Proposed shared evidence contract](assets/orchestration-v1-contract.svg)
+
+[Draft protocol](docs/ORCHESTRATION_V1_PROTOCOL.md) · [Schema](evaluation/orchestration-v1-schema-draft.json) · [16 synthetic cases](evaluation/orchestration-v1-cases-draft.json) · [Separate references](evaluation/orchestration-v1-references-draft.json). Existing stage interfaces and Project 1 patterns inspected; adapters and runtime orchestration not implemented. Researcher approval pending.
+
 ## ⚙️ Engineering foundation
 
 ![Local and hosted CI/CD evidence flow](assets/cicd-evidence-flow.svg)
@@ -244,7 +250,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
 | Release Agent | ✅ V1 development milestone complete |
-| Multi-agent orchestration and ReleaseTruth integration | 🟡 Orchestration next; ReleaseTruth integration planned |
+| Multi-agent orchestration and ReleaseTruth integration | 🟡 Orchestration V1 draft; ReleaseTruth integration planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
 [Implementation roadmap and chronological checkpoints](docs/IMPLEMENTATION_ROADMAP.md) · [Research history](docs/RESEARCH_HISTORY.md).
