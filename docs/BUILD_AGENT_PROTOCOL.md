@@ -13,3 +13,7 @@ Three observed-record summaries and five synthetic cases. Draft inputs and refer
 ## Existing evidence
 
 Baseline, incremental no-op, clean build and local/hosted pipeline summaries inspected. Raw runs remain locally retained; no independent raw verification is claimed. Local and hosted durations are not controlled comparisons. Review B01-B08 before implementation and freeze. 
+
+## Researcher approval and freeze
+
+December 14: all eight reference answers approved before inference. Draft contents unchanged; frozen copies created. Build PASS is stage-specific, not binary equality or release authority. Missing or conflicting provenance and skipped required SBOM verification route to REVIEW. [Verbatim approval](../evidence/build-agent-v1-reference-review-20261214.json). Independent review pending.
