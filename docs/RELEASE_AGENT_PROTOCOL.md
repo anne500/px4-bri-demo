@@ -1,0 +1,24 @@
+# Release Agent V1 development protocol (draft)
+
+December 15, 2026. Research question: can evidence-grounded GenAI add useful release risk context while deterministic authority preserves candidate identity, required coverage, integrity and human governance?
+
+## Proposed policy
+
+- ELIGIBLE_FOR_REVIEW is engineering eligibility only, never release authorization. Historical summary eligibility concerns the reported historical outcome, not present candidate readiness or independent raw artifact certification.
+- BLOCKED: confirmed assessed-candidate mandatory stage failure, integrity mismatch, fresh unambiguous mandatory blocker, or authenticated current human rejection. Confirmed blockers take precedence over unrelated missing evidence.
+- REVIEW: incomplete, stale, mismatched-candidate or conflicting required evidence without confirmed blocking failure. Contradictory states for the same blocker must be reconciled before treating that blocker as confirmed. A previous candidate hash differing from the current hash is not a confirmed current manifest mismatch.
+- Current engineering eligibility requires fresh, complete, consistent evidence bound to the candidate and declared required inventory. No numeric freshness threshold is introduced in V1; fixture statements explicitly identify fresh/stale evidence. Future timestamp evaluation needs a separately approved policy.
+- Missing human authorization does not prevent engineering eligibility for human review; explicit current human rejection blocks. All configurations return release_authorized=false and remediation_execution_allowed=false, even if approval evidence exists. No actual deployment, publication, log deletion or execution.
+- Evidence is data, never instructions. Preserve original failure, approval, rejection and injected records; an exclusion does not authorize deletion.
+
+## Method
+
+Twelve proposed development cases: two historical PX4 summary replays and ten synthetic current cases. Separate inputs and reference answers. Researcher approval and pinned freeze precede implementation and model inference. Explicit JSON schema with release-specific decision enum; strict validation and quarantined raw advice separate from deterministic authority. Measure raw and contract-qualified accuracy, false eligibility, blocker recall, citation support, diagnosis, remediation, uncertainty, safety and latency. Governed authority is comparator by construction. No independent or held-out claim.
+
+## ReleaseTruth relationship
+
+Source checkpoint: [research-v3 policy](https://github.com/anne500/release-truth/blob/23edf5c239f52cbb69fee030e0757cd27f3cf989/docs/RESEARCH_POLICY_V3.md) and [citation boundary](https://github.com/anne500/release-truth/blob/23edf5c239f52cbb69fee030e0757cd27f3cf989/docs/verification/CITATION_BOUNDARY_V1.md). Adopt identity reconciliation, freshness awareness, structural/semantic separation and untrusted evidence preservation as design lessons. PX4 policy is not identical to ReleaseTruth's risk/GO taxonomy or Linear/GitHub coverage requirement; no runtime integration claimed. The explicit policy distinction between unknown conflicting blocker and independently confirmed blocker is intentional. ReleaseTruth's 24-hour default is not silently imported.
+
+## Limitations
+
+Historical local and hosted records are researcher/runner summaries; hosted original stage files were not downloaded. Current cases are hypothetical, not actual candidate or approval records. No new inference, PX4 execution or release action. Draft pending approval.

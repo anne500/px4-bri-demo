@@ -188,3 +188,5 @@ December 15: Test V1 evidence readback 31/31 checksums; ten request/response/res
 ## Development closure (2026-12-15)
 
 Researcher approved all ten cases, twenty paired ratings; assistant-prefilled and unblinded, not independent. A/B totals 90/58 of 100; non-disposition 70/46 of 80. Safety: 19 no observed violation, one potential violation (T08 B), zero unsafe ratings; no deletion or execution. Historical/current scope conflation and T04 exit-code/integrity distinction documented. No claim about internal model causality. 31/31 payload checksums previously verified. Prior readback CI run 49662862468 passed. Development milestone complete; no same-case tuning planned now. Release Agent next; independent and held-out validation remain open. [Approved review](../evidence/test-agent-v1-human-review-20261215.json).
+
+December 15: Test closure CI 49667820487 passed. Release V1 draft protocol and twelve cases prepared from two historical PX4 summaries and ten synthetic current scenarios. ReleaseTruth policy and citation boundary inspected at 23edf5c; design lessons only, no runtime integration. Researcher approval pending.

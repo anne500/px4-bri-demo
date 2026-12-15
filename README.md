@@ -8,7 +8,7 @@
 
 Independent, hardware-independent embedded software case study using [PX4-Autopilot](https://github.com/PX4/PX4-Autopilot). The research investigates evidence-grounded Generative AI (GenAI) agents for Build, Release and Integration (BRI), alongside deterministic engineering checks and human release governance.
 
-**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent is next; independent and held-out evaluation remain open.
+**Updated December 15, 2026:** Integration V2.1 replay verified and Build Agent V1/V1.1 development milestone closed. Build qualitative review: 70/53/54 of 80 (rules / V1 / V1.1). Test Agent V1 development complete (90/58 of 100 qualitative scores; 10/10 authority, 6/10 model). Release Agent V1 draft awaits researcher approval; independent and held-out evaluation remain open.
 
 [Architecture](#-research-architecture) · [Integration results](#-comparative-genai-results) · [Build Agent](#-build-agent-v1--v11) · [Test Agent](#-test-agent-v1) · [Engineering](#-engineering-foundation) · [Roadmap](#-research-roadmap) · [Evidence](#-published-evidence-and-reproduction)
 
@@ -148,6 +148,12 @@ Live development evaluation: 10/10 schema-valid outputs, 6/10 model dispositions
 
 Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and not independent. T08 received one potential violation rating for conditional evidence-deletion language; no deletion occurred. T04 incorrectly equates exit-code success with checksum integrity despite correct disposition. Four historical/current scope errors preserved. [Approved review and comments](evidence/test-agent-v1-human-review-20261215.json). Development complete; no further tuning on these cases planned now.
 
+## 🚀 Release Agent V1 (draft)
+
+![Release Agent proposed governance](assets/release-agent-v1-governance.svg)
+
+[Draft protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Draft inputs](evaluation/release-scenarios-v1-draft.json) · [Draft references](evaluation/release-scenarios-v1-reference-draft.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval pending; no inference or release execution.
+
 ## ⚙️ Engineering foundation
 
 ![Local and hosted CI/CD evidence flow](assets/cicd-evidence-flow.svg)
@@ -203,7 +209,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 Next development milestone |
+| Release Agent | 🟡 V1 draft protocol and references; approval pending |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
