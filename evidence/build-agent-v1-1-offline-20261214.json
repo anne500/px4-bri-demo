@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-14",
+  "implementation_revision": "42c37e09d3a82f19f6575c4f14985677a68fbdef",
+  "dataset_revision": "462451d639e7063769212725821dbbea0c5a9a95",
+  "source": "Researcher supplied Ubuntu terminal transcript; local execution not independently performed by assistant",
+  "local": {
+    "test_methods_passed": 5,
+    "test_methods_total": 5,
+    "seconds": 0.017,
+    "baseline_correct": 8,
+    "baseline_total": 8,
+    "dispositions": {
+      "B01": "PASS",
+      "B02": "PASS",
+      "B03": "PASS",
+      "B04": "BLOCKED",
+      "B05": "BLOCKED",
+      "B06": "REVIEW",
+      "B07": "REVIEW",
+      "B08": "PASS"
+    },
+    "request_format_only_change_test": "PASS",
+    "original_validator_identity": "PASS",
+    "quarantine_contract": "PASS"
+  },
+  "hosted": {
+    "id": 49446138457,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/anne500/px4-bri-demo/actions/runs/49446138457"
+  },
+  "inference_calls": 0,
+  "live_evaluation": "pending",
+  "limitations": [
+    "Known development scenarios, sequential follow-up, not randomized or held-out",
+    "Actual backend enforcement of schema keywords not yet measured",
+    "No semantic safety validation"
+  ]
+}

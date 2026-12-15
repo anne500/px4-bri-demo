@@ -158,3 +158,5 @@ All eight saved message contents matched parsed results; required keys and uniqu
 ## V1.1 explicit schema follow-up (2026-12-14)
 
 Approved to proceed by researcher. Separate evaluator imports original V1 comparator, validator, policy and governance; only request `format` changes from JSON mode to an explicit object schema with string uncertainty, required keys, allowed disposition and evidence IDs. Runtime validator still rejects whitespace-only strings and duplicate citations even if generation backend does not enforce all schema keywords. No normalization. New run directory; original V1 files unchanged. Same model digest, seed, temperature, context, token budget and frozen cases. One follow-up per case; sequential development comparison, not randomized or held-out. Measure raw labels, contract validity, contract-qualified accuracy and latency separately. Offline and hosted checks pending; no inference yet. Semantic review remains necessary.
+
+Build Agent V1.1 local offline verification PASS: 5/5 test methods, 8/8 authoritative dispositions, original validator and request isolation verified. Next explicit-schema live follow-up, no new compilation.

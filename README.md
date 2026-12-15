@@ -122,7 +122,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Integration Agent V1 and V2 | 🟢 Development evaluation complete |
 | V2 researcher review | 🟢 Complete; discrepancies documented |
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
-| Build Agent | 🟡 V1.1 schema intervention implemented; verification pending |
+| Build Agent | 🟡 V1.1 offline verified; schema-constrained live evaluation next |
 | Test and Release agents | 🟣 Planned |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
@@ -193,3 +193,5 @@ All eight uncertainty fields were arrays, not nonempty strings. Original scores 
 ![Controlled schema intervention](assets/build-agent-v1-1-schema.svg)
 
 Separate evaluator with explicit JSON schema; same V1 prompt, validator, rules, governance and frozen inputs. Offline and live verification pending. Original V1 results preserved.
+
+V1.1 offline verification: 5/5 test methods, 8/8 authoritative dispositions. [Evidence](evidence/build-agent-v1-1-offline-20261214.json). Live schema compliance and semantic performance remain unmeasured.
