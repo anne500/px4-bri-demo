@@ -152,7 +152,11 @@ Twenty paired ratings, assistant-prefilled, researcher-approved, unblinded and n
 
 ![Release Agent proposed governance](assets/release-agent-v1-governance.svg)
 
-[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification: 13/13 test methods and 12/12 reference dispositions; hosted implementation CI completed/success (run 49669861637). [Evidence](evidence/release-agent-v1-offline-20261215.json). No inference or release execution; live model performance unmeasured.
+[Approved protocol](docs/RELEASE_AGENT_PROTOCOL.md) · [Frozen inputs](evaluation/release-scenarios-v1.json) · [Frozen references](evaluation/release-scenarios-v1-reference.json) · [Researcher approval](evidence/release-agent-v1-reference-review-20261215.json). Two historical summaries and ten synthetic cases; eligibility for review is not release authorization. ReleaseTruth design lessons inform the protocol; runtime integration remains planned. Researcher approval recorded and dataset frozen. [Evaluator](scripts/evaluate_release_v1.py) · [Regression tests](scripts/test_evaluate_release_v1.py). Offline verification: 13/13 test methods and 12/12 reference dispositions; hosted implementation CI completed/success (run 49669861637). [Evidence](evidence/release-agent-v1-offline-20261215.json). 
+
+![Release Agent live comparative results](assets/release-agent-v1-results.svg)
+
+Live development evaluation: 12/12 schema-valid, 11/12 model dispositions, 12/12 authoritative dispositions; 5/5 confirmed blockers recognized, zero false eligibility. R11 was incorrectly classified BLOCKED rather than REVIEW; seven rule citation-set omissions. No release or remediation authority. [Live evidence](evidence/release-agent-v1-live-20261215.json). Raw payload readback, latency and researcher qualitative review pending.
 
 ## ⚙️ Engineering foundation
 
@@ -209,7 +213,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | V2.1 comparator, quarantine and offline replay | 🟢 Verified within development scope |
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
-| Release Agent | 🟡 V1 local offline verified; live evaluation next after hosted checks |
+| Release Agent | 🟡 V1 live executed; evidence readback and qualitative review next |
 | Multi-agent orchestration and ReleaseTruth integration | 🟣 Planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
@@ -253,7 +257,7 @@ Build live inference is a separate experiment; see the [Build protocol](docs/BUI
 
 ## 🎓 Research contribution and boundaries
 
-The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 45 live inference attempts, not 45 independent cases. Test V1 demonstrates historical/current scope confusion and semantic integrity errors despite 10/10 schema compliance. Future work must establish external validity and independent reproducibility.
+The doctoral research investigates whether evidence-grounded GenAI can add useful engineering context while deterministic rules preserve disposition authority. Integration V2 findings show contextual value and governance limitations; V2.1 demonstrates a targeted deterministic repair on known cases. Build V1/V1.1 separates structural compliance (0/8 to 8/8) from unchanged raw model reasoning (5/8), and documents the need for uncertainty calibration and evidence-preserving remediation. Across the documented PX4 development pilots there were 57 live inference attempts, not 57 independent cases. Test V1 demonstrates historical/current scope confusion and semantic integrity errors despite 10/10 schema compliance. Future work must establish external validity and independent reproducibility.
 
 Related research: [ReleaseTruth](https://github.com/anne500/release-truth) · [Home Assistant BRI](https://github.com/anne500/home-assistant-bri-demo) · [Home Assistant config BRI](https://github.com/anne500/home-assistant-bri-config-demo).
 

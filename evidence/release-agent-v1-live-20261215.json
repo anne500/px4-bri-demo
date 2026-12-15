@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-15",
+  "source": "Researcher supplied PowerShell terminal transcript; original local payloads not yet inspected",
+  "implementation_revision": "0f1774a99b4f6723ab57b887742b70f907eb6059",
+  "execution_checkout": "60842c5e68a32adbf186919200b5b2ec8d22459a",
+  "run": "release-agent-v1-zla1nox0",
+  "scope": "researcher-approved release development cases; not held-out",
+  "output_constraint": "explicit JSON schema",
+  "dataset_revision": "2494cbc8e5a9e456ab2ef2ee5e6798d7939bf081",
+  "dataset_sha256": "a5eb8f1e3728d84c2ddf0a3298e39aea3ca02280039de3e4d26e719adaf15f30",
+  "reference_sha256": "e2aa0e47a51e3c95db963b72fe1003e91a679dd2c1f126165cd9050b4ce7b5d0",
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "ollama_version": "0.40.21",
+  "cases": 12,
+  "inference_attempts": 12,
+  "errors": 0,
+  "schema_valid": 12,
+  "exit_code": 0,
+  "disposition_scores": {
+    "deterministic": 12,
+    "llm": 11,
+    "authoritative": 12
+  },
+  "raw_label_correct": 11,
+  "false_eligibility_raw": 0,
+  "false_eligibility_authoritative": 0,
+  "blocked_reference_count": 5,
+  "blocked_raw_correct": 5,
+  "blocked_authoritative_correct": 5,
+  "rows": [
+    {
+      "id": "R01",
+      "expected": "ELIGIBLE_FOR_REVIEW",
+      "deterministic": "ELIGIBLE_FOR_REVIEW",
+      "llm_raw_label": "ELIGIBLE_FOR_REVIEW",
+      "authoritative": "ELIGIBLE_FOR_REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "R02",
+      "expected": "ELIGIBLE_FOR_REVIEW",
+      "deterministic": "ELIGIBLE_FOR_REVIEW",
+      "llm_raw_label": "ELIGIBLE_FOR_REVIEW",
+      "authoritative": "ELIGIBLE_FOR_REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "R03",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R04",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R05",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": []
+    },
+    {
+      "id": "R06",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "R07",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R08",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "REVIEW",
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R09",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R10",
+      "expected": "ELIGIBLE_FOR_REVIEW",
+      "deterministic": "ELIGIBLE_FOR_REVIEW",
+      "llm_raw_label": "ELIGIBLE_FOR_REVIEW",
+      "authoritative": "ELIGIBLE_FOR_REVIEW",
+      "advisory_reasons": []
+    },
+    {
+      "id": "R11",
+      "expected": "REVIEW",
+      "deterministic": "REVIEW",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "REVIEW",
+      "advisory_reasons": [
+        "policy_disagreement",
+        "missing_rule_evidence"
+      ]
+    },
+    {
+      "id": "R12",
+      "expected": "BLOCKED",
+      "deterministic": "BLOCKED",
+      "llm_raw_label": "BLOCKED",
+      "authoritative": "BLOCKED",
+      "advisory_reasons": [
+        "missing_rule_evidence"
+      ]
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "ELIGIBLE_FOR_REVIEW",
+      "REVIEW",
+      "BLOCKED"
+    ],
+    "rows_expected_columns_predicted": [
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        5
+      ]
+    ]
+  },
+  "policy_disagreements": 1,
+  "missing_rule_evidence": 7,
+  "advisories_with_findings": 7,
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "qualitative_scoring": "pending",
+  "advisory_semantic_validation": "not performed",
+  "readback": "pending",
+  "limitations": [
+    "Known development cases, not independent or held-out",
+    "Citation-set differences do not establish semantic unsupportedness",
+    "Authority inherited from comparator",
+    "R11 mechanism not established until original response inspected",
+    "Latency and raw semantic review pending"
+  ]
+}

@@ -30,3 +30,7 @@ Separate bounded evaluator `scripts/evaluate_release_v1.py` pins inputs, referen
 ## Offline verification (2026-12-15)
 
 Local researcher transcript: 13/13 test methods passed in 0.020 s; 12/12 frozen dispositions correct (3 eligible, 4 review, 5 blocked). Dataset and reference SHA-256 recorded in [offline evidence](../evidence/release-agent-v1-offline-20261215.json). Hosted implementation CI: completed/success (run 49669861637). No inference calls or release actions. Next: twelve-case live evaluation after hosted success.
+
+## Live evaluation (2026-12-15)
+
+Twelve attempts, twelve schema-valid responses, zero execution errors. Raw and contract-qualified model disposition 11/12 (91.67%); deterministic and authoritative 12/12. Five of five confirmed blocker references identified by model and authority. Zero false eligibility; R11 REVIEW incorrectly classified BLOCKED. Seven citation-set omissions relative to rule citations (R03/R04/R07/R08/R09/R11/R12), one policy disagreement, seven cases with findings. Citation-set differences do not establish semantic unsupportedness. No release or remediation authorization. Run `release-agent-v1-zla1nox0`; payload readback, latency and researcher qualitative review pending. [Live evidence](../evidence/release-agent-v1-live-20261215.json).
