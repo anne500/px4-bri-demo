@@ -276,3 +276,5 @@ Five hybrid fallbacks; zero false PASS decisions. L04 exposes an overescaped com
 **Presentation checkpoint:** V2 results preserved. Resume with separately versioned V2.1 comparator regression correction and untrusted advisory boundary, then checksum-verified offline replay of saved responses. No new inference or PX4 engineering reruns required for replay. Independent review, held-out evaluation, and remaining GenAI BRI stages remain open. Raw model runs are locally retained; the public repository contains research summaries, not all raw outputs.
 
 V2.1 implementation added: [protocol](docs/INTEGRATION_V2_1_PROTOCOL.md). Versioned comparator correction, separate quarantined advisory record and offline replay verifier. Local and hosted tests and replay pending; original V2 unchanged.
+
+December 14 local V2.1 verification PASS: 7/7 new tests (0.019 s), 7/7 original V2 tests (0.004 s), all eight corrected baseline dispositions, only L04 response changed, 25/25 original evidence hashes and pinned manifest matched. [Evidence](evidence/genai-integration-v2-1-offline-20261214.json). Full replay pending.

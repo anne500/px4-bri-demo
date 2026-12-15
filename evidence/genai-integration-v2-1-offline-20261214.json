@@ -1,0 +1,36 @@
+{
+  "implementation_revision": "224c61beee11d15ffc3e3520114274071acc1a88",
+  "date": "2026-12-14",
+  "source": "Researcher supplied Ubuntu terminal transcript; local execution not independently performed by assistant",
+  "local": {
+    "v2_1_tests": {
+      "passed": 7,
+      "total": 7,
+      "seconds": 0.019
+    },
+    "original_v2_tests": {
+      "passed": 7,
+      "total": 7,
+      "seconds": 0.004
+    },
+    "frozen_dispositions_correct": 8,
+    "unchanged_baseline_responses": 7,
+    "changed_case": "L04",
+    "original_source_run": "integration-logs-v2-hnrvl9i6",
+    "original_manifest_sha256": "b712b658c8924459bd9e405458d8b07f40b4a9463e72f0d408bb34436593c635",
+    "original_payload_checksums_passed": 25
+  },
+  "hosted": {
+    "id": 49437406890,
+    "status": "completed",
+    "conclusion": "success",
+    "url": "https://github.com/anne500/px4-bri-demo/actions/runs/49437406890"
+  },
+  "offline_replay": "pending",
+  "new_inference_calls": 0,
+  "limitations": [
+    "Known development inputs; not held-out validation",
+    "Quarantine contract tested, not semantic advisory safety",
+    "Full replay correspondence verification pending"
+  ]
+}
