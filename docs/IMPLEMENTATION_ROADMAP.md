@@ -144,3 +144,5 @@ Researcher terminal readback: new summary checksum PASS (1/1), two regular files
 Build Agent V1 initiated: existing build summaries inspected; eight draft development scenarios and separate references prepared. Researcher approval and freeze pending; no new inference or compilation. [Protocol](BUILD_AGENT_PROTOCOL.md).
 
 Build Agent V1: B01-B08 approved and frozen at 462451d639e7063769212725821dbbea0c5a9a95; limited comparator, bounded live evaluator, quarantine boundary, eight regression test methods and architecture SVG implemented. Offline and hosted verification pending; no model inference or new compilation.
+
+Build Agent V1 offline regression PASS (8/8 methods, 0.075 s; 8/8 expected dispositions). Next bounded live inference on frozen evidence, then readback and human qualitative review. No new compilation.

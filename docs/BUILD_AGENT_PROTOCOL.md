@@ -21,3 +21,7 @@ December 14: all eight reference answers approved before inference. Draft conten
 ## Development implementation
 
 Frozen revision `462451d639e7063769212725821dbbea0c5a9a95`. Limited text-pattern comparator developed with known cases, not a production log parser. Eight regression test methods cover expected dispositions and boundary checks. Live mode requires explicit --live and existing pinned Qwen digest; reference answers loaded only after all model calls. Model outputs never become authoritative or executable. Timing records distinguish rule, model and boundary durations. Offline verification pending; no live calls performed.
+
+## Offline verification (2026-12-14)
+
+Researcher Ubuntu transcript confirms 8/8 test methods in 0.075 s and 8/8 frozen baseline dispositions and contracts. Hosted CI status at recording: completed/success (run 49441962975). Zero inference calls. Live comparison and human review pending. [Evidence](../evidence/build-agent-v1-offline-20261214.json).
