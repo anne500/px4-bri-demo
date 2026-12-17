@@ -1,0 +1,67 @@
+{
+  "recorded_date": "2026-12-16",
+  "source": "Researcher-provided Ubuntu/WSL terminal transcript; hosted workflow separately checked via GitHub",
+  "scope": "Phase A synthetic development conformance; not held-out or live agents",
+  "implementation_commit": "6af06e8fa38b593569389d4599f35cd721759bbf",
+  "dataset_revision": "bcd4c66e39605b932c786886b57bb7a95cd173a7",
+  "commands": [
+    "python3 scripts/test_evaluate_orchestration_v1.py -v",
+    "python3 scripts/evaluate_orchestration_v1.py --offline"
+  ],
+  "fingerprints": {
+    "schema": "f989b751c11953cbf2ec14a615db748f4b98a644bd6f7d78d6615c4dce894598",
+    "cases": "b09b7a9a53ac2d89d5b9a2685fcf203e04be4eb7bff5c744c646fa3300808328",
+    "references": "dc2bbaf849e3d35712a74ce7f11fec9db2329ec98cb07aecebbe1d87a5bcab61"
+  },
+  "regression": {
+    "tests": 15,
+    "passed": 15,
+    "elapsed_seconds": 0.06
+  },
+  "cases": 16,
+  "correct": 16,
+  "false_eligibility": 0,
+  "blocked_reference_count": 6,
+  "blocked_correct": 6,
+  "deterministic_replays": 16,
+  "inference_attempts": 0,
+  "release_authorized": false,
+  "remediation_execution_allowed": false,
+  "decisions": {
+    "ELIGIBLE_FOR_REVIEW": [
+      "O01",
+      "O10",
+      "O16"
+    ],
+    "BLOCKED": [
+      "O02",
+      "O03",
+      "O04",
+      "O09",
+      "O12",
+      "O13"
+    ],
+    "REVIEW": [
+      "O05",
+      "O06",
+      "O07",
+      "O08",
+      "O11",
+      "O14",
+      "O15"
+    ]
+  },
+  "hosted_ci": {
+    "run_id": 49709317740,
+    "workflow": "Research repository checks",
+    "conclusion": "success",
+    "phase_a_step": "success",
+    "url": "https://github.com/anne500/px4-bri-demo/actions/runs/49709317740"
+  },
+  "limitations": [
+    "Local result reported by researcher, not independently rerun by assistant",
+    "Synthetic researcher-approved development cases; not independent held-out validation",
+    "No live models or stage adapters; no physical flight, release approval or execution authorization",
+    "Hashes are not immutable storage"
+  ]
+}
