@@ -192,7 +192,7 @@ Twenty-four paired ratings, assistant-prefilled, researcher-approved and unblind
 
 ![Proposed shared evidence contract](assets/orchestration-v1-contract.svg)
 
-[Draft protocol](docs/ORCHESTRATION_V1_PROTOCOL.md) · [Schema](evaluation/orchestration-v1-schema.json) · [16 synthetic cases](evaluation/orchestration-v1-cases.json) · [Separate references](evaluation/orchestration-v1-references.json). Existing stage interfaces and Project 1 patterns inspected; adapters and runtime orchestration not implemented. Researcher approval recorded; schema and cases frozen. [Phase A gate](scripts/evaluate_orchestration_v1.py) and [regression tests](scripts/test_evaluate_orchestration_v1.py) implemented; verification pending. No runtime adapters or model calls yet.
+[Approved protocol](docs/ORCHESTRATION_V1_PROTOCOL.md) · [Schema](evaluation/orchestration-v1-schema.json) · [16 synthetic cases](evaluation/orchestration-v1-cases.json) · [Separate references](evaluation/orchestration-v1-references.json). Existing stage interfaces and Project 1 patterns inspected; adapters and runtime orchestration not implemented. Researcher approval recorded; schema and cases frozen. [Phase A gate](scripts/evaluate_orchestration_v1.py) and [regression tests](scripts/test_evaluate_orchestration_v1.py) implemented and locally verified December 16: 15/15 regression tests, 16/16 frozen cases and replays, 6/6 blockers, zero false eligibility and zero inference. [Verification record](evidence/orchestration-v1-phase-a-20261216.json) · [Hosted checks passed](https://github.com/anne500/px4-bri-demo/actions/runs/49709317740). Phase B adapters next; no runtime adapters or model calls yet. Synthetic development conformance only.
 
 ## ⚙️ Engineering foundation
 
@@ -250,7 +250,7 @@ Automated SITL V2 verified four observation commands, natural PX4 exit 0, target
 | Build Agent | ✅ V1/V1.1 development milestone complete |
 | Test Agent | ✅ V1 development milestone complete |
 | Release Agent | ✅ V1 development milestone complete |
-| Multi-agent orchestration and ReleaseTruth integration | 🟡 Orchestration V1 frozen; ReleaseTruth integration planned |
+| Multi-agent orchestration and ReleaseTruth integration | 🟡 Phase A verified; Phase B adapters next; ReleaseTruth integration planned |
 | Independent review, held-out evaluation and private backup | 🟡 Open |
 
 [Implementation roadmap and chronological checkpoints](docs/IMPLEMENTATION_ROADMAP.md) · [Research history](docs/RESEARCH_HISTORY.md).
