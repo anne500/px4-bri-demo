@@ -39,3 +39,19 @@ python3 scripts/test_evaluate_orchestration_v1_phase_b.py -v
 ```
 
 The positive coverage test exercises the existing comparators with constructed summaries. It ends in REVIEW because current SITL success is unsupported. An end-to-end eligible Phase B case requires extending that comparator with a separately tested current SITL contract.
+
+
+## 📋 Phase B completion checklist
+
+- [x] Introduce read-only adapters and retain the original structured gate result, input observations, and per-adapter diagnostics.
+- [x] Exercise the Integration, Build, Regression, SITL, and Release adapter paths on a single synthetic candidate. Current SITL success still routes to `REVIEW`.
+- [x] Record successful hosted repository checks for the initial draft. [PR workflow run](https://github.com/anne500/px4-bri-demo/actions/runs/50140705921)
+- [ ] **Next: define and test the current SITL evidence contract.** Require an observation for the assessed run, source revision, and artifact, with lifecycle acceptance, observation coverage, cleanup, and manifest verification. Exercise supported success, confirmed failure, missing evidence, and wrong-run evidence.
+- [ ] Define supported inputs for each adapter and reject unsupported shapes. Exercise wrong candidate/source/artifact, stale or historical observations, conflicting records, and untrusted text. Verify comparator output cannot override a structured blocker or supply release authority.
+- [ ] Add an offline command and a separately versioned Phase B fixture set with reference outcomes. Include one fully supported `ELIGIBLE_FOR_REVIEW` case, a `BLOCKED` case with missing observations, and `REVIEW` cases for incomplete or unsupported evidence. Preserve the Phase A schema, cases, and references.
+- [ ] Verify deterministic replay, dependency reporting, input and audit retention, zero inference, and zero release or remediation authorization. Report adapter coverage, disposition counts, false eligibility, and blocker recall with denominators.
+- [ ] Add an explicit Phase B step to hosted CI. Run both suites on the final PR revision and link the check and evidence record.
+- [ ] Update the README and roadmap. Keep the color-coded architecture diagram, add a decision-flow view that shows blocker precedence, and publish a GitHub-friendly coverage chart and disposition chart from verified results. Pair colors and emojis with text labels and add alt text to chart images.
+- [ ] Review the final diff, test evidence, and rendered visuals. Move the draft PR to review after those checks.
+
+Live Qwen and LangGraph parity are Phase C. ReleaseTruth runtime integration is Phase D.
