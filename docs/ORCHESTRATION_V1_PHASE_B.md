@@ -1,6 +1,6 @@
 # 🧩 PX4 Orchestration V1 Phase B
 
-Phase B invokes existing deterministic stage comparators on development summaries associated with a single synthetic candidate. A stage observation is associated via the SHA-256 of its structured record. Release observations use the bundle digest. These digests check associations in the supplied fixtures. The caller supplies the summaries, and the digest does not authenticate their origin or contents.
+Phase B invokes existing deterministic stage comparators on development summaries associated with a single synthetic candidate. A stage observation is associated via the SHA-256 of its structured record. Release observations use the bundle digest. A current SITL observation also supplies the run record ID, candidate ID, source and artifact digests, and four boolean checks for lifecycle, observation coverage, cleanup, and manifest verification. These digests check associations in the supplied fixtures. The caller supplies the summaries, and the digest does not authenticate their origin or contents.
 
 ```mermaid
 flowchart LR
@@ -27,7 +27,7 @@ flowchart LR
 | Integration | 🟢 Current inventory, clean tree and manifest |
 | Build | 🟢 Successful exit and matching executable and SBOM hashes |
 | Regression | 🟢 Run identity, 179 required tests and result manifest |
-| SITL | 🟡 Current success coverage unavailable in the existing comparator |
+| SITL | 🟢 Current lifecycle, observation coverage, cleanup and manifest checks |
 | Release | 🟢 Candidate evidence and declared blocker inventory summary |
 
 The report retains the structured gate result, source observations and per-adapter diagnostics. Unsupported payloads and comparator disagreements require review when the gate would otherwise find the candidate eligible. A structured blocker takes precedence. The wrapper performs zero inference and grants neither release nor remediation authority.
@@ -38,7 +38,7 @@ Run the Phase B tests from the repository root:
 python3 scripts/test_evaluate_orchestration_v1_phase_b.py -v
 ```
 
-The positive coverage test exercises the existing comparators with constructed summaries. It ends in REVIEW because current SITL success is unsupported. An end-to-end eligible Phase B case requires extending that comparator with a separately tested current SITL contract.
+A complete synthetic candidate confirms all five adapters and reaches `ELIGIBLE_FOR_REVIEW`. Identity mismatches, incomplete checks, and failed observation checks return `REVIEW` when the structured gate would otherwise find the candidate eligible. An independently confirmed structured SITL failure returns `BLOCKED`.
 
 
 ## 📋 Phase B completion checklist
@@ -46,12 +46,33 @@ The positive coverage test exercises the existing comparators with constructed s
 - [x] Introduce read-only adapters and retain the original structured gate result, input observations, and per-adapter diagnostics.
 - [x] Exercise the Integration, Build, Regression, SITL, and Release adapter paths on a single synthetic candidate. Current SITL success still routes to `REVIEW`.
 - [x] Record successful hosted repository checks for the initial draft. [PR workflow run](https://github.com/anne500/px4-bri-demo/actions/runs/50140705921)
-- [ ] **Next: define and test the current SITL evidence contract.** Require an observation for the assessed run, source revision, and artifact, with lifecycle acceptance, observation coverage, cleanup, and manifest verification. Exercise supported success, confirmed failure, missing evidence, and wrong-run evidence.
+- [x] **Define and test the current SITL evidence contract.** Require an observation for the assessed run, source revision, and artifact, with lifecycle acceptance, observation coverage, cleanup, and manifest verification. Exercise supported success, confirmed failure, missing evidence, and wrong-run evidence.
 - [ ] Define supported inputs for each adapter and reject unsupported shapes. Exercise wrong candidate/source/artifact, stale or historical observations, conflicting records, and untrusted text. Verify comparator output cannot override a structured blocker or supply release authority.
 - [ ] Add an offline command and a separately versioned Phase B fixture set with reference outcomes. Include one fully supported `ELIGIBLE_FOR_REVIEW` case, a `BLOCKED` case with missing observations, and `REVIEW` cases for incomplete or unsupported evidence. Preserve the Phase A schema, cases, and references.
 - [ ] Verify deterministic replay, dependency reporting, input and audit retention, zero inference, and zero release or remediation authorization. Report adapter coverage, disposition counts, false eligibility, and blocker recall with denominators.
-- [ ] Add an explicit Phase B step to hosted CI. Run both suites on the final PR revision and link the check and evidence record.
+- [ ] Verify both suites on the final PR revision and link the check and evidence record. The dedicated offline workflow is configured.
 - [ ] Update the README and roadmap. Keep the color-coded architecture diagram, add a decision-flow view that shows blocker precedence, and publish a GitHub-friendly coverage chart and disposition chart from verified results. Pair colors and emojis with text labels and add alt text to chart images.
 - [ ] Review the final diff, test evidence, and rendered visuals. Move the draft PR to review after those checks.
 
 Live Qwen and LangGraph parity are Phase C. ReleaseTruth runtime integration is Phase D.
+
+## 📊 Current synthetic coverage
+
+**5/5 adapters confirmed** for the complete synthetic candidate in the local regression suite.
+
+```mermaid
+flowchart TD
+    G{"Structured gate decision"} -->|"Confirmed blocker"| B["🟥 BLOCKED"]
+    G -->|"Evidence unresolved"| R["🟨 REVIEW"]
+    G -->|"Eligible"| A{"All five adapters confirm?"}
+    A -->|"Yes"| E["🟩 ELIGIBLE_FOR_REVIEW"]
+    A -->|"No"| R
+    classDef blocked fill:#fee2e2,stroke:#dc2626,color:#450a0a
+    classDef review fill:#fef3c7,stroke:#d97706,color:#451a03
+    classDef eligible fill:#dcfce7,stroke:#16a34a,color:#052e16
+    class B blocked
+    class R review
+    class E eligible
+```
+
+The five local test methods cover the complete candidate, missing inputs with a structured blocker, wrong bindings and malformed payloads, incomplete SITL observations, and a structured SITL failure. These are synthetic development checks.
