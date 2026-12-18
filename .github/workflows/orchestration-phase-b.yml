@@ -1,0 +1,21 @@
+name: PX4 orchestration offline checks
+on:
+  pull_request:
+  push:
+    branches:
+      - research/orchestration-v1-phase-b
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Phase A frozen gate regression
+        run: |
+          python3 scripts/test_evaluate_orchestration_v1.py -v
+          python3 scripts/evaluate_orchestration_v1.py --offline
+      - name: Phase B candidate-bound adapter regression
+        run: python3 scripts/test_evaluate_orchestration_v1_phase_b.py -v
