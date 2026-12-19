@@ -304,3 +304,7 @@ This is independent research, not an official PX4 release, flight safety certifi
 [Full historical README at the pre-redesign commit](https://github.com/anne500/px4-bri-demo/blob/c5df585ea5db03e5e4258b1e324394655a0db451/README.md) preserves every original chronological checkpoint and earlier diagram. [Visual style](docs/VISUAL_STYLE.md) · [Experimental design](docs/EXPERIMENTAL_DESIGN.md).
 
 [Build development chronology through closure (December 15)](https://github.com/anne500/px4-bri-demo/blob/d6d29abdf370d308b05d7a20ce992306f9f13b24/README.md) preserves the superseded chronological README entries and their historical status wording. Current narrative is maintained here; [implementation roadmap](docs/IMPLEMENTATION_ROADMAP.md) and Git history retain the chronology. [Original V1 results chart](assets/build-agent-v1-results.svg) remains a historical snapshot.
+
+### 🧩 Orchestration V1 Phase B
+
+The Phase B branch documents the candidate-bound adapter architecture, decision flow, and color-coded replay results. [Phase B draft PR](https://github.com/anne500/px4-bri-demo/pull/1) · [Phase B documentation](docs/ORCHESTRATION_V1_PHASE_B.md) · [Offline replay summary](evidence/orchestration-phase-b-v1-summary.json)
