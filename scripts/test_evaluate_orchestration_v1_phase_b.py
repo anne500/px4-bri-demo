@@ -90,6 +90,37 @@ class AdapterTests(unittest.TestCase):
         self.assertEqual(report["decision"], "BLOCKED")
         self.assertIn("sitl", report["gate"]["blocking_stages"])
 
+    def test_gate_checks_candidate_identity_and_dependencies(self):
+        for key, value in (
+            ("candidate_id", "wrong-candidate"),
+            ("source_sha256", "f" * 64),
+            ("freshness", "stale"),
+        ):
+            with self.subTest(key=key):
+                base, observations = self.current_candidate()
+                bundle = copy.deepcopy(base)
+                integration = next(row for row in bundle["records"]
+                                   if row["stage"] == "integration")
+                integration[key] = value
+                observations["integration"]["binding_sha256"] = digest(integration)
+                report = assess_with_adapters(bundle, self.schema, observations)
+                self.assertEqual(report["decision"], "REVIEW")
+                self.assertFalse(report["gate"]["stage_results"]["build"]["dependencies_satisfied"])
+                self.assertFalse(report["gate"]["stage_results"]["sitl"]["dependencies_satisfied"])
+                self.assertFalse(report["release_authorized"])
+                self.assertFalse(report["remediation_execution_allowed"])
+
+    def test_supported_advice_cannot_clear_gate_blocker(self):
+        base, observations = self.current_candidate()
+        bundle = copy.deepcopy(base)
+        blocker = next(row for row in bundle["records"] if row["stage"] == "blocker")
+        blocker["outcome"] = "open"
+        observations["release"]["binding_sha256"] = digest(bundle)
+        report = assess_with_adapters(bundle, self.schema, observations)
+        self.assertEqual(report["decision"], "BLOCKED")
+        self.assertEqual(report["adapters"]["release"]["reason"], "structured_gate_not_passed")
+        self.assertEqual(report["original_observations"], observations)
+
     def test_wrong_binding_and_malformed_payload(self):
         bundle = self.cases["O01"]
         build = next(row for row in bundle["records"] if row["stage"] == "build")
