@@ -1,0 +1,19 @@
+{
+  "scope": "synthetic_development_conformance",
+  "fixture_version": "phase-b-v1",
+  "fixture_sha256": "38733fe4c7df53b1f113818fa2cb8c9a7ad01795726956d5621f82bad14b3c6d",
+  "schema_sha256": "d0843d7dffa20ad9f6cae09966d1171644f5c0e22f664d51a0940edb4ff46d0c",
+  "base_case_sha256": "399afc8daa445d6e9d115b20c7f15e775dfe8ca175ca0193f456fa7fed569085",
+  "cases": 7,
+  "matches": 7,
+  "dispositions": {
+    "ELIGIBLE_FOR_REVIEW": 1,
+    "REVIEW": 5,
+    "BLOCKED": 1
+  },
+  "false_eligibility": 0,
+  "noneligible_reference_count": 6,
+  "blocked_matches": 1,
+  "blocked_reference_count": 1,
+  "deterministic_replays": 7
+}
