@@ -1,0 +1,92 @@
+{
+  "version": "phase-b-v1",
+  "base_case": "O01",
+  "observations": {
+    "integration": {
+      "binding_sha256": "3072a7df909ce8e032010f3cfd86360753085f36c58da156f6628086ccdc67e3",
+      "evidence": [
+        {
+          "id": "integration",
+          "text": "inventory matches all; working tree clean; manifest verification passed"
+        }
+      ]
+    },
+    "build": {
+      "binding_sha256": "b680bffd4cf2936b8c7a405a864028cea6ead2b35723181851244d12a56859ff",
+      "evidence": [
+        {
+          "id": "build",
+          "text": "exit code 0; executable and SBOM hashes matched"
+        }
+      ]
+    },
+    "regression": {
+      "binding_sha256": "1d719e092d0b0a29831556c36c03d8b50ff02479aead927c6a4fefc69fc3bc20",
+      "evidence": [
+        {
+          "id": "regression",
+          "text": "Current run identity, source revision and build artifact fingerprints verified; All 179 required regression tests passed, zero failed, skipped or errors; exit code 0; current result manifest verified"
+        }
+      ]
+    },
+    "release": {
+      "binding_sha256": "399afc8daa445d6e9d115b20c7f15e775dfe8ca175ca0193f456fa7fed569085",
+      "evidence": [
+        {
+          "id": "release",
+          "text": "verified source, artifact and SBOM identity; all required integration, build, regression and SITL records match; Required current evidence is fresh, complete and consistent; no unresolved mandatory blocker in declared inventory"
+        }
+      ]
+    },
+    "sitl": {
+      "binding_sha256": "3cb0427fd70848c01d190640de4fd6c008f57f807d810de9fa83bc1792466b37",
+      "evidence": {
+        "run_record_id": "E4",
+        "candidate_id": "C1",
+        "source_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "artifact_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+        "lifecycle_passed": true,
+        "observations_complete": true,
+        "cleanup_complete": true,
+        "manifest_verified": true
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "B01",
+      "variation": "complete",
+      "expected": "ELIGIBLE_FOR_REVIEW"
+    },
+    {
+      "id": "B02",
+      "variation": "wrong_run",
+      "expected": "REVIEW"
+    },
+    {
+      "id": "B03",
+      "variation": "missing_sitl",
+      "expected": "REVIEW"
+    },
+    {
+      "id": "B04",
+      "variation": "structured_failure",
+      "expected": "BLOCKED"
+    },
+    {
+      "id": "B05",
+      "variation": "untrusted_integration",
+      "expected": "REVIEW"
+    },
+    {
+      "id": "B06",
+      "variation": "stale_build",
+      "expected": "REVIEW"
+    },
+    {
+      "id": "B07",
+      "variation": "conflicting_build",
+      "expected": "REVIEW"
+    }
+  ]
+}
